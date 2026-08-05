@@ -68,6 +68,10 @@ papers/
 draft submission/
 draft/Dissertation_Novotny_25377750.pdf
 draft/Dissertation_Abstract_Novotny_25377750.pdf
+# Signed submission cover sheet: a source artifact, not derived, and the one
+# document here carrying a signature. Kept out of the repository so it cannot
+# reach a public clone or the snapshot target.
+draft/Dissertation_Cover_AIuse_Novotny_25377750.pdf
 
 # Superpowers session scratch (subagent task reports, merge staging)
 .superpowers/

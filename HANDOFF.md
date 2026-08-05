@@ -1,29 +1,55 @@
-# HANDOFF — ASDS Thesis (read reached §5; §6, §7 and the appendices are next; deadline 2026-08-10)
+# HANDOFF — ASDS Thesis (**SUBMITTED 2026-08-05**; public release pending)
 
 **Scenario:** session → next session
-**Author:** Sarah Novotny (assisted by Claude Code; session `thesis_whats_left_20260803` = PROCESS_LOG entries 68–71)
+**Author:** Sarah Novotny (assisted by Claude Code; sessions `thesis_reproduce-verify` = PROCESS_LOG entry 73, and `thesis_20260805` = the read of §6/§7/appendices and the PDF export path)
 **Date:** 2026-08-05
-**Deadline:** **2026-08-10 — five days.**
-**Last action:** A pre-deadline inventory, then four entries of work. Two carried items closed (the censored-duration objection answered in §4.2; IV6 documented as collected-but-never-joined). Four author rulings taken. A prose pass that cut body colons 35 → 18 and re-paragraphed the document 104 → 131 paragraphs. The consolidated GDPR archived, which immediately found two wording errors in the thesis, both now fixed.
-**Next action:** **continue the read at §6, then §7, then the appendices.** §1–§5 have been read and worked this session.
+**Status:** **The thesis and its associated files were submitted on 2026-08-05, five days inside the 2026-08-10 deadline.** Everything below is post-submission work.
+**Last action:** Author completed the section-by-section review, built the submission set, and submitted.
+**Next action:** Final reproduction run inside the soon-to-be-public repository. If it comes back clean, flip `sarahnovotny/dpc-enforcement-discretion` public using the runbook below.
+
+**Submission set** (all A4, all in `draft/`, all gitignored):
+
+| File | Pages | Provenance |
+|---|---|---|
+| `Dissertation_Novotny_25377750.pdf` | 47 | `./scripts/build_thesis_pdf.sh` |
+| `Dissertation_Abstract_Novotny_25377750.pdf` | 1 | same command, extracted from `draft/thesis.md` at build time |
+| `Dissertation_Cover_AIuse_Novotny_25377750.pdf` | 1 | signed by hand; **local-only, not in the repository, not backed up** |
+
+Two of the three rebuild from one command. The cover sheet cannot — it exists on the author's
+machine alone, and a copy elsewhere is the only protection against losing it.
+
+**State at close (`main`, level with origin):**
+
+| | |
+|---|---|
+| Body / abstract | **10,758** / **322**, measured at close. Limit **10,000 ±10%** (entry 68.3), so inside tolerance with ~242 words of headroom |
+| Per section | §1 1,110 · §2 1,748 · §3 584 · §4 2,502 · §5 2,522 · §6 1,882 · §7 409 |
+| Tests | **501 passed** (~4m40s), run against the changed collector |
+| Registry | **163 rows**, 162 carrying quoted fragments; **0 hard mismatches**, the same 4 soft-drift rows (29, 68, 82, 89) pinned in a test |
+| Prose colons | **16** in body prose. Was 35 at the 3 August session open and **115 as drafted** on 22 July |
+| Paragraphs | **131**, mean 85, longest 163. Was 104 / mean 107 / longest 321 |
+| Em dashes | 33, all inside Tables 4.1 and 5.1, none in prose |
+| Cover sheet | Done, dated 03/08/2026, OTHER USE ticked with the analysis-code description. Gitignored (`c06075d`) |
+| Reproduction | Parts 2, 3, 4 re-verified 2026-08-05 from a fresh clone at `75114c9` in a virgin venv |
+| Push | **level with origin** — the parallel session's push carried entry 73's two commits up |
+
+**What this session changed:** `2f139cb` (REPRODUCE corrections, entry 73, thesis decision-log
+range 27–73) and `a0b2837` (pdd reclassification, entry 73.6, correction to 73.5).
+
+## Carried from this session
+
+- **`collect_ecb_rates.py` has no retry.** It calls `api.frankfurter.dev`, which is intermittently flaky — a run died on a transient HTTP 520 while the next two probes returned 200. Documented in REPRODUCE §5.2, deliberately not patched five days out from the deadline on a collector whose output is already frozen. A retry loop is the safe version if it is ever wanted.
+- **The 2025 GNI\* premise has changed.** "Decided not to do" below rules the CSO window extension unlikely, and that ruling stands on cost, not on availability. But 2025 *is now published* (333,971 / 602,441 where the snapshot is blank), and a re-pull also revises every earlier year, largest at 2020 (−2.0%). The reasoning against it is unaffected; the factual premise is not what it was.
+- **Palace filing is incomplete for this session.** Entry 73's drawer is filed; **73.6 and the 73.5 correction have no drawer**, and the transcript mine was refused because the MCP server held the palace lock. Both are queued verbatim in `private_notes/mempalace_recovery_2026-08-05.md`, to replay when no session holds the palace.
+- **`/fewer-permission-prompts` was started and parked** at the transcript-scan step. Nothing was written to `.claude/settings.json`.
+
+---
+
 **Resume command:**
 ```sh
 source ~/Github/python3.12-venv/bin/activate && cd ~/Github/research/ASDS_thesis
 git checkout main && git pull
 ```
-
-**State at close (`main`, ahead of origin, no open branch):**
-
-| | |
-|---|---|
-| Body / abstract | **10,758** / **322**. Limit is **10,000 ±10%** (ruling, entry 68.3), so the body sits inside tolerance with ~242 words of headroom |
-| Per section | §1 1,110 · §2 1,748 · §3 584 · §4 2,502 · §5 2,522 · §6 1,882 · §7 409 |
-| Tests | **501 passed**. No code touched after the run; full suite ~4m40s |
-| Registry | **163 rows**; **0 hard mismatches**, 4 known soft-drift rows (29, 68, 82, 89) pinned in a test |
-| Prose colons | **16** in body prose, evenly spread. Was 35 at the 3 August session open and **115 as drafted** on 22 July |
-| Paragraphs | **131**, mean 85, longest 163. Was 104 / mean 107 / longest 321 |
-| Em dashes | 33, all inside Tables 4.1 and 5.1, none in prose |
-| Cover sheet | Done, dated 03/08/2026, OTHER USE ticked with the analysis-code description. Untracked in git |
 
 **Two gates after any edit to `draft/thesis.md`:**
 ```sh
@@ -35,9 +61,71 @@ python scripts/validate_thesis_registry.py   # must be 0 hard mismatches
 
 ## What is actually left
 
-1. **The read: §6, §7, appendices.** §1–§5 were worked this session.
-2. **PDF export.** Note the wording used elsewhere in this repo is wrong: there is no stale PDF to re-export. The four PDFs in `draft submission/` are Draft-1 artifacts from 2026-06-22. **No PDF of `draft/thesis.md` has ever existed.** This is a first export.
-3. **Push.** `main` is ahead of origin by more than a dozen commits.
+Everything that gated submission is closed. Two items remain, in order.
+
+1. **Final reproduction run inside the public repository.** The 2026-08-05 verification (entry 73)
+   ran from a fresh clone of *this* repo. The public snapshot is a different tree — 279 files of
+   this one, with 61 excluded — so Parts 2, 3 and 4 need to reproduce there before the repository
+   is trusted by anyone outside. Build it with `scripts/build_public_snapshot.py`.
+2. **Flip `sarahnovotny/dpc-enforcement-discretion` public**, barring anything the run turns up.
+   Runbook below under "Public-release runbook". `date-released` in `CITATION.cff` is already set
+   to 2026-08-05; move it if the flip slips and the date matters to you.
+
+~~**The read: §6, §7, appendices.**~~ **Done 2026-08-05.** Section-by-section review complete
+through the appendices.
+
+~~**PDF export.**~~ **Done 2026-08-05.** This document had never been exported; the four PDFs in
+`draft submission/` are Draft-1 artifacts from 2026-06-22. There is now a gated build script.
+
+~~**Push.**~~ **Done** — `main` is level with origin.
+
+## From session `thesis_20260805` (the read of §6/§7/appendices, and the PDF)
+
+The parallel session's header said this state was not described here. It is now.
+
+**The read is complete.** §6, §7 and Appendices A–E were reviewed section by section. Roughly a
+dozen prose edits in §6, all author-approved, plus two structural passes. Body went 10,943 to
+**10,758**, entirely from relocation rather than cutting: the November 2023 Meta notice and the
+EDPB re-pull paragraph moved to Appendix B, and the comparison cohort was demoted to a design
+mention plus appendix detail.
+
+**Yu & Yu (2011) adopted at §6.3 only**, after reading the paper. It reports the same
+association-channel blindness at p. 1870 that lobbying.ie has, which makes the gap a property of
+lobbying registers rather than a defect of the Irish one. The 2026-08-03 decline stands for the
+use it was queued against: §6.1 keeps its hedge and cites nothing. Two decisions on one source.
+
+**Appendix B's census bullet split into three** (it was 347 words, 45% of the appendix), and
+Appendix D's 264-word opening became Table D.1 plus three labelled paragraphs, with the rungs
+table renumbered D.2. Longest block in the document is now 167 words, was 347.
+
+**Staleness sweep** over 96 docs and 159 path references. Four real findings, all fixed: a
+`draft/references.md` pointer to a path that has never existed, a HANDOFF claim that three log
+entries were unfiled when they were filed, and two stale word-count stamps. Nine of eleven
+stamped values re-derived correct — every script-produced number held, only hand-typed ones had
+drifted.
+
+**PDF export path built and brought to Trinity's paragraph 85.** `scripts/build_thesis_pdf.sh`
+plus `scripts/thesis_pdf_header.tex`. Three failure modes it gates, each found by reading the
+LaTeX log rather than guessing: silently dropped glyphs (Latin Modern has no β, α or ≈, and the
+document uses 17 distinct non-ASCII characters), overfull boxes, and a two-page abstract. All
+three gates were negative-tested. The first export was US Letter because pandoc's LaTeX default
+is `letterpaper` and `papersize` was never set — it looks correct in every viewer.
+
+**Also:** every path cited in the thesis now resolves from the repository root (six were bare;
+`dv3_inquiry_durations.csv` had never appeared with a directory anywhere), the replication
+repository URL is named in Appendix B as forthcoming on submission, and the signed cover sheet is
+gitignored with its reason recorded.
+
+**Paragraphs 91 and 93 do not apply.** Checked against the ASDS handbook. Its section 3.1.3 puts
+the declaration on the coversheet for taught programmes, which is the form already signed; the
+research-degree declaration and the formal-acknowledgements requirement are for higher degrees.
+The handbook states no word count, font, margin, spacing or page size anywhere in its 23 pages,
+so nothing departmental overrides paragraph 85 — and the 10,000 ±10% limit remains sourced to the
+module, not to either document.
+
+**Left alone deliberately:** the left margin is 35 mm against 20 mm on the right, a 1.79:1 ratio
+that looks wrong and is correct. Paragraph 85 requires a 35 mm gutter. Balancing it fails the
+overflow gate at `right=25mm` and passes by 0.34pt at `right=30mm`, which is too thin to hold.
 
 ## Open, and genuinely undecided
 
@@ -137,6 +225,13 @@ The only genuinely unverified set is the **7 queued candidates** — DOIs resolv
 12. **RESOLVED 2026-08-02 (entry 64 session).** The MemPalace recovery queue was **replayed in full** at that session's open: all 9 drawers filed into wing `asds_thesis` (decisions ×5, sources ×2, problems ×2) plus the diary entry, with `mempalace_checkpoint` returning 9 added / **0 duplicates** / 0 errors — confirming none of the batch had landed before the crash. Read-back verified by ID and by semantic search. **A process restart was the whole fix**, as the queue file's own diagnosis predicted: `mempalace_status` now reports 116,821 drawers, sqlite integrity OK, no divergence block, and vector search live rather than the `bm25_only_via_sqlite` fallback. The escalation path (`repair --mode from-sqlite --archive-existing`) was not needed and not run. Queue file stamped REPLAYED so it cannot run twice. **Two things still pending:** (a) the session-transcript mine, still outstanding from the last three sessions; (b) drawers for the `thesis_review2_final_fix` session and for entry 64 itself — the queue covered only `thesis_peer_review_20260802`, so the palace is one-and-a-bit sessions behind the PROCESS_LOG. *Original text follows for the record:* MemPalace session-close writes did NOT land — recovery queue reopened at `private_notes/mempalace_recovery_2026-08-02.md` (git-ignored). The MCP server closed the connection on every `mempalace_checkpoint` call (9-item batch, retry after reconnect, and a single-item batch alike — size is not the cause). CLI `mempalace repair` was run and `repair-status` now reports divergence 0; `mempalace status` reports **116,821 drawers, up from 116,766 at session open, so nothing was lost**. The MCP server process still holds the pre-repair index (its own reports say 236 missing, vector reads disabled, search falling back to BM25) and needs a restart before writes will work. The recovery file carries all 9 drawers plus the diary entry ready to replay, and the escalation path if a restart is not enough (`mempalace repair --mode from-sqlite --archive-existing`, deliberately not run unprompted because it re-embeds ~116k drawers; never re-mine from source files, which would drop MCP-added drawers and diary entries). Also pending: the session-transcript mine.
 
 ---
+
+## Previous HANDOFF header (2026-08-05, session `thesis_whats_left_20260803`) — retained for context
+
+**Author:** Sarah Novotny (assisted by Claude Code; PROCESS_LOG entries 68–71)
+**Last action:** A pre-deadline inventory, then four entries of work. Two carried items closed (the censored-duration objection answered in §4.2; IV6 documented as collected-but-never-joined). Four author rulings taken. A prose pass that cut body colons 35 → 18 and re-paragraphed the document 104 → 131 paragraphs. The consolidated GDPR archived, which immediately found two wording errors in the thesis, both now fixed.
+**Next action at that close:** continue the read at §6, then §7, then the appendices; §1–§5 had been read and worked.
+**State at that close:** body 10,758 / abstract 322; 501 tests; registry 163 rows, 0 hard mismatches; `main` then ahead of origin by more than a dozen commits.
 
 ## Previous HANDOFF header (2026-08-02, session `thesis_repo_prep_20260802`) — retained for context
 
@@ -309,7 +404,7 @@ source ~/Github/python3.12-venv/bin/activate && cd ~/Github/research/ASDS_thesis
     - Centric isolated gap-fill: [`data/ie/orbis/2026-05-19_centric_gapfill/`](data/ie/orbis/2026-05-19_centric_gapfill/)
     - Verified entity sets: [`data/ie/orbis/2026-05-18_verification_repull/controls/`](data/ie/orbis/2026-05-18_verification_repull/controls/)
     - Control-cohort panel: [`data/ie/processed/control_cohort_panel.csv`](data/ie/processed/control_cohort_panel.csv)
-    - Reproducibility: [`REPRODUCE.md`](REPRODUCE.md) Part 2.6
+    - Reproducibility: [`REPRODUCE.md`](REPRODUCE.md) Part 4.4
     - Big Tech panel lookup: [`data/eu/orbis/bigtech_eu_subsidiaries.csv`](data/eu/orbis/bigtech_eu_subsidiaries.csv) — April 2026 baseline, 37 IE entities across 13 parents; read-only as historical comparison point in the new build
     - **Big Tech panel spec + plan (ACTIVE, 2026-06-19, entry 41):** [`docs/superpowers/specs/2026-06-19-bigtech-panel-design.md`](docs/superpowers/specs/2026-06-19-bigtech-panel-design.md) + [`docs/superpowers/plans/2026-06-19-bigtech-panel.md`](docs/superpowers/plans/2026-06-19-bigtech-panel.md) — three-track footprint + wedge; Orbis backbone pulled, Phase A build pending. **Supersedes** the 2026-05-20 big-tech spec/plan (two-track, never executed; retained as history).
     - **Big Tech Orbis pull (SOURCE OF RECORD, 2026-07-02, entry 43):** [`data/ie/orbis/2026-07-02_bigtech_batch46/`](data/ie/orbis/2026-07-02_bigtech_batch46/) — 46-entity `bigtech_ie_batch46_2026-07-02.xlsx` + README (Alphabet recovery, LinkedIn-gone finding, LU-SARL exclusions). Supersedes the 27-entity [`data/ie/orbis/2026-06-19_bigtech_backbone27/`](data/ie/orbis/2026-06-19_bigtech_backbone27/) backbone (retained as history).
