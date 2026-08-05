@@ -1,0 +1,162 @@
+{
+ "api_host": "https://api.lobbying.ie",
+ "page_size": 100,
+ "panel_years": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "pull_date": "2026-07-03",
+ "firms": {
+  "alphabet": {
+   "org_names": [
+    "Google Ireland Limited"
+   ],
+   "returns_total": 95,
+   "returns_in_2018_2025": 65
+  },
+  "apple": {
+   "org_names": [
+    "Apple Distribution International",
+    "Apple Distribution International Ltd."
+   ],
+   "returns_total": 79,
+   "returns_in_2018_2025": 69
+  },
+  "amazon": {
+   "org_names": [
+    "Amazon Web Services",
+    "Amazon Ireland Support Services Limited",
+    "Amazon UK Services Ltd."
+   ],
+   "returns_total": 160,
+   "returns_in_2018_2025": 147
+  },
+  "meta": {
+   "org_names": [
+    "Meta Platforms Ireland Ltd",
+    "Facebook Ireland Limited"
+   ],
+   "returns_total": 94,
+   "returns_in_2018_2025": 71
+  },
+  "microsoft": {
+   "org_names": [
+    "Microsoft Ireland Operations Ltd"
+   ],
+   "returns_total": 112,
+   "returns_in_2018_2025": 90
+  },
+  "bytedance": {
+   "org_names": [
+    "TikTok"
+   ],
+   "returns_total": 50,
+   "returns_in_2018_2025": 49
+  },
+  "xcorp": {
+   "org_names": [
+    "Twitter International Company"
+   ],
+   "returns_total": 36,
+   "returns_in_2018_2025": 28
+  },
+  "roadget": {
+   "org_names": [
+    "Infinite Styles Ecommerce Limited T/A SHEIN"
+   ],
+   "returns_total": 2,
+   "returns_in_2018_2025": 1
+  },
+  "booking": {
+   "org_names": [],
+   "returns_total": 0,
+   "returns_in_2018_2025": 0,
+   "confirmed_non_filer": true,
+   "queries": {
+    "Booking": [],
+    "Booking.com": [],
+    "Priceline": []
+   }
+  },
+  "pinterest": {
+   "org_names": [],
+   "returns_total": 0,
+   "returns_in_2018_2025": 0,
+   "confirmed_non_filer": true,
+   "queries": {
+    "Pinterest": []
+   }
+  },
+  "snap": {
+   "org_names": [],
+   "returns_total": 0,
+   "returns_in_2018_2025": 0,
+   "confirmed_non_filer": true,
+   "queries": {
+    "Snap Inc": [],
+    "Snapchat": [],
+    "Snap Group": []
+   }
+  },
+  "alibaba": {
+   "org_names": [],
+   "returns_total": 0,
+   "returns_in_2018_2025": 0,
+   "confirmed_non_filer": true,
+   "queries": {
+    "Alibaba": [],
+    "AliExpress": []
+   }
+  },
+  "pdd": {
+   "org_names": [],
+   "returns_total": 0,
+   "returns_in_2018_2025": 0,
+   "confirmed_non_filer": true,
+   "queries": {
+    "Temu": [],
+    "PDD": [],
+    "Whaleco": []
+   }
+  },
+  "boi": {
+   "org_names": [
+    "The Governor and Company of the Bank of Ireland",
+    "Bank of Ireland Group plc"
+   ],
+   "returns_total": 93,
+   "returns_in_2018_2025": 79
+  },
+  "viec": {
+   "org_names": [
+    "VIEC Ltd"
+   ],
+   "returns_total": 7,
+   "returns_in_2018_2025": 6
+  },
+  "vodafone_ie": {
+   "org_names": [
+    "Vodafone Ireland"
+   ],
+   "returns_total": 290,
+   "returns_in_2018_2025": 231
+  },
+  "centric": {
+   "org_names": [],
+   "returns_total": 0,
+   "returns_in_2018_2025": 0,
+   "confirmed_non_filer": true,
+   "queries": {
+    "Centric Health": [],
+    "Primacare": [],
+    "Centric": []
+   }
+  }
+ }
+}

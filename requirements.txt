@@ -1,0 +1,30 @@
+# Replication environment for the ASDS thesis pipeline (Python 3.12).
+# Install: python3.12 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+# Mirrored with per-package notes in REPRODUCE.md "Required packages".
+pandas>=2.3
+numpy>=2.0
+scipy>=1.13
+statsmodels>=0.14
+patsy>=0.5
+matplotlib>=3.9
+requests>=2.32
+beautifulsoup4>=4.14
+lxml>=6.0
+openpyxl>=3.1
+# REQUIRED, not optional — collect_bigtech_orbis.py and assemble_ie_control_panel.py
+# both call pd.read_excel(..., engine="calamine"). Omitting it fails Part 2 at the first
+# command with `Import python-calamine failed`. Added 2026-08-03 after the end-to-end
+# fresh-venv test; verified at 0.8.2.
+python-calamine>=0.8
+pdfplumber>=0.11
+python-pptx>=0.6.23
+Pillow>=10.0
+jupyter>=1.0
+playwright>=1.58
+tabulate>=0.10
+# HARD PIN — ie_three_spec's adapter targets 0.3.2 internals (see REPRODUCE.md "Environment"). Do not upgrade untested.
+wildboottest==0.3.2
+# Optional — build_public_snapshot.py PDF-text-layer PII check (script warns if absent).
+pymupdf>=1.28
+# Required to run the test suite (REPRODUCE.md Part 4). Added 2026-08-03; verified at 9.1.1.
+pytest>=8.0

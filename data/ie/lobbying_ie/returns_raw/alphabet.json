@@ -1,0 +1,3410 @@
+[
+ {
+  "return_id": 3597,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 6,
+  "period_start": "2015-09-01T00:00:00+00:00",
+  "period_end": "2015-12-31T00:00:00+00:00",
+  "year": 2015,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Se\u00e1n Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Brian Hayes",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Brian Crowley",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Liadh N\u00ed Riada",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Tom Hanney",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Rory Montgomery",
+    "dpo_role": "Second Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Alex White",
+    "dpo_role": "Minister",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   }
+  ]
+ },
+ {
+  "return_id": 3604,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 6,
+  "period_start": "2015-09-01T00:00:00+00:00",
+  "period_end": "2015-12-31T00:00:00+00:00",
+  "year": 2015,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jan O'Sullivan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Neil Ward",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Ciaran Cannon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 3608,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 6,
+  "period_start": "2015-09-01T00:00:00+00:00",
+  "period_end": "2015-12-31T00:00:00+00:00",
+  "year": 2015,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Martin Fraser",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 3613,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 6,
+  "period_start": "2015-09-01T00:00:00+00:00",
+  "period_end": "2015-12-31T00:00:00+00:00",
+  "year": 2015,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Eoghan Murphy",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 3614,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 6,
+  "period_start": "2015-09-01T00:00:00+00:00",
+  "period_end": "2015-12-31T00:00:00+00:00",
+  "year": 2015,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Alex White",
+    "dpo_role": "Minister",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   }
+  ]
+ },
+ {
+  "return_id": 5867,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Brian Hayes",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Se\u00e1n Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Tom Hanney",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Lorcan Fullam",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Rory Montgomery",
+    "dpo_role": "Second Secretary General",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 5869,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Lorcan Fullam",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Enda Kenny",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 5874,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Enda Kenny",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 9281,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Rory Montgomery",
+    "dpo_role": "Second Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Conor Gouldsbury",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Noel Waters",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Marion Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Lorcan Fullam",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Katherine Licken",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   }
+  ]
+ },
+ {
+  "return_id": 9282,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Noel Waters",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Marion Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 9283,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Noel Waters",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Marion Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 9287,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mark Griffin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   }
+  ]
+ },
+ {
+  "return_id": 9289,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Mairead McGuinness",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 9292,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Helen Dixon",
+    "dpo_role": "Data Protection Commissioner",
+    "public_body": "The Office of the Data Protection Commissioner"
+   }
+  ]
+ },
+ {
+  "return_id": 12817,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Katherine Licken",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   },
+   {
+    "dpo_name": "Mary Mitchell O'Connor",
+    "dpo_role": "Minister",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Alan Cantwell",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Dermot Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Enda Kenny",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Eoghan Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Conor Gouldsbury",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Michael Noonan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 12819,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Mitchell O'Connor",
+    "dpo_role": "Minister",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Dermot Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 12821,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Enda Kenny",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Eoghan Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Michael Noonan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Derek Moran",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Nicholas O'Brien",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Mary Mitchell O'Connor",
+    "dpo_role": "Minister",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Alan Cantwell",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Dermot Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 12823,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Conor Gouldsbury",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 17902,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Conor Gouldsbury",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 17903,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Denis Naughten",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Ross Elwood",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Suzanne Coogan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 17904,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 17905,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Conor Gouldsbury",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 21734,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eoghan Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Joe Hackett",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 21735,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Denis Naughten",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Suzanne Coogan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Ross Elwood",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Ciar\u00e1n \u00d3 h\u00d3b\u00e1in",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Conor Gouldsbury",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Dixon",
+    "dpo_role": "Data Protection Commissioner",
+    "public_body": "The Office of the Data Protection Commissioner"
+   }
+  ]
+ },
+ {
+  "return_id": 25537,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Carroll",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Pat Breen",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 25538,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Carroll",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Pat Breen",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 29377,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Joe Hackett",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 29378,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Denis Naughten",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Ross Elwood",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Suzanne Coogan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 29383,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Pauric McPhillips",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 33313,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 14,
+  "period_start": "2018-05-01T00:00:00+00:00",
+  "period_end": "2018-08-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 33315,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 14,
+  "period_start": "2018-05-01T00:00:00+00:00",
+  "period_end": "2018-08-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Heather Humphreys",
+    "dpo_role": "Minister",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Pat Breen",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 33317,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 14,
+  "period_start": "2018-05-01T00:00:00+00:00",
+  "period_end": "2018-08-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Pat Breen",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Patrick O'Donovan",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Kieran O'Donnell",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Maurice Quinlivan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Maria Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Jan O'Sullivan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 37179,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ben Ryan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 37181,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Joe Hackett",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Se\u00e1n Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 37183,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 37184,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Timmy Dooley",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 37187,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Andrew Munro",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 49038,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 49044,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Heather Humphreys",
+    "dpo_role": "Minister",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Pauric McPhillips",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 49050,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 49054,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Lisa Chambers",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 52698,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 17,
+  "period_start": "2019-05-01T00:00:00+00:00",
+  "period_end": "2019-08-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Carroll",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Sean Canney",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 56132,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Pat Breen",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "John Carroll",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 56135,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Clare Daly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Maria Walsh",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 59910,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 64153,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 68865,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Philip O\u2019Callaghan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Matthew Lynch",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 73585,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Martin Fraser",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 73586,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Martin Fraser",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Catherine Martin",
+    "dpo_role": "Minister",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Katherine Licken",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Patricia Murphy",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   }
+  ]
+ },
+ {
+  "return_id": 77459,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Cormac Devlin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Robert Power",
+    "dpo_role": "Councillor",
+    "public_body": "Kildare County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 77464,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Andrew Munro",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 77467,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 77471,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Maeve Collins",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Se\u00e1n Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 81725,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John McGahon",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Joe McHugh",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Emer Higgins",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jerry Buttimer",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Barry Ward",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Carrigy",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Brendan Griffin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Joe Carey",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 81728,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Matthew Lynch",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 81730,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 85719,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Martin Fraser",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Clare Mungovan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 85721,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Martin Fraser",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Clare Mungovan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 85723,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Tanya Warren",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   }
+  ]
+ },
+ {
+  "return_id": 85726,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 89907,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 89908,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Maurice Quinlivan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 89910,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 89913,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paul Kenny",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 89915,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Local Government",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Kevin Dillon",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Malcolm Noonan",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "D\u00f3nall Geoghegan",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 94336,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Br\u00edd Murphy",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Ciar\u00e1n \u00d3 h\u00d3b\u00e1in",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "William Beausang",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   },
+   {
+    "dpo_name": "Andrew Munro",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice"
+   }
+  ]
+ },
+ {
+  "return_id": 94337,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 94339,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 94341,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Tr\u00edona Quill",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Catherine Martin",
+    "dpo_role": "Minister",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Patrick Costello",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Emer Higgins",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Shane Cassells",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Marie Sherlock",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Christopher O'Sullivan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 98640,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 98641,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Kevin Dillon",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Shane Cassells",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "John McGahon",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 98642,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 102986,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 102987,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 102989,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Emma Cunningham",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 102990,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Patrick Neary",
+    "dpo_role": "Assistant Secretary General",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 107321,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 112094,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Patrick Neary ",
+    "dpo_role": "Assistant Secretaries or Equivalent Grades",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   },
+   {
+    "dpo_name": "William Beausang",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   }
+  ]
+ },
+ {
+  "return_id": 112095,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Pat McParland",
+    "dpo_role": "Deputy Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Laura Mannion",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 112098,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Transport",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Transport"
+   }
+  ]
+ },
+ {
+  "return_id": 116409,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "David Stanton",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Garret Ahearn",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 116410,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 121969,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 121972,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "William Beausang",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Andrew Munro",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Patrick Neary",
+    "dpo_role": "Assistant Secretary General",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Tr\u00edona Quill",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 126824,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Patrick Neary",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Tr\u00edona Quill",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 126825,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 131760,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "C\u00e1it Moran",
+    "dpo_role": "Deputy Permanent Representative of Ireland to the European Union",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Nina Carberry",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 131762,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Patrick Neary",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 131764,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "James Geoghegan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "James O'Connor",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Shane Moynihan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Maeve von Heynitz",
+    "dpo_role": "Director General",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 137384,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Patrick O\u2019Donovan ",
+    "dpo_role": "Minister",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Marianne Cassidy",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Tr\u00edona Quill",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   }
+  ]
+ },
+ {
+  "return_id": 137387,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "C\u00e1it Moran",
+    "dpo_role": "Deputy Permanent Representative of Ireland to the European Union",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Ivana Bacik",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Aodh\u00e1n \u00d3 R\u00edord\u00e1in",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Newham",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 142600,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McNamara ",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Patrick Neary",
+    "dpo_role": "Assistant Secretary General",
+    "public_body": "Department of Climate Action, Communication Networks and Transport"
+   },
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Cynthia N\u00ed Mhurch\u00fa",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Maeve von Heynitz",
+    "dpo_role": "Director General",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 142603,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Helen McEntee",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "C\u00e1it Moran",
+    "dpo_role": "Deputy Permanent Representative of Ireland to the European Union",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Maeve von Heynitz",
+    "dpo_role": "Director General",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 142608,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Helen McEntee",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Ivana Bacik",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "James Geoghegan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Carrigy",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Kiera Keogh",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Aingeal O'Donoghue",
+    "dpo_role": "Permanent Representative of Ireland to the European Union",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 142611,
+  "lobbyist_id": 1174,
+  "lobbyist_name": "Google Ireland Limited",
+  "lobbyist_name_for_url": "google-ireland-limited",
+  "company_reg_no": "368047",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Kieran McQuinn",
+    "dpo_role": "Special Advisor to the Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "C\u00e1it Moran",
+    "dpo_role": "Deputy Permanent Representative of Ireland to the European Union",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ }
+]

@@ -1,0 +1,19 @@
+company_group,subsidiary_name,jurisdiction_raw,jurisdiction_matched,country_code
+Apple,Apple Distribution International Limited,Ireland,Ireland,IE
+Apple,Apple Operations International Limited,Ireland,Ireland,IE
+Apple,Apple Operations Limited,Ireland,Ireland,IE
+Meta,FCL Tech Limited (Ireland),Ireland,Ireland,IE
+Meta,Meta Platforms Ireland Limited (Ireland),Ireland,Ireland,IE
+Microsoft,Microsoft Ireland Research Unlimited Company,Microsoft Ireland Research Unlimited Company,Ireland,IE
+Microsoft,Microsoft Global Finance Unlimited Company,Ireland,Ireland,IE
+Microsoft,Microsoft Ireland Operations Limited,Microsoft Ireland Operations Limited,Ireland,IE
+Microsoft,LinkedIn Ireland Unlimited Company,LinkedIn Ireland Unlimited Company,Ireland,IE
+Booking Holdings,Booking.com B.V.,The Netherlands,Netherlands,NL
+Booking Holdings,Booking.com Holding B.V.,The Netherlands,Netherlands,NL
+X Corp,Twitter France S.A.S.,Twitter France S.A.S.,France,FR
+X Corp,Twitter Germany GmbH,Twitter Germany GmbH,Germany,DE
+X Corp,Twitter International Unlimited Company,Ireland,Ireland,IE
+X Corp,Twitter Netherlands B.V.,Twitter Netherlands B.V.,Netherlands,NL
+X Corp,"Twitter Spain, S.L.","Twitter Spain, S.L.",Spain,ES
+Snap,Snap Group SAS,France,France,FR
+Snap,Snap Camera GmbH,Germany,Germany,DE

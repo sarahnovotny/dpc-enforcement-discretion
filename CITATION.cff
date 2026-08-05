@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the dissertation (preferred-citation) or the repository itself as below."
+title: "Inside the One-Stop-Shop: Big Tech's Irish Footprint and DPC Enforcement Discretion — replication repository"
+authors:
+  - family-names: Novotny
+    given-names: Sarah
+    orcid: "https://orcid.org/0009-0007-3178-4847"
+repository-code: "https://github.com/sarahnovotny/dpc-enforcement-discretion"
+# date-released: set on the day the repository is made public (see HANDOFF flip runbook)
+preferred-citation:
+  type: thesis
+  title: "Inside the One-Stop-Shop: Big Tech's Irish Footprint and DPC Enforcement Discretion"
+  authors:
+    - family-names: Novotny
+      given-names: Sarah
+      orcid: "https://orcid.org/0009-0007-3178-4847"
+  institution:
+    name: "Trinity College Dublin"
+  year: 2026
+  notes: "MSc dissertation, Applied Social Data Science (Political Science), Trinity College Dublin."

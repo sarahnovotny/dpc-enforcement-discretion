@@ -1,0 +1,33 @@
+firm_id,firm_label,year,sample,dv1_enf_count,dv2_fine_amount,dv2_fine_ccy,dv3_proc_days,dv4_conv_ratio,iv1_ie_receipts,iv1_ccy,iv2_receipts_over_gnistar,iv2_gdp,iv3_ie_employment,iv4_lobby_activity,iv5_lobby_reach,iv6_eu_tr_spend,ctl1_global_size,ctl2_dpc_budget,ctl2_dpc_headcount,ctl3_oss_share,ctl5_dpc_lsa_flag,ctl6_art65_flag,iv_source,dv_match_basis,iv_rule
+boi,Bank of Ireland,2018,control,0,0.0,EUR,,,2874000.0,EUR,0.015000704626000177,0.008575623030650244,10367.0,3,0,0,3747000.0,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+boi,Bank of Ireland,2019,control,0,0.0,EUR,,,3001000.0,EUR,0.014525934674437066,0.008250103779212817,10440.0,3,1,0,5557000.0,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+boi,Bank of Ireland,2020,control,0,0.0,EUR,,,2696000.0,EUR,0.01359672790909962,0.0070626020029916515,9782.0,13,14,0,4335000.0,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+boi,Bank of Ireland,2021,control,0,0.0,EUR,,,3041000.0,EUR,0.013211514566987288,0.0067812106278361895,8696.0,4,4,0,6078000.0,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+boi,Bank of Ireland,2022,control,1,463000.0,EUR,,,3199000.0,EUR,0.011995560255285321,0.006143440403442939,10153.0,10,7,0,3609000.0,,,,1,0,manual+orbis_eur_2026-07-02,Bank of Ireland,consolidated
+boi,Bank of Ireland,2023,control,1,750000.0,EUR,,,4544000.0,EUR,0.015592187435661639,0.008659708154113838,10845.0,16,6,0,4460000.0,,,,1,0,manual+orbis_eur_2026-07-02,Bank of Ireland 365,consolidated
+boi,Bank of Ireland,2024,control,0,0.0,EUR,,,4534000.0,EUR,0.014120299721580328,0.008056233719620323,11188.0,19,17,0,4413000.0,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+boi,Bank of Ireland,2025,control,0,0.0,EUR,,,4283000.0,EUR,,,11287.0,11,11,0,4165000.0,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+centric,Centric Health,2018,control,0,0.0,EUR,,,35342.914,EUR,0.0001844706379736,0.00010545842284923136,305.0,0,0,0,,,,,1,0,gapfill_2026-05-19+manual+orbis_eur_2026-07-02,,standalone_sum
+centric,Centric Health,2019,control,0,0.0,EUR,,,,EUR,,,,0,0,0,,,,,1,0,,,standalone_sum
+centric,Centric Health,2020,control,0,0.0,EUR,,,,EUR,,,,0,0,0,,,,,1,0,,,standalone_sum
+centric,Centric Health,2021,control,0,0.0,EUR,,,,EUR,,,,0,0,0,,,,,1,0,,,standalone_sum
+centric,Centric Health,2022,control,0,0.0,EUR,,,,EUR,,,,0,0,0,,,,,1,0,,,standalone_sum
+centric,Centric Health,2023,control,1,460000.0,EUR,,,,EUR,,,,0,0,0,,,,,1,0,,Centric Health Ltd.,standalone_sum
+centric,Centric Health,2024,control,0,0.0,EUR,,,,EUR,,,,0,0,0,,,,,1,0,,,standalone_sum
+centric,Centric Health,2025,control,0,0.0,EUR,,,,EUR,,,,0,0,0,,,,,1,0,,,standalone_sum
+viec,VIEC,2018,control,0,0.0,EUR,,,9979.211,EUR,5.2086011347088324e-05,2.977660114102931e-05,194.0,0,0,0,,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+viec,VIEC,2019,control,0,0.0,EUR,,,39684.943,EUR,0.0001920895999922554,0.00010909859987409037,295.0,0,0,0,,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+viec,VIEC,2020,control,0,0.0,EUR,,,22346.733,EUR,0.00011270120484358215,5.854083132274467e-05,587.0,0,0,0,,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+viec,VIEC,2021,control,0,0.0,EUR,,,47220.777,EUR,0.00020514895863201524,0.00010529892628973454,1195.0,0,0,0,,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+viec,VIEC,2022,control,1,100000.0,EUR,,,104018.078,EUR,0.0003900453648915187,0.00019975894438064364,1895.0,0,0,0,,,,,1,0,manual+orbis_eur_2026-07-02,VIEC Limited,consolidated
+viec,VIEC,2023,control,0,0.0,EUR,,,139965.012,EUR,0.0004802730417118465,0.00026673771032285237,2380.0,0,0,0,,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+viec,VIEC,2024,control,0,0.0,EUR,,,149075.329,EUR,0.00046426738565796117,0.00026488436088515515,2581.0,3,1,0,,,,,1,0,manual+orbis_eur_2026-07-02,,consolidated
+viec,VIEC,2025,control,0,0.0,EUR,,,,EUR,,,,3,0,0,,,,,1,0,,,consolidated
+vodafone_ie,Vodafone Ireland,2018,control,0,0.0,EUR,,,1609502.162,EUR,0.008400719042126196,0.004802534380072568,1284.0,44,7,0,43666000.0,,,,1,0,manual+orbis_eur_2026-07-02,,standalone_sum
+vodafone_ie,Vodafone Ireland,2019,control,0,0.0,EUR,,,1600142.257,EUR,0.007745272207593564,0.004398980233839995,1223.0,34,19,0,44974000.0,,,,1,0,manual+orbis_eur_2026-07-02,,standalone_sum
+vodafone_ie,Vodafone Ireland,2020,control,0,0.0,EUR,,,1530889.346,EUR,0.007720729190096982,0.004010408813582411,1189.0,33,33,0,43809000.0,,,,1,0,manual+orbis_eur_2026-07-02,,standalone_sum
+vodafone_ie,Vodafone Ireland,2021,control,1,1400.0,EUR,,,1570084.269,EUR,0.006821174347678754,0.0035011746568698507,1157.0,36,23,0,45580000.0,,,,1,0,manual+orbis_eur_2026-07-02,Vodafone Ireland Limited,standalone_sum
+vodafone_ie,Vodafone Ireland,2022,control,0,0.0,EUR,,,1599840.864,EUR,0.005999058294148087,0.0030723748055569424,1116.0,33,23,0,45706000.0,,,,1,0,manual+orbis_eur_2026-07-02,,standalone_sum
+vodafone_ie,Vodafone Ireland,2023,control,0,0.0,EUR,,,1601362.227,EUR,0.005494881161041492,0.0030517890701676482,1150.0,23,30,0,36717000.0,,,,1,0,manual+orbis_eur_2026-07-02,,standalone_sum
+vodafone_ie,Vodafone Ireland,2024,control,0,0.0,EUR,,,1544762.268,EUR,0.004810874773433655,0.0027448094116141963,1164.0,13,16,0,37448000.0,,,,1,0,manual+orbis_eur_2026-07-02,,standalone_sum
+vodafone_ie,Vodafone Ireland,2025,control,0,0.0,EUR,,,,EUR,,,,15,17,0,,,,,1,0,,,standalone_sum

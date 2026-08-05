@@ -1,0 +1,221 @@
+- generic [ref=f8e1]:
+  - link "Skip to main content" [ref=f8e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - status [ref=f8e3]: 0 companies found
+  - banner [ref=f8e4]:
+    - generic [ref=f8e5]:
+      - link "Moody's" [ref=f8e6] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies
+        - img "Moody's" [ref=f8e7]
+      - generic [ref=f8e8]: Orbis Europe
+    - list [ref=f8e9]:
+      - button "YOUR ACCOUNT" [ref=f8e10] [cursor=pointer]:
+        - img [ref=f8e11]
+        - text: dyn324451-scg3t8s
+        - img [ref=f8e12]
+  - generic [ref=f8e15]:
+    - group [ref=f8e17]:
+      - link "Select companies database" [ref=f8e18] [cursor=pointer]: Companies
+      - link "Select contacts database" [ref=f8e19] [cursor=pointer]: Contacts
+      - link "You do not have access to news database" [ref=f8e20] [cursor=pointer]: News
+      - link "Research" [ref=f8e21] [cursor=pointer]
+      - link "M&A deals" [ref=f8e22] [cursor=pointer]
+      - link "You do not have access to tenders database" [ref=f8e23] [cursor=pointer]: Tenders
+      - link "Countries or regions" [ref=f8e24] [cursor=pointer]
+    - navigation "Main menu" [ref=f8e25]:
+      - button "Companies Display databases" [ref=f8e27] [cursor=pointer]:
+        - img "Companies" [ref=f8e28]
+        - img "Display databases" [ref=f8e29]
+      - link "Search" [ref=f8e30] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search
+        - img "Search" [ref=f8e31]
+      - link "Results" [ref=f8e32] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/List
+        - img "Results" [ref=f8e33]
+      - link "Report" [ref=f8e34] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Report
+        - img "Report" [ref=f8e35]
+      - link "Tools" [ref=f8e36] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Tools
+        - img "Tools" [ref=f8e37]
+      - link "Alerts" [ref=f8e38] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Alerts
+        - img "Alerts" [ref=f8e39]
+      - link "Exports" [ref=f8e40] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Exports
+        - img "Exports" [ref=f8e41]
+      - link "My Orbis" [ref=f8e42] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Settings
+        - img "My Orbis" [ref=f8e43]
+  - generic [ref=f8e44]:
+    - heading "Search menu and summary" [level=1] [ref=f8e45]
+    - generic [ref=f8e47]:
+      - generic [ref=f8e48]:
+        - search [ref=f8e49]:
+          - generic [ref=f8e51]: Find a company
+          - searchbox "Find a company" [active] [ref=f8e52]: IE477441
+          - button "Delete" [ref=f8e207] [cursor=pointer]
+        - generic [ref=f8e212]: "-- no results found --"
+      - group "Actions" [ref=f8e53]:
+        - button "Start again" [ref=f8e54] [cursor=pointer]
+        - button "Save" [ref=f8e55] [cursor=pointer]
+    - generic [ref=f8e57]:
+      - region "Search summary" [ref=f8e59]:
+        - 'heading "Your search: 1 company" [level=3] [ref=f8e60]'
+        - table [ref=f8e61]:
+          - rowgroup [ref=f8e71]:
+            - 'row "Search step Result for: Step Search" [ref=f8e72]':
+              - columnheader "Search step" [ref=f8e73]
+              - columnheader "Result for:" [ref=f8e74]:
+                - generic [ref=f8e75]: "Result for:"
+              - columnheader "Step" [ref=f8e76]
+              - columnheader "Search" [ref=f8e77]
+              - cell [ref=f8e78]
+          - rowgroup [ref=f8e79]:
+            - 'group "Quick search on: LINKEDIN TECHNOLOGY UNLIMITED COMPANY" [ref=f8e80]':
+              - cell [ref=f8e81]
+              - cell "Delete" [ref=f8e82]:
+                - button "Delete" [ref=f8e83] [cursor=pointer]
+              - cell "Deactivate step" [ref=f8e84]:
+                - checkbox "Deactivate step" [checked] [ref=f8e85] [cursor=pointer]
+              - 'cell "1. Quick search on: LINKEDIN TECHNOLOGY UNLIMITED COMPANY" [ref=f8e87]'
+              - cell [ref=f8e88]
+              - cell "1" [ref=f8e89]
+              - cell "1" [ref=f8e90]
+              - cell [ref=f8e91]
+          - rowgroup [ref=f8e92]:
+            - 'row "Boolean search: 1 Refresh Total: 1" [ref=f8e93]':
+              - cell [ref=f8e94]
+              - 'cell "Boolean search: 1 Refresh" [ref=f8e95]':
+                - text: "Boolean search:"
+                - textbox "Search formula" [ref=f8e96]: "1"
+                - button "Refresh" [ref=f8e97]
+              - cell "Total:" [ref=f8e98]
+              - cell "1" [ref=f8e99]
+              - cell [ref=f8e100]
+        - link "view results Next" [ref=f8e102] [cursor=pointer]:
+          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/List
+          - text: view results
+          - img "Next" [ref=f8e103]
+      - region "Add or load search steps" [ref=f8e104]:
+        - generic [ref=f8e105]:
+          - tablist [ref=f8e106]:
+            - tab "Add a search step" [selected] [ref=f8e107] [cursor=pointer]:
+              - heading "Add a search step" [level=4] [ref=f8e108]
+              - paragraph [ref=f8e109]: Choose a search step from the list to add it to your search
+            - tab "Load a search" [ref=f8e110] [cursor=pointer]:
+              - heading "Load a search" [level=4] [ref=f8e111]
+              - paragraph [ref=f8e112]: Retrieve a search that you have saved
+            - tab "Load a company set" [ref=f8e113] [cursor=pointer]:
+              - heading "Load a company set" [level=4] [ref=f8e114]
+              - paragraph [ref=f8e115]: Retrieve a company set that you have saved
+            - listitem [ref=f8e116]
+          - tabpanel "Add a search step" [ref=f8e117]:
+            - generic [ref=f8e119]:
+              - searchbox "Find a search criterion" [ref=f8e121]
+              - button "Delete" [ref=f8e208] [cursor=pointer]
+            - navigation "Hierarchy of available searches." [ref=f8e123]:
+              - generic [ref=f8e124]:
+                - tree [ref=f8e127]:
+                  - treeitem "Favourites" [ref=f8e128] [cursor=pointer]:
+                    - generic [ref=f8e129]: Favourites
+                  - treeitem "Company" [ref=f8e130] [cursor=pointer]:
+                    - generic [ref=f8e131]: Company
+                  - treeitem "Identifiers" [ref=f8e132] [cursor=pointer]:
+                    - generic [ref=f8e133]: Identifiers
+                  - treeitem "Location" [ref=f8e134] [cursor=pointer]:
+                    - generic [ref=f8e135]: Location
+                  - treeitem "Activities and industry" [ref=f8e136] [cursor=pointer]:
+                    - generic [ref=f8e137]: Activities and industry
+                  - treeitem "Financials" [ref=f8e138] [cursor=pointer]:
+                    - generic [ref=f8e139]: Financials
+                  - treeitem "Directors, managers and advisors" [ref=f8e140] [cursor=pointer]:
+                    - generic [ref=f8e141]: Directors, managers and advisors
+                  - treeitem "Ownership" [ref=f8e142] [cursor=pointer]:
+                    - generic [ref=f8e143]: Ownership
+                  - treeitem "Stock data" [ref=f8e144] [cursor=pointer]:
+                    - generic [ref=f8e145]: Stock data
+                  - treeitem "Recent updates" [ref=f8e146] [cursor=pointer]:
+                    - generic [ref=f8e147]: Recent updates
+                  - treeitem "Notes and custom data" [ref=f8e148] [cursor=pointer]:
+                    - generic [ref=f8e149]: Notes and custom data
+                  - treeitem "Intellectual property" [ref=f8e150] [cursor=pointer]:
+                    - generic [ref=f8e151]: Intellectual property
+                - generic [ref=f8e155]:
+                  - grid [ref=f8e156]:
+                    - row "Add to favourite Company name" [ref=f8e157] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e158]
+                      - gridcell "Company name" [ref=f8e159]:
+                        - link "Company name" [ref=f8e160]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/CompanyName
+                    - row "Add to favourite Status" [ref=f8e161] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e162]
+                      - gridcell "Status" [ref=f8e163]:
+                        - link "Status" [ref=f8e164]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/Status
+                    - row "Add to favourite Standardized legal form" [ref=f8e165] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e166]
+                      - gridcell "Standardized legal form" [ref=f8e167]:
+                        - link "Standardized legal form" [ref=f8e168]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/StandardisedLegalForm
+                    - row "Add to favourite National legal form" [ref=f8e169] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e170]
+                      - gridcell "National legal form" [ref=f8e171]:
+                        - link "National legal form" [ref=f8e172]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/NationalLegalForm
+                    - row "Add to favourite Legal events" [ref=f8e173] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e174]
+                      - gridcell "Legal events" [ref=f8e175]:
+                        - link "Legal events" [ref=f8e176]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/LegalEvents
+                    - row "Add to favourite Number of employees" [ref=f8e177] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e178]
+                      - gridcell "Number of employees" [ref=f8e179]:
+                        - link "Number of employees" [ref=f8e180]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/NumberOfEmployees
+                    - row "Add to favourite Telephone and fax number" [ref=f8e181] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e182]
+                      - gridcell "Telephone and fax number" [ref=f8e183]:
+                        - link "Telephone and fax number" [ref=f8e184]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/Phone
+                    - row "Add to favourite Website, domain or e-mail" [ref=f8e185] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e186]
+                      - gridcell "Website, domain or e-mail" [ref=f8e187]:
+                        - link "Website, domain or e-mail" [ref=f8e188]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/WebsiteDomainEmail
+                    - row "Add to favourite Year of incorporation" [ref=f8e189] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e190]
+                      - gridcell "Year of incorporation" [ref=f8e191]:
+                        - link "Year of incorporation" [ref=f8e192]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/YearOfIncorporation
+                    - row "Add to favourite Size classification" [ref=f8e193] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e194]
+                      - gridcell "Size classification" [ref=f8e195]:
+                        - link "Size classification" [ref=f8e196]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/CompanyCategory
+                    - row "Add to favourite All companies with" [ref=f8e197] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e198]
+                      - gridcell "All companies with" [ref=f8e199]:
+                        - link "All companies with" [ref=f8e200]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/AllCompaniesWith
+                  - grid [ref=f8e201]:
+                    - row "Add to favourite Add search step" [ref=f8e202] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=f8e203]
+                      - gridcell "Add search step" [ref=f8e204]:
+                        - link "Add search step" [ref=f8e205]:
+                          - /url: "#"
+                          - text: All companies
+    - generic [ref=f8e206]: © 2026 Moody’s Analytics, Inc. and/or their licensors and affiliates. All rights reserved.
+  - img

@@ -1,0 +1,282 @@
+[
+ {
+  "return_id": 25384,
+  "lobbyist_id": 1006,
+  "lobbyist_name": "Q4PR",
+  "lobbyist_name_for_url": "q4pr",
+  "company_reg_no": "371427",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Mitchell O\u2019Connor",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Roy Dooney",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Lynda McQuaid",
+    "dpo_role": "Press Adviser",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Deirdre McDonnell",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Education and Skills"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Microsoft Ireland Operations Ltd",
+    "cro": "",
+    "client_id": 1740
+   }
+  ]
+ },
+ {
+  "return_id": 48354,
+  "lobbyist_id": 1006,
+  "lobbyist_name": "Q4PR",
+  "lobbyist_name_for_url": "q4pr",
+  "company_reg_no": "371427",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Joe McHugh",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Microsoft Ireland Operations Ltd",
+    "cro": "",
+    "client_id": 2517
+   }
+  ]
+ },
+ {
+  "return_id": 94106,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Microsoft Ireland Operations Ltd",
+    "cro": "",
+    "client_id": 5081
+   }
+  ]
+ },
+ {
+  "return_id": 96936,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Brian Leddin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Sasa Novak U\u00ed Chonch\u00fair",
+    "dpo_role": "Councillor",
+    "public_body": "Limerick City and County Council"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Microsoft Ireland Operations Ltd",
+    "cro": "",
+    "client_id": 5362
+   }
+  ]
+ },
+ {
+  "return_id": 96938,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Microsoft Ireland Operations Ltd",
+    "cro": "",
+    "client_id": 5363
+   }
+  ]
+ },
+ {
+  "return_id": 100216,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Louise O'Reilly",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Aodh\u00e1n \u00d3 R\u00edord\u00e1in",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Catherine Murphy",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Ged Nash",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Pearse Doherty",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "R\u00f3is\u00edn Shorthall",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Microsoft Ireland Operations Ltd",
+    "cro": "",
+    "client_id": 6094
+   }
+  ]
+ },
+ {
+  "return_id": 104187,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Louise O'Reilly",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Ivana Bacik",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Microsoft Ireland Operations Ltd",
+    "cro": "",
+    "client_id": 6461
+   }
+  ]
+ }
+]

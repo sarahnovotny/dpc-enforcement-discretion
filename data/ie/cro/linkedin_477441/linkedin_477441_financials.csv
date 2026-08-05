@@ -1,0 +1,68 @@
+# LinkedIn Ireland Unlimited Company (CRO no. 477441) -- CRO-filed Annual Report
+# and Financial Statements, extracted to close the Microsoft numerator/denominator
+# perimeter mismatch (peer review Moderate 24): Microsoft's DV1/DV2 already
+# includes LinkedIn's DPC decision (the EUR310m 2022 fine), but the Big Tech
+# panel's IV1/IV3 (Orbis-sourced) never captured an IE477441 Orbis record --
+# entry 43's Orbis census (2026-07-02) confirmed IE477441 "gone" from that
+# Orbis edition, and the 2026-07-06 Orbis re-check (data/ie/orbis_linkedin_check_
+# 2026-07-06/) confirms the record that DOES reappear (IE477442) is a separate,
+# non-operating shell entity, not IE477441. This corpus reconstructs IE477441's
+# own turnover + average-employees directly from its CRO-filed accounts instead.
+#
+# Provenance: 17 PDFs purchased from CORE (Companies Registration Office online
+# search) via guest checkout by Sarah Novotny, 2026-07-06. This corpus uses the
+# 8 annual-report financial statements (the B1/B1C annual-return-form PDFs and
+# duplicate CR26199651 -- byte-identical to CR26199509, `cmp` verified -- are
+# not extraction targets). Digital-text PDFs were read with pdfplumber; scanned
+# PDFs (no text layer; FY2018, FY2021, FY2022 -- the last one also crashes
+# pdfplumber's parser) were read visually page-by-page via the Read tool.
+# Every turnover/employee figure below carries the source PDF, the PDF page
+# number at which it appears (as would be passed to Read's `pages` parameter --
+# note this is offset +2 from the document's own printed page footer in every
+# filing, a constant front-matter offset, not a per-document quirk), and a
+# verbatim quote. Every comparative-year figure printed in an adjacent filing
+# was cross-checked against that year's own filed figure and matches exactly
+# (documented per-row below) -- independent corroboration that the extraction
+# is correct, not merely internally consistent.
+#
+# Presentation currency: USD throughout the corpus (LinkedIn Ireland's own
+# note 1 "Basis of Accounting": "These financial statements are presented in
+# US$ because that is the currency of the primary economic environment in
+# which the Company operates" -- FY2021 filing, PDF p.17). Conversion to EUR
+# is NOT baked into this corpus (raw USD as filed); the assembler applies the
+# repo's existing ECB year-end rate convention (data/ie/manual/ecb_fx_yearend.csv,
+# same file collect_guo_size.py uses for ctl1) at merge time.
+#
+# Panel-year mapping = CLOSING-DATE-WITHIN-YEAR (consistent with the panel's
+# Orbis convention and with Microsoft's own June-FYE IE entities): FY ended
+# 31 Dec Y -> panel year Y for 2018-2022. The company changed its FYE to 30
+# June during 2023-2024: the filed financial PERIOD ended 30 June 2024 is an
+# 18-MONTH period from 1 January 2023 (confirmed from the tangible/intangible/
+# right-of-use-asset notes' "At 1 January 2023" opening balances) to 30 June
+# 2024 -> panel year 2024, period_months=18, NOT pro-rated (recorded as filed).
+# The subsequent FY ended 30 June 2025 -> panel year 2025. CALENDAR 2023 GETS
+# NO LINKEDIN ADDITION: no LinkedIn financial year closes in calendar 2023 --
+# it is subsumed into the 18-month 2024 period. This is a structural absence
+# (documented here and in the assembler/README), not a data gap -- there is
+# no panel_year=2023 row in this corpus and none should ever be added.
+#
+# FY2017 (CR26199629) is a boundary-context row only: it predates the panel's
+# 2018 start year and is never merged into any panel year (in_window=0). It is
+# retained because its own comparative-year employee figure (1,103) exactly
+# matches the "2017" comparative column in the FY2018 filing, corroborating
+# the FY2018 extraction.
+#
+# Fail-loud plausibility guard (enforced in scripts/assemble_bigtech_panel.py,
+# load_linkedin_gapfill): raw turnover for every in_window row must exceed
+# USD 1e9 -- catches gross unit mistakes (e.g. th-USD vs USD, or a stray
+# decimal-point error). All 7 in-window rows clear this by a wide margin
+# (USD 2.17bn-8.94bn).
+panel_year,period_start,period_end,period_months,turnover,turnover_ccy,avg_employees,source_file,source_page_turnover,source_page_employees,source_quote_turnover,source_quote_employees,in_window,note
+2017,2017-01-01,2017-12-31,12,1574850048,USD,1103,CR26199629-IN2338716.pdf,12,31,"Profit and Loss Account and Statement of Comprehensive Income Year Ended 31 December 2017: 'Turnover 2 1,574,850,048' (2017 column; 2016 comparative 1,345,523,607).","Note 8 'Employee information': 'The monthly average number of persons employed by the company (including directors) during the year, analysed by category was as follows: ... Administration and support 147 / Sales, marketing and distribution 956 / 1,103' (2017 total; 2016 comparative 911).",0,"OUT-OF-WINDOW context row only (predates panel start year 2018) -- never merged into any panel year. Scanned PDF, visually read. Note: FY2018's own filing restates this year's turnover as 1,574,916,557 ('2017 as restated') -- a small ($66,509) restatement difference vs this FY2017 filing's own reported 1,574,850,048; immaterial and irrelevant since this row is never merged, but flagged for transparency. The 1,103 employee figure DOES match the FY2018 filing's '2017' comparative column exactly (cross-check confirmed)."
+2018,2018-01-01,2018-12-31,12,2167730868,USD,1296,CR26199627-IN2338718.pdf,12,36,"Profit and Loss Account and Statement of Comprehensive Income Year Ended 31 December 2018: 'Turnover 3 2,167,730,868' (2018 column; 2017-as-restated comparative 1,574,916,557).","Note 9 'Employee information': 'The monthly average number of persons employed by the company (including directors) during the year, analysed by category was as follows: ... Administration and support 178 / Sales, marketing and distribution 1,118 / 1,296' (2018 total; 2017 comparative 1,103).",1,"Scanned PDF, visually read (Read tool, pages parameter). Turnover cross-check: matches the FY2019 filing's '2018' comparative column (2,167,730,868) exactly. Employees cross-check: 2017 comparative (1,103) matches the FY2017 filing's own reported total exactly."
+2019,2019-01-01,2019-12-31,12,2761128849,USD,1611,CR26199630-IN2338720.pdf,14,38,"Profit and Loss Account and Statement of Comprehensive Income Year Ended 31 December 2019: 'Turnover 2 2,761,128,849' (2019 column; 2018 comparative 2,167,730,868).","Note 8 'Employee information': 'The monthly average number of persons employed by the Company (including directors) during the year, analysed by category was as follows: ... Administration and support 194 / Sales, marketing and distribution 1,417 / 1,611' (2019 total; 2018 comparative 1,296).",1,"Digital-text PDF (pdfplumber). Turnover cross-check: 2018 comparative (2,167,730,868) matches the FY2018 filing's own reported turnover exactly. Employees cross-check: 2018 comparative (1,296) matches the FY2018 filing's own reported total exactly. Also matches the FY2020 filing's '2019' comparative column (turnover 2,761,128,849; employees 1,611) exactly."
+2020,2020-01-01,2020-12-31,12,3243650508,USD,1810,CR26199641-IN2338723.pdf,14,33,"Profit and Loss Account and Statement of Comprehensive Income Year Ended 31 December 2020: 'Turnover 2 3,243,650,508' (2020 column; 2019 comparative 2,761,128,849).","Note 8 'Employee information': 'The monthly average number of persons employed by the Company (including directors) during the year, analysed by category was as follows: ... Administration and support 199 / Sales, marketing and distribution 1,611 / 1,810' (2020 total; 2019 comparative 1,611).",1,"Digital-text PDF (pdfplumber). Turnover and employee 2019 comparatives both match the FY2019 filing's own reported figures exactly. Also matches the FY2021 filing's '2020' comparative column (turnover 3,243,650,508; employees 1,810) exactly."
+2021,2021-01-01,2021-12-31,12,4624886911,USD,1787,CR26199646-IN2338725.pdf,14,32,"Profit and Loss Account and Statement of Comprehensive Income Year Ended 31 December 2021: 'Turnover 2 4,624,886,911' (2021 column; 2020 comparative 3,243,650,508).","Note 7 'Employee information': 'The monthly average number of persons employed by the Company (including directors) during the year, analysed by category was as follows: ... Administration and support 211 / Sales, marketing and distribution 1,576 / 1,787' (2021 total; 2020 comparative 1,810).",1,"Scanned PDF, visually read (Read tool, pages parameter). Turnover and employee 2020 comparatives both match the FY2020 filing's own reported figures exactly. Also matches the FY2022 filing's '2021' comparative column (turnover 4,624,886,911; employees 1,787) exactly."
+2022,2022-01-01,2022-12-31,12,5301428386,USD,2236,CR26199653-IN2338727.pdf,13,30,"Profit and Loss Account and Statement of Comprehensive Income Year Ended 31 December 2022: 'Turnover 2 5,301,428,386' (2022 column; 2021 comparative 4,624,886,911).","Note 7 'Employee information': 'The monthly average number of persons employed by the Company (including directors) during the year, analysed by category was as follows: ... Administration and support 216 / Sales, marketing and distribution 2,020 / 2,236' (2022 total; 2021 comparative 1,787).",1,"Scanned PDF (pdfplumber PdfminerException on this file specifically -- visually read via the Read tool). Turnover and employee 2021 comparatives both match the FY2021 filing's own reported figures exactly. Also matches the 18-month period-ended-30-June-2024 filing's '2022' comparative column (turnover 5,301,428,386; employees 2,236) exactly -- see that row's note."
+2024,2023-01-01,2024-06-30,18,8936461616,USD,2135,CR26199509-IN2338711.pdf,14,30,"Profit and Loss Account and Statement of Comprehensive Income, Period Ended 30 June 2024: 'Turnover 2 8,936,461,616' (period-ended-30-June-2024 column; FY-ended-31-Dec-2022 comparative 5,301,428,386). Period start (1 January 2023) confirmed from Note 10.1/10.2/12 tangible/right-of-use/intangible-asset rollforwards, each opening 'At 1 January 2023'.","Note 7 'Employee information': 'The monthly average number of persons employed by the Company (including directors) during the period, analysed by category was as follows: ... Administration and support 187 / Sales, marketing and distribution 1,948 / 2,135' (period-ended-30-June-2024 total; FY-ended-31-Dec-2022 comparative 2,236).",1,"Digital-text PDF (pdfplumber). CR26199651-IN2338729.pdf is byte-identical to this file (`cmp` verified, same size 2,902,270 bytes) -- a duplicate CORE order, not extracted separately. 18-MONTH PERIOD, NOT PRO-RATED: turnover and average-employee figures are recorded exactly as filed for the full 18-month span (1 Jan 2023 - 30 Jun 2024); the FYE change to 30 June means NO LinkedIn financial year closes in calendar 2023 -- there is no panel_year=2023 row, by design (structural absence, not a data gap). Comparative column (labelled '2022' by the filing, i.e. the prior FY ended 31 Dec 2022) matches the FY2022 filing's own reported turnover (5,301,428,386) and employees (2,236) exactly."
+2025,2024-07-01,2025-06-30,12,6584289760,USD,2061,CR26199655-IN2338731.pdf,14,31,"Profit and Loss Account and Statement of Comprehensive Income, Year Ended 30 June 2025: 'Turnover 2 6,584,289,760' (year-ended-30/06/2025 column; period-ended-30/06/2024 comparative 8,936,461,616).","Note 8 'Employee Information': 'The monthly average number of persons employed by the Company (including directors) during the period, analysed by category was as follows: ... Administration and support 170 / Sales, marketing and distribution 1,891 / 2,061' (year-ended-30/06/2025 total; period-ended-30/06/2024 comparative 2,135).",1,"Digital-text PDF (pdfplumber; Docusign-executed copy, envelope ID banner on every page, does not affect extracted figures). First full 12-month year on the new 30-June FYE. Turnover and employee comparatives for the prior 18-month period (8,936,461,616 / 2,135) both match the 2024 filing's own reported figures exactly."

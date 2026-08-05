@@ -1,0 +1,237 @@
+{
+ "api_host": "https://api.lobbying.ie",
+ "page_size": 100,
+ "panel_years": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "pull_date": "2026-07-06",
+ "channel": "client_field_supplementary (Mod 23)",
+ "note": "Searches queryText=<distinctive brand token> (the API's `client` param takes a numeric ID, not a name string \u2014 see fetch_org_returns_by_client docstring), then keeps only rows whose raw Clients[].Name exact-matches the firm's own committed name variant(s). Returns already present in the registrant-name pull's returns_raw/<firm>.json are excluded (client channel = additional returns only); overlap counts are stamped per firm below. The CRO recall audit (cro_recall_audit) checks every pre-filter candidate row's client Cro against the repo-derived firm CRO map and fails loud on any name-filter recall miss.",
+ "firms": {
+  "alphabet": {
+   "match_names": [
+    "Google Ireland Limited"
+   ],
+   "query_tokens": [
+    "Google"
+   ],
+   "client_matched_total": 21,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 21
+  },
+  "apple": {
+   "match_names": [
+    "Apple Distribution International",
+    "Apple Distribution International Ltd."
+   ],
+   "query_tokens": [
+    "Apple"
+   ],
+   "client_matched_total": 0,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 0
+  },
+  "amazon": {
+   "match_names": [
+    "Amazon Web Services",
+    "Amazon Ireland Support Services Limited",
+    "Amazon UK Services Ltd."
+   ],
+   "query_tokens": [
+    "Amazon"
+   ],
+   "client_matched_total": 22,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 22
+  },
+  "meta": {
+   "match_names": [
+    "Meta Platforms Ireland Ltd",
+    "Facebook Ireland Limited"
+   ],
+   "query_tokens": [
+    "Meta",
+    "Facebook"
+   ],
+   "client_matched_total": 2,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 2
+  },
+  "microsoft": {
+   "match_names": [
+    "Microsoft Ireland Operations Ltd"
+   ],
+   "query_tokens": [
+    "Microsoft",
+    "LinkedIn"
+   ],
+   "client_matched_total": 7,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 7
+  },
+  "bytedance": {
+   "match_names": [
+    "TikTok",
+    "TikTok Technology Limited"
+   ],
+   "query_tokens": [
+    "TikTok"
+   ],
+   "client_matched_total": 1,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 1,
+   "previous_client_matched_total": 0,
+   "previous_pull_date": "2026-07-06"
+  },
+  "xcorp": {
+   "match_names": [
+    "Twitter International Company"
+   ],
+   "query_tokens": [
+    "Twitter",
+    "X Corp"
+   ],
+   "client_matched_total": 0,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 0
+  },
+  "roadget": {
+   "match_names": [
+    "Infinite Styles Ecommerce Limited T/A SHEIN"
+   ],
+   "query_tokens": [
+    "SHEIN"
+   ],
+   "client_matched_total": 0,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 0
+  },
+  "booking": {
+   "match_names": [
+    "Booking",
+    "Booking.com",
+    "Priceline"
+   ],
+   "query_tokens": [
+    "Booking",
+    "Priceline"
+   ],
+   "client_matched_total": 1,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 1
+  },
+  "pinterest": {
+   "match_names": [
+    "Pinterest"
+   ],
+   "query_tokens": [
+    "Pinterest"
+   ],
+   "client_matched_total": 0,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 0
+  },
+  "snap": {
+   "match_names": [
+    "Snap Inc",
+    "Snapchat",
+    "Snap Group"
+   ],
+   "query_tokens": [
+    "Snap",
+    "Snapchat"
+   ],
+   "client_matched_total": 0,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 0
+  },
+  "alibaba": {
+   "match_names": [
+    "Alibaba",
+    "AliExpress"
+   ],
+   "query_tokens": [
+    "Alibaba",
+    "AliExpress"
+   ],
+   "client_matched_total": 0,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 0
+  },
+  "pdd": {
+   "match_names": [
+    "Temu",
+    "PDD",
+    "Whaleco"
+   ],
+   "query_tokens": [
+    "Temu",
+    "PDD",
+    "Whaleco"
+   ],
+   "client_matched_total": 0,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 0
+  },
+  "boi": {
+   "match_names": [
+    "The Governor and Company of the Bank of Ireland",
+    "Bank of Ireland Group plc"
+   ],
+   "query_tokens": [
+    "Bank",
+    "Governor"
+   ],
+   "client_matched_total": 0,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 0
+  },
+  "viec": {
+   "match_names": [
+    "VIEC Ltd"
+   ],
+   "query_tokens": [
+    "VIEC"
+   ],
+   "client_matched_total": 0,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 0
+  },
+  "vodafone_ie": {
+   "match_names": [
+    "Vodafone Ireland"
+   ],
+   "query_tokens": [
+    "Vodafone"
+   ],
+   "client_matched_total": 0,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 0
+  },
+  "centric": {
+   "match_names": [
+    "Centric Health",
+    "Primacare",
+    "Centric"
+   ],
+   "query_tokens": [
+    "Centric",
+    "Primacare"
+   ],
+   "client_matched_total": 1,
+   "overlap_with_registrant_pull": 0,
+   "additional_returns": 1
+  }
+ },
+ "cro_audit": {
+  "result": "pass",
+  "n_checked": 4299
+ }
+}

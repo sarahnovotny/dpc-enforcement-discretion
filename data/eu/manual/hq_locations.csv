@@ -1,0 +1,14 @@
+company,tier,eu_emea_hq_country,eu_emea_hq_city,notes
+Alphabet,DMA gatekeeper,IE,Dublin,Google EU HQ
+Amazon,DMA gatekeeper,LU,Luxembourg City,Amazon EU HQ
+Apple,DMA gatekeeper,IE,Cork,Apple EU operations HQ
+ByteDance,DMA gatekeeper,IE,Dublin,TikTok EU HQ (also London for EMEA)
+Meta,DMA gatekeeper,IE,Dublin,Meta EU HQ
+Microsoft,DMA gatekeeper,IE,Dublin,Microsoft EU operations HQ
+Booking Holdings,DMA gatekeeper,NL,Amsterdam,Booking.com HQ
+X Corp,DSA VLOP,IE,Dublin,X/Twitter EU HQ (verify — may have changed post-acquisition)
+Snap Inc.,DSA VLOP,GB,London,Snap EMEA HQ — not EU; verify EU entity location
+Pinterest Inc.,DSA VLOP,IE,Dublin,Pinterest EU HQ
+Alibaba,DSA VLOP,NL,Amsterdam,AliExpress EU entity (verify)
+PDD Holdings,DSA VLOP,IE,Dublin,Temu EU entity (verify)
+Roadget (Shein),DSA VLOP,IE,Dublin,Shein EU entity (verify)

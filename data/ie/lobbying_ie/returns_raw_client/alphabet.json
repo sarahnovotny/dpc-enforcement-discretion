@@ -1,0 +1,832 @@
+[
+ {
+  "return_id": 3187,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 6,
+  "period_start": "2015-09-01T00:00:00+00:00",
+  "period_end": "2015-12-31T00:00:00+00:00",
+  "year": 2015,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Alex White",
+    "dpo_role": "Minister",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 263
+   }
+  ]
+ },
+ {
+  "return_id": 3712,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 6,
+  "period_start": "2015-09-01T00:00:00+00:00",
+  "period_end": "2015-12-31T00:00:00+00:00",
+  "year": 2015,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jan O'Sullivan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Neil Ward",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Ciaran Cannon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 301
+   }
+  ]
+ },
+ {
+  "return_id": 3719,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 6,
+  "period_start": "2015-09-01T00:00:00+00:00",
+  "period_end": "2015-12-31T00:00:00+00:00",
+  "year": 2015,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eoghan Murphy",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education and Skills"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 300
+   }
+  ]
+ },
+ {
+  "return_id": 5849,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Brian Hayes",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Se\u00e1n Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Lorcan Fullam",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 453
+   }
+  ]
+ },
+ {
+  "return_id": 5855,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Lorcan Fullam",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 454
+   }
+  ]
+ },
+ {
+  "return_id": 5857,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Enda Kenny",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 455
+   }
+  ]
+ },
+ {
+  "return_id": 9324,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Rory Montgomery",
+    "dpo_role": "Second Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Conor Gouldsbury",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Noel Waters",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Marion Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Lorcan Fullam",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Katherine Licken",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 750
+   }
+  ]
+ },
+ {
+  "return_id": 9326,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Noel Waters",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Marion Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Justice and Equality"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 751
+   }
+  ]
+ },
+ {
+  "return_id": 9327,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Noel Waters",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Marion Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Justice and Equality"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 752
+   }
+  ]
+ },
+ {
+  "return_id": 9329,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mark Griffin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 753
+   }
+  ]
+ },
+ {
+  "return_id": 9332,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Helen Dixon",
+    "dpo_role": "Data Protection Commissioner",
+    "public_body": "The Office of the Data Protection Commissioner"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 755
+   }
+  ]
+ },
+ {
+  "return_id": 13647,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Mitchell O'Connor",
+    "dpo_role": "Minister",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Alan Cantwell",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Dermot Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Katherine Licken",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 1017
+   }
+  ]
+ },
+ {
+  "return_id": 13653,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Mitchell O'Connor",
+    "dpo_role": "Minister",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Dermot Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 1015
+   }
+  ]
+ },
+ {
+  "return_id": 13655,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Mitchell O'Connor",
+    "dpo_role": "Minister",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Dermot Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Alan Cantwell",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 1016
+   }
+  ]
+ },
+ {
+  "return_id": 17952,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Denis Naughten",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Suzanne Coogan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 1314
+   }
+  ]
+ },
+ {
+  "return_id": 17953,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 1315
+   }
+  ]
+ },
+ {
+  "return_id": 17954,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 1316
+   }
+  ]
+ },
+ {
+  "return_id": 21736,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eoghan Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 1546
+   }
+  ]
+ },
+ {
+  "return_id": 21737,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Denis Naughten",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Suzanne Coogan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Ross Elwood",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Ciar\u00e1n \u00d3 h\u00d3b\u00e1in",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Conor Gouldsbury",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 1547
+   }
+  ]
+ },
+ {
+  "return_id": 25539,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Pat Breen",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 1751
+   }
+  ]
+ },
+ {
+  "return_id": 25540,
+  "lobbyist_id": 29,
+  "lobbyist_name": "Ryan Meade",
+  "lobbyist_name_for_url": "ryan-meade",
+  "company_reg_no": "",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Pat Breen",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ],
+  "clients": [
+   {
+    "name": "GOOGLE IRELAND LIMITED",
+    "cro": "368047",
+    "client_id": 1750
+   }
+  ]
+ }
+]

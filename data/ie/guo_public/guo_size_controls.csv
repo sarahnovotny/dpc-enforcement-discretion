@@ -1,0 +1,68 @@
+# ctl1 -- GUO (global ultimate owner) parent size corpus for the 2 control-cohort
+# firms with public consolidated parents: Bank of Ireland Group plc (firm_id=boi,
+# own GUO) and Vodafone Group plc (firm_id=vodafone_ie, GUO of the IE operating
+# subsidiary). centric and viec get NO rows here: centric is private-equity-held
+# with no public consolidated accounts at the Primary Slainte level; viec's GUO
+# is Newco Emera (FR) with no public consolidated FS. See dpc_capacity.csv for
+# the sibling-corpus comment-block pattern this file follows.
+# Both firms report natively in EUR -- revenue_ccy is EUR for every row and NO
+# FX conversion is applied (the ECB-GBP conversion mentioned in the task brief
+# is moot for this corpus).
+# revenue_m = total consolidated revenue/income in MILLIONS of EUR (BOI: "Total
+# operating income", the consolidated-income-statement subtotal before
+# insurance-claims/opex deduction; Vodafone: "Revenue", the income-statement top
+# line).
+# FY mapping: BOI is calendar-FY (year ended 31 Dec) -- direct mapping, panel
+# year = FY. Coverage: 8/8 (2018-2025).
+# Vodafone's FY ends 31 March; mapped to the calendar year containing MOST of
+# the FY = FY-end-year minus 1 (FY2019, ended 2019-03-31, -> calendar 2018;
+# ... FY2025, ended 2025-03-31, -> calendar 2024). Net effects: (a) calendar
+# 2025 has NO Vodafone row -- FY2026 (which would map to it) is unpublished at
+# collection date (2026-07-06); (b) the collected FY2018 figure (EUR46,571m,
+# ended 2018-03-31) maps to calendar 2017, which is BEFORE the panel window
+# (2018-2025) -- it is omitted here, not represented as a row. Net coverage:
+# 7/8 (calendar 2018-2024).
+# Basis breaks (as-originally-reported figure recorded per FY; restated
+# comparators noted in `note` only, never used as the row's value):
+#  - BOI: IFRS4 -> IFRS17 restatement at FY2022/FY2023 (BOI adopted IFRS17 on
+#    1-Jan-2023). FY2022 row keeps the AS-ORIGINALLY-REPORTED IFRS4 figure
+#    (3,609); the FY2023 AR's IFRS17-restated comparator (3,114) is noted only.
+#  - Vodafone: Spain/Italy discontinued-operations perimeter break at
+#    FY2023/FY2024 (calendar 2022/2023). Calendar-2021 and calendar-2022 rows
+#    keep the AS-ORIGINALLY-REPORTED full-group figures (45,580 / 45,706); the
+#    FY2024 AR's continuing-operations-only restated comparators (37,010 /
+#    37,672) are noted only. Calendar 2023-2024 rows (36,717 / 37,448) exist
+#    ONLY on the continuing-operations basis -- no full-group figure was ever
+#    published for those two FYs (the disposals had already occurred / were in
+#    progress), so there is no "as-originally-reported" alternative for them.
+# src_quality = filing for all 15 rows: company-published audited annual report
+# PDF (own investor-relations site) for 13 rows; the FCA National Storage
+# Mechanism's regulatory-filed copy of the same audited annual report for the
+# 2 Vodafone FY2024/FY2025 rows (investors.vodafone.com serves those two years
+# only through an interactive HTML viewer with no discoverable direct-PDF
+# link -- the NSM copy is the official regulatory equivalent).
+# employees: not collected for this corpus (blank throughout) -- ctl1 uses
+# turnover only, same convention as guo_size_public.csv.
+# Verification method: every PDF fetched directly via curl (standard desktop
+# User-Agent) from the company's own IR site or the FCA NSM, then inspected
+# with pdftotext -layout; one report (BOI FY2025) has an obfuscated/subsetted
+# PDF font that defeats pdftotext, so that page was rendered at 250dpi
+# (pdftoppm) and read visually to confirm the figure. No third-party
+# aggregator (Statista, Macrotrends, etc.) was used anywhere in this corpus.
+# Curated 2026-07-06 (research fan-out); Mod 22 / PROCESS_LOG ctl1 batch.
+firm_id,year,revenue_m,revenue_ccy,employees,fiscal_year_end,src,quote,src_quality,note
+boi,2018,3747,EUR,,2018-12-31,https://investorrelations.bankofireland.com/app/uploads/BOI-Annual-Report-2018.pdf,"Consolidated income statement (for the year ended 31 December 2018), columns '2018 / 2017': ""Total operating income 3,747 4,603"" (2018 = 3,747).",filing,"Calendar FY = panel year, direct mapping. Basis: pre-IFRS17 (IFRS4)."
+boi,2019,5557,EUR,,2019-12-31,https://investorrelations.bankofireland.com/app/uploads/BOI-Annual-Report-2019.pdf,"Consolidated income statement (for the year ended 31 December 2019), columns '2019 / 2018': ""Total operating income 5,557 3,747"" (2019 = 5,557; 2018 comparator matches the FY2018 report).",filing,Basis: IFRS4.
+boi,2020,4335,EUR,,2020-12-31,https://investorrelations.bankofireland.com/app/uploads/BOI-Annual-Report-2020.pdf,"Consolidated income statement (for the year ended 31 December 2020), columns '2020 / Restated¹ 2019': ""Total operating income 4,335 5,557"" (2020 = 4,335; 2019 comparator unchanged despite the 'Restated¹' flag, which affects only sub-lines below Total operating income).",filing,Basis: IFRS4.
+boi,2021,6078,EUR,,2021-12-31,https://investorrelations.bankofireland.com/app/uploads/Annual-Report-for-the-Year-Ended-31-December-2021.pdf,"Consolidated income statement (for the year ended 31 December 2021), columns '2021 / Restated¹ 2020': ""Total operating income 6,078 4,335"" (2021 = 6,078; 2020 comparator matches, same restatement caveat as the FY2020 row).",filing,Basis: IFRS4.
+boi,2022,3609,EUR,,2022-12-31,https://investorrelations.bankofireland.com/app/uploads/Bank-of-Ireland-Annual-Report-2022.pdf,"Consolidated income statement (for the year ended 31 December 2022), columns '2022 / 2021': ""Total operating income 3,609 6,078"" (2022 = 3,609, AS ORIGINALLY REPORTED under IFRS4; 2021 comparator matches the FY2021 report).",filing,"BASIS BREAK: BOI adopted IFRS17 (replacing IFRS4) on 1-Jan-2023. The FY2023 AR restates this FY2022 comparator to EUR3,114m (IFRS17 basis, ~14% lower -- insurance-result reclassification). This row keeps the AS-ORIGINALLY-REPORTED IFRS4 figure (3,609) per ctl1 convention; the restated 3,114 value is recorded here for documentation ONLY and is not used."
+boi,2023,4460,EUR,,2023-12-31,https://investorrelations.bankofireland.com/app/uploads/HoldCo-Annual-Report-2023-WEB.pdf,"Consolidated income statement (for the year ended 31 December 2023), columns '2023 / Restated¹ 2022': ""Total operating income 4,460 3,114"" (2023 = 4,460; 2022 comparator = 3,114, the IFRS17-restated value documented in the FY2022 row's note).",filing,Basis: IFRS17 (first year on this basis).
+boi,2024,4413,EUR,,2024-12-31,https://investorrelations.bankofireland.com/app/uploads/Annual-Report-HoldCo-2024-Web.pdf,"Consolidated income statement (for the year ended 31 December 2024), columns '2024 / 2023': ""Total operating income 4,413 4,460"" (2024 = 4,413; 2023 comparator matches the FY2023 report, no further restatement).",filing,Basis: IFRS17.
+boi,2025,4165,EUR,,2025-12-31,https://investorrelations.bankofireland.com/app/uploads/Annual-Report-HoldCo-2025-WEB.pdf,"Consolidated income statement (for the year ended 31 December 2025), columns '2025 / 2024': ""Total operating income 4,165 4,413"" (2025 = 4,165; 2024 comparator matches the FY2024 report).",filing,Basis: IFRS17. Read visually from a 250-dpi render of PDF page 288 -- this report's embedded/subsetted font defeats pdftotext/pdfplumber text extraction (glyph codepoints do not map to correct characters).
+vodafone_ie,2018,43666,EUR,,2019-03-31,https://investors.vodafone.com/~/media/files/v/vodafone-ir/documents/performance/financial-results/2019/vodafone-full-annual-report-2019.pdf,"Consolidated income statement, for the years ended 31 March, columns '2019 / 2018 / 2017': ""Revenue 43,666 46,571 47,631"" (FY2019 = 43,666; FY2018 comparator matches the FY2018 report).",filing,"FY2019 (ended 2019-03-31) mapped to calendar 2018 per majority-of-FY convention (Apr-Dec 2018 = 9 of 12 FY months). Full-group basis (incl. Vodafone Spain & Italy, pre-FY2024 discontinued-ops restatement)."
+vodafone_ie,2019,44974,EUR,,2020-03-31,https://investors.vodafone.com/~/media/files/v/vodafone-ir/documents/performance/financial-results/2020/vodafone-annual-report-2020.pdf,"Consolidated income statement, for the years ended 31 March, columns '2020 / 2019 / 2018': ""Revenue 44,974 43,666 46,571"" (FY2020 = 44,974; FY2019 comparator matches).",filing,FY2020 mapped to calendar 2019 (majority-of-FY). Full-group basis.
+vodafone_ie,2020,43809,EUR,,2021-03-31,https://investors.vodafone.com/~/media/files/v/vodafone-ir/documents/performance/financial-results/2021/vodafone-annual-report-2021.pdf,"Consolidated income statement, for the years ended 31 March, columns '2021 / 2020 / 2019': ""Revenue 43,809 44,974 43,666"" (FY2021 = 43,809; FY2020 comparator matches).",filing,FY2021 mapped to calendar 2020 (majority-of-FY). Full-group basis.
+vodafone_ie,2021,45580,EUR,,2022-03-31,https://investors.vodafone.com/~/media/files/v/vodafone-ir/documents/performance/financial-results/2022/vodafone-2022-annual-report.pdf,"Consolidated income statement, for the years ended 31 March, columns '2022 / 2021 / 2020': ""Revenue 45,580 43,809 44,974"" (FY2022 = 45,580, AS ORIGINALLY REPORTED full-group incl. Spain & Italy; FY2021 comparator matches).",filing,"FY2022 mapped to calendar 2021 (majority-of-FY). BASIS BREAK: following the Spain/Italy disposals, the FY2024 AR restates this figure (continuing-operations only) to EUR37,010m. This row keeps the AS-ORIGINALLY-REPORTED full-group figure (45,580) per ctl1 convention; the restated 37,010 value is recorded here for documentation ONLY and is not used."
+vodafone_ie,2022,45706,EUR,,2023-03-31,https://investors.vodafone.com/~/media/files/v/vodafone-ir/documents/performance/financial-results/2023/vodafone-fy23-annual-report.pdf,"Consolidated income statement, for the years ended 31 March, columns '2023 / Re-presented¹ 2022 / Re-presented¹ 2021': ""Revenue 45,706 45,580 43,809"" (FY2023 = 45,706, AS ORIGINALLY REPORTED full-group; the 'Re-presented¹' label is an unrelated Indus Towers held-for-sale reclassification the report itself states has no impact on previously reported revenue).",filing,"FY2023 mapped to calendar 2022 (majority-of-FY). BASIS BREAK: the FY2024 AR restates this figure (continuing-operations only, Spain/Italy reclassified as discontinued) to EUR37,672m. This row keeps the AS-ORIGINALLY-REPORTED full-group figure (45,706) per ctl1 convention; the restated 37,672 value is recorded here for documentation ONLY and is not used."
+vodafone_ie,2023,36717,EUR,,2024-03-31,https://data.fca.org.uk/artefacts/NSM/Portal/NI-000097578/NI-000097578.pdf,"Consolidated income statement, for the years ended 31 March, columns '2024 / Re-presented¹ 2023 / Re-presented¹ 2022': ""Revenue 36,717 37,672 37,010"" (FY2024 = 36,717); footnote: 'The results for the year ended 31 March 2023 have been re-presented to reflect that the results of Vodafone Spain and Vodafone Italy are now reported as discontinued operations.'",filing,FY2024 mapped to calendar 2023 (majority-of-FY). BASIS BREAK (perimeter): CONTINUING-OPERATIONS-ONLY basis (Spain & Italy excluded) -- no full-group figure exists for this FY since both disposals had already occurred / were in progress; this is the only citable figure available for calendar 2023. Access route: fetched via the FCA National Storage Mechanism (regulatory-filed copy of the same audited AR); investors.vodafone.com serves this FY only via an interactive HTML viewer with no discoverable direct-PDF link. src_quality=filing (official regulatory filing of the audited report).
+vodafone_ie,2024,37448,EUR,,2025-03-31,https://data.fca.org.uk/artefacts/NSM/Portal/NI-000121966/NI-000121966.pdf,"Consolidated income statement, for the years ended 31 March, columns '2025 / 2024 / 2023': ""Revenue 37,448 36,717 37,672"" (FY2025 = 37,448; FY2024 and FY2023 comparators both match the FY2024 report exactly).",filing,FY2025 mapped to calendar 2024 (majority-of-FY). Continuing-operations-only basis (same perimeter as the FY2024 row; no full-group figure obtainable). Same FCA NSM access-route note as the FY2024 (calendar-2023) row. Calendar year 2025 has NO Vodafone row: FY2026 (would map to calendar 2025) is unpublished at collection date (2026-07-06).

@@ -1,0 +1,52 @@
+# EDPB Article 65 binding decisions involving Irish-LSA Big Tech controllers.
+# Source: public EDPB binding decision documents + press releases, verified 2026-06-21.
+# dv2_draft_eur: DPC draft fine (€) as recorded in the BD; 0 = OBSERVED zero (the DPC's
+#   draft proposed no fine; recorded as 0 since 2026-07-06, Mod 15); BLANK = genuinely
+#   unknown (draft amount not verifiable from public sources), never an implied zero.
+# dv2_final_eur: final fine imposed by DPC following the BD.
+# Verification method: EDPB.europa.eu (403 on direct PDF fetch), EDPB press releases,
+#   IAPP, noyb.eu, dataprotection.ie press releases, Cleary Cyberwatch, SCL, TwoBirds.
+# Note on dv2_draft: figures are the DPC's proposed amount *before* EDPB intervention.
+#   Where BD instructs the DPC to impose a fine that the DPC had not proposed (BD 1/2023),
+#   dv2_draft_eur records the observed €0 as 0 (recoded 2026-07-06, Mod 15; the pre-2026-07-06
+#   convention of leaving such rows blank is SUPERSEDED).
+#   Where the draft amount is genuinely undisclosed in public sources (BD 2/2023),
+#   dv2_draft_eur is left blank (a true unknown, not a zero).
+#   Where BD upheld the draft fine amount unchanged (BD 5/2022), dv2_draft = dv2_final.
+# 2026-07-06 (Mod 15, review-major-fixes Task 6):
+#   (1) meta/2023/EDPB 1/2023 dv2_draft_eur recoded blank -> 0. The row's own
+#       note already documents this as an OBSERVED zero (DPC's draft proposed
+#       no fine at all; EDPB BD 1/2023, adopted 13 Apr 2023, instructed the
+#       fine from scratch), not an unverified/unknown amount -- it must
+#       participate in firm-year sums instead of being silently excluded by
+#       min_count=1. Contrast with bytedance/2023/EDPB 2/2023, whose blank
+#       stays blank: that row's own note documents a genuinely UNVERIFIED
+#       draft amount (not disclosed in public sources), a true unknown, not
+#       an observed zero -- the two blanks were never the same thing and
+#       must not be recoded alike.
+#   (2) dv2_draft_lo_eur / dv2_draft_hi_eur added (midpoint convention). Only
+#       rows whose own note already documents range/"up to" semantics are
+#       given real (non-degenerate) endpoints:
+#         - meta/2021/EDPB 1/2021 (WhatsApp): note documents a EUR30-50M range
+#           -> lo=30,000,000 hi=50,000,000. dv2_draft is recomputed at load
+#           time (scripts/assemble_bigtech_panel.py load_art65) as the
+#           midpoint (40,000,000), superseding the raw lower-bound figure
+#           previously carried in dv2_draft_eur.
+#         - meta/2022/EDPB 2/2022 (Instagram): note documents an "up to
+#           EUR405M" ceiling with NO documented floor -> hi=405,000,000,
+#           lo left blank (not fabricated as 0 or as the ceiling itself).
+#           Since only one endpoint is documented, load_art65 does NOT
+#           recompute a midpoint for this row; dv2_draft_eur stays at the
+#           single recorded value (405,000,000).
+#       Every other row (single point value, or genuinely unknown) is left
+#       with lo=hi=value (or lo=hi=blank for bytedance's unverified row) --
+#       the default identity case, not a reinterpretation of that row's
+#       semantics.
+firm_id,year,binding_decision,dv2_draft_eur,dv2_draft_lo_eur,dv2_draft_hi_eur,dv2_final_eur,note
+meta,2021,EDPB 1/2021,30000000,30000000,50000000,225000000,"WhatsApp transparency (Art 12-14 GDPR); DPC draft proposed €30-50M range (Polish DPA objected to range); EDPB instructed increase; final €225M. Range endpoints carried in dv2_draft_lo_eur/dv2_draft_hi_eur (30M/50M); the panel dv2_draft is the MIDPOINT (40M), computed at load time by load_art65 (scripts/assemble_bigtech_panel.py) -- this CSV's dv2_draft_eur cell is superseded by that computation (Mod 15, 2026-07-06; the pre-2026-07-06 convention used the lower bound, 30M). Sources: EDPB press release 2021-09-02; IAPP 2021-09-02; DPC press release 2021-09-02"
+meta,2022,EDPB 2/2022,405000000,,405000000,405000000,"Instagram child data (Art 5/6/12/13/25 GDPR); DPC draft proposed up to €405M — verified: DPC press release 2022-09-15 states explicitly 'The DPC's original draft decision had recommended a fine of up to €405 million'; EDPB BD 2/2022 (adopted 28 Jul 2022) upheld fine amount but required addition of Art 6(1) infringement (€20M component of total); final unchanged at €405M. Sources: DPC press release 2022-09-15 (dataprotection.ie); EDPB press release 2022-09-15; IAPP 2022-09-15"
+meta,2023,EDPB 3/2022,36000000,36000000,36000000,210000000,"Facebook legal basis for behavioural advertising (Art 5/6/12/13 GDPR); DPC draft had upper-limit of €36M for transparency infringements; EDPB found it not effective/proportionate/dissuasive, instructed significantly higher fine; final €210M for Facebook service. Sources: Cleary Cyberwatch 2023-01; TwoBirds 2023-01; SCL 2023-01; EDPB BD 3/2022 adopted 5 Dec 2022"
+meta,2023,EDPB 4/2022,23000000,23000000,23000000,180000000,"Instagram legal basis for behavioural advertising (Art 5/6/12/13 GDPR); DPC draft had upper-limit of €23M for transparency infringements; EDPB instructed significantly higher fine; final €180M for Instagram service. Sources: Cleary Cyberwatch 2023-01; TwoBirds 2023-01; EDPB BD 4/2022 adopted 5 Dec 2022"
+meta,2023,EDPB 5/2022,5500000,5500000,5500000,5500000,"WhatsApp lawful basis for service improvement (Art 5/6/12/13 GDPR); DPC draft proposed €5.5M; EDPB upheld fine amount, added Art 5(1)(a) fairness infringement but left fine unchanged; final €5.5M. Sources: noyb.eu 2023-01-19; IAPP 2023-01-19; DPC press release 2023-01-19; EDPB BD 5/2022 adopted 5 Dec 2022"
+meta,2023,EDPB 1/2023,0,0,0,1200000000,"Facebook EU-US data transfers via SCCs (Art 46(1) GDPR); DPC did NOT intend to impose fine in draft; EDPB instructed DPC to impose fine (EDPB BD 13 Apr 2023); starting point 20-100% of legal max; final €1.2B (largest GDPR fine ever). dv2_draft_eur recoded 0 (was blank) 2026-07-06: DPC draft proposed €0/no fine -- an OBSERVED zero (Mod 15), not missing data. Sources: EDPB press release 2023-05-22; DPC final decision 2023-05-12; IAPP 2023-05-22; TwoBirds 2023-05"
+bytedance,2023,EDPB 2/2023,,,,345000000,"TikTok child data processing / dark patterns (Art 5/12/13/24/25 GDPR); DPC draft fine amount not publicly disclosed in available sources; EDPB BD 2 Aug 2023 added Art 5(1)(a) fairness infringement; final €345M. dv2_draft_eur left blank: could not verify from public sources -- a genuine unknown, NOT recoded (contrast with meta/2023/EDPB 1/2023 above). Sources: DPC press release 2023-09-01; EDPB press release 2023-09-01; IAPP 2023-09-01"

@@ -1,0 +1,32 @@
+[
+ {
+  "return_id": 93149,
+  "lobbyist_id": 1006,
+  "lobbyist_name": "Q4PR",
+  "lobbyist_name_for_url": "q4pr",
+  "company_reg_no": "371427",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Gary Gannon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ],
+  "clients": [
+   {
+    "name": "TIKTOK TECHNOLOGY LIMITED",
+    "cro": "635755",
+    "client_id": 5032
+   }
+  ]
+ }
+]

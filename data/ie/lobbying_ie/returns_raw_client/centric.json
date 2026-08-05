@@ -1,0 +1,32 @@
+[
+ {
+  "return_id": 102498,
+  "lobbyist_id": 884,
+  "lobbyist_name": "PricewaterhouseCoopers",
+  "lobbyist_name_for_url": "pricewaterhousecoopers",
+  "company_reg_no": "",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Orla Fitzpatrick",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "The Office of the Revenue Commissioners"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Centric Health",
+    "cro": "",
+    "client_id": 6044
+   }
+  ]
+ }
+]

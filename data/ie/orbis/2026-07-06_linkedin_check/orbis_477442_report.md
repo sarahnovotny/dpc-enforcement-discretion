@@ -1,0 +1,537 @@
+- generic [active] [ref=f4e1]:
+  - link "Skip to main content" [ref=f4e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - status [ref=f4e3]
+  - banner [ref=f4e4]:
+    - generic [ref=f4e5]:
+      - link "Moody's" [ref=f4e6] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies
+        - img "Moody's" [ref=f4e7]
+      - generic [ref=f4e8]: Orbis Europe
+    - list [ref=f4e9]:
+      - button "YOUR ACCOUNT" [ref=f4e10] [cursor=pointer]:
+        - img [ref=f4e11]
+        - text: dyn324451-scg3t8s
+        - img [ref=f4e12]
+  - generic [ref=f4e15]:
+    - group [ref=f4e17]:
+      - link "Select companies database" [ref=f4e18] [cursor=pointer]: Companies
+      - link "Select contacts database" [ref=f4e19] [cursor=pointer]: Contacts
+      - link "You do not have access to news database" [ref=f4e20] [cursor=pointer]: News
+      - link "Research" [ref=f4e21] [cursor=pointer]
+      - link "M&A deals" [ref=f4e22] [cursor=pointer]
+      - link "You do not have access to tenders database" [ref=f4e23] [cursor=pointer]: Tenders
+      - link "Countries or regions" [ref=f4e24] [cursor=pointer]
+    - navigation "Main menu" [ref=f4e25]:
+      - button "Companies Display databases" [ref=f4e27] [cursor=pointer]:
+        - img "Companies" [ref=f4e28]
+        - img "Display databases" [ref=f4e29]
+      - link "Search" [ref=f4e30] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search
+        - img "Search" [ref=f4e31]
+      - link "Results" [ref=f4e32] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/List
+        - img "Results" [ref=f4e33]
+      - link "Report" [ref=f4e34] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Report
+        - img "Report" [ref=f4e35]
+      - link "Tools" [ref=f4e36] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Tools
+        - img "Tools" [ref=f4e37]
+      - link "Alerts" [ref=f4e38] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Alerts
+        - img "Alerts" [ref=f4e39]
+      - link "Exports" [ref=f4e40] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Exports
+        - img "Exports" [ref=f4e41]
+      - link "My Orbis" [ref=f4e42] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Settings
+        - img "My Orbis" [ref=f4e43]
+  - generic [ref=f4e46]:
+    - generic [ref=f4e47]:
+      - button "menu toggler" [ref=f4e49] [cursor=pointer]
+      - generic [ref=f4e50]: Report
+    - generic [ref=f4e52]:
+      - button "Complete book" [ref=f4e54]:
+        - generic "Complete book" [ref=f4e55] [cursor=pointer]:
+          - generic [ref=f4e56]: Complete book
+      - generic [ref=f4e57]:
+        - searchbox "search" [ref=f4e62]
+        - region "Chapter selection" [ref=f4e66]:
+          - tree [ref=f4e67]:
+            - treeitem "Contents" [ref=f4e68] [cursor=pointer]
+            - treeitem "Key information" [ref=f4e69] [cursor=pointer]
+            - treeitem "Company profile" [ref=f4e70] [cursor=pointer]
+            - group
+            - treeitem "Financials" [ref=f4e71] [cursor=pointer]
+            - group
+            - treeitem "Financials for listed companies" [ref=f4e72] [cursor=pointer]
+            - group
+            - treeitem "Peer comparison" [ref=f4e73] [cursor=pointer]
+            - treeitem "Agency ratings" [ref=f4e74] [cursor=pointer]
+            - group
+            - treeitem "Stock data" [ref=f4e75] [cursor=pointer]
+            - group
+            - treeitem "Funds" [ref=f4e76] [cursor=pointer]
+            - group
+            - treeitem "Directors, managers & advisors" [ref=f4e77] [cursor=pointer]
+            - group
+            - treeitem "Corporate ownership" [ref=f4e78] [cursor=pointer]
+            - group
+            - treeitem "Intellectual property" [ref=f4e79] [cursor=pointer]
+            - group
+            - treeitem "Royalties agreements" [ref=f4e80] [cursor=pointer]
+            - treeitem "News & deals" [ref=f4e81] [cursor=pointer]
+            - group
+            - treeitem "Research" [ref=f4e82] [cursor=pointer]
+            - treeitem "Original documents" [ref=f4e83] [cursor=pointer]
+            - group
+            - treeitem "Notes & custom data" [ref=f4e84] [cursor=pointer]
+            - group
+  - generic [ref=f4e85]:
+    - region "Actions" [ref=f4e89]:
+      - toolbar [ref=f4e91]:
+        - button "Actions" [ref=f4e92] [cursor=pointer]
+        - button "Explore" [ref=f4e93] [cursor=pointer]
+      - generic [ref=f4e95]:
+        - button "Export to Excel" [ref=f4e96] [cursor=pointer]:
+          - generic [ref=f4e97]: Excel
+        - button "Export to PDF" [ref=f4e98] [cursor=pointer]:
+          - generic [ref=f4e99]: PDF
+      - link "th USD Default currency (USD)" [ref=f4e102] [cursor=pointer]:
+        - /url: "#"
+        - text: th USD
+        - img "Default currency (USD)" [ref=f4e103]
+    - generic [ref=f4e105]:
+      - region "Company quick overview" [ref=f4e106]:
+        - rowgroup [ref=f4e111]:
+          - row "logo Add an alert Select this company 0 Add a note LINKEDIN TECHNOLOGY UNLIMITED COMPANY DUBLIN, Ireland" [ref=f4e112]:
+            - cell "logo" [ref=f4e113]:
+              - img "logo" [ref=f4e114]
+            - cell "Add an alert Select this company 0 Add a note LINKEDIN TECHNOLOGY UNLIMITED COMPANY DUBLIN, Ireland" [ref=f4e115]:
+              - list [ref=f4e116]:
+                - listitem [ref=f4e117]:
+                  - switch "Add an alert" [ref=f4e118] [cursor=pointer]
+                - listitem [ref=f4e119]:
+                  - checkbox "Select this company" [ref=f4e120] [cursor=pointer]
+                  - text: "0"
+                - listitem [ref=f4e121]:
+                  - button "Add a note" [ref=f4e122] [cursor=pointer]
+              - generic [ref=f4e123]: LINKEDIN TECHNOLOGY UNLIMITED COMPANY
+              - text: DUBLIN, Ireland
+          - 'row "Active BvD ID: IE477442 Orbis ID: 082310196 Private The Global Ultimate Owner of this controlled subsidiary is MICROSOFT CORPORATION" [ref=f4e124]':
+            - 'cell "Active BvD ID: IE477442 Orbis ID: 082310196" [ref=f4e125]':
+              - text: Active
+              - strong [ref=f4e126]: "BvD ID:"
+              - text: IE477442
+              - strong [ref=f4e127]: "Orbis ID:"
+              - text: "082310196"
+            - cell "Private The Global Ultimate Owner of this controlled subsidiary is MICROSOFT CORPORATION" [ref=f4e128]:
+              - text: Private
+              - text: The Global Ultimate Owner of this controlled subsidiary is
+              - link "MICROSOFT CORPORATION" [ref=f4e129] [cursor=pointer]:
+                - /url: "#"
+      - region "Main" [ref=f4e130]:
+        - table [ref=f4e131]:
+          - rowgroup [ref=f4e134]:
+            - row [ref=f4e135]:
+              - cell [ref=f4e136]
+            - row "Previous Next Key information" [ref=f4e137]:
+              - cell "Previous Next Key information" [ref=f4e138]:
+                - generic [ref=f4e140]:
+                  - link "Previous" [ref=f4e141] [cursor=pointer]:
+                    - /url: "#MYCUSTOMVARIABLES"
+                    - img "Previous" [ref=f4e142]
+                  - link "Next" [ref=f4e143] [cursor=pointer]:
+                    - /url: "#CONTACTINFORMATION"
+                    - img "Next" [ref=f4e144]
+                  - text: Key information
+            - row [ref=f4e145]:
+              - cell [ref=f4e146]
+        - generic [ref=f4e148]:
+          - list [ref=f4e149]:
+            - listitem [ref=f4e150]:
+              - table [ref=f4e151]:
+                - rowgroup [ref=f4e154]:
+                  - 'row "70 SIR JOHN ROGERSON''S QUAY D02 R296 DUBLIN Ireland Legal form: Private unlimited company Activity: Corporate, Business Services Date of incorporation: 11/11/2009 Previous name: LINKEDIN TECHNOLOGY until 11/11/2009" [ref=f4e155]':
+                    - 'cell "70 SIR JOHN ROGERSON''S QUAY D02 R296 DUBLIN Ireland Legal form: Private unlimited company Activity: Corporate, Business Services Date of incorporation: 11/11/2009 Previous name: LINKEDIN TECHNOLOGY until 11/11/2009" [ref=f4e156]':
+                      - table [ref=f4e157]:
+                        - rowgroup [ref=f4e162]:
+                          - 'row "70 SIR JOHN ROGERSON''S QUAY D02 R296 DUBLIN Ireland Legal form: Private unlimited company Activity: Corporate, Business Services Date of incorporation: 11/11/2009" [ref=f4e163]':
+                            - cell "70 SIR JOHN ROGERSON'S QUAY D02 R296 DUBLIN Ireland" [ref=f4e164]:
+                              - table [ref=f4e165]:
+                                - rowgroup [ref=f4e168]:
+                                  - row "70 SIR JOHN ROGERSON'S QUAY" [ref=f4e169]:
+                                    - cell "70 SIR JOHN ROGERSON'S QUAY" [ref=f4e170]
+                                  - row "D02 R296 DUBLIN" [ref=f4e171]:
+                                    - cell "D02 R296 DUBLIN" [ref=f4e172]
+                                  - row "Ireland" [ref=f4e173]:
+                                    - cell "Ireland" [ref=f4e174]
+                            - cell [ref=f4e175]
+                            - 'cell "Legal form: Private unlimited company Activity: Corporate, Business Services Date of incorporation: 11/11/2009" [ref=f4e176]':
+                              - table [ref=f4e177]:
+                                - rowgroup [ref=f4e182]:
+                                  - 'row "Legal form: Private unlimited company" [ref=f4e183]':
+                                    - cell "Legal form:" [ref=f4e184]
+                                    - cell [ref=f4e185]
+                                    - cell "Private unlimited company" [ref=f4e186]
+                                  - 'row "Activity: Corporate, Business Services" [ref=f4e187]':
+                                    - cell "Activity:" [ref=f4e188]
+                                    - cell [ref=f4e189]
+                                    - cell "Corporate, Business Services" [ref=f4e190]
+                                  - 'row "Date of incorporation: 11/11/2009" [ref=f4e191]':
+                                    - cell "Date of incorporation:" [ref=f4e192]
+                                    - cell [ref=f4e193]
+                                    - cell "11/11/2009" [ref=f4e194]
+                          - row [ref=f4e195]:
+                            - cell [ref=f4e196]
+                          - row:
+                            - cell:
+                              - table
+                            - cell
+                            - cell:
+                              - table
+                          - row [ref=f4e197]:
+                            - cell [ref=f4e198]
+                          - 'row "Previous name: LINKEDIN TECHNOLOGY until 11/11/2009" [ref=f4e199]':
+                            - 'cell "Previous name: LINKEDIN TECHNOLOGY until 11/11/2009" [ref=f4e200]'
+                          - row:
+                            - cell
+          - list [ref=f4e201]:
+            - listitem [ref=f4e202]:
+              - table [ref=f4e203]:
+                - rowgroup [ref=f4e207]:
+                  - row "Operating revenue (Turnover) for 2025" [ref=f4e208]:
+                    - cell "Operating revenue (Turnover) for 2025" [ref=f4e209]
+                  - row [ref=f4e210]:
+                    - cell [ref=f4e211]
+                  - row "No data available" [ref=f4e212]:
+                    - cell "No data available" [ref=f4e213]
+            - listitem [ref=f4e214]:
+              - table [ref=f4e215]:
+                - rowgroup [ref=f4e219]:
+                  - row "P/L [=Net Income] for 2025" [ref=f4e220]:
+                    - cell "P/L [=Net Income] for 2025" [ref=f4e221]
+                  - row "$ 1.13 m Variation +575%" [ref=f4e222]:
+                    - cell "$ 1.13 m" [ref=f4e223]
+                    - cell "Variation +575%" [ref=f4e224]:
+                      - img "Variation" [ref=f4e225]
+                      - text: +575%
+              - link "More information about P/L [=Net Income]" [ref=f4e226] [cursor=pointer]:
+                - /url: "#"
+                - text: More
+            - listitem [ref=f4e227]
+          - list [ref=f4e228]:
+            - listitem [ref=f4e229]:
+              - table [ref=f4e507]:
+                - rowgroup [ref=f4e512]:
+                  - row "Ownership" [ref=f4e513]:
+                    - cell "Ownership" [ref=f4e514]
+                  - row "3 shareholders" [ref=f4e515]:
+                    - cell "3" [ref=f4e516]
+                    - cell [ref=f4e517]
+                    - cell "shareholders" [ref=f4e518]
+                  - row "1 subsidiary" [ref=f4e519]:
+                    - cell "1" [ref=f4e520]
+                    - cell [ref=f4e521]
+                    - cell "subsidiary" [ref=f4e522]
+                  - row "863 companies in the corporate group" [ref=f4e523]:
+                    - cell "863" [ref=f4e524]
+                    - cell [ref=f4e525]
+                    - cell "companies in the corporate group" [ref=f4e526]
+              - link "More information about Corporate group" [ref=f4e527] [cursor=pointer]:
+                - /url: "#"
+                - text: More
+            - listitem [ref=f4e230]:
+              - table [ref=f4e231]:
+                - rowgroup [ref=f4e235]:
+                  - row "PEPs and sanctions" [ref=f4e236]:
+                    - cell "PEPs and sanctions" [ref=f4e237]
+                  - row "This company is not the same or similar to a risk relevant name" [ref=f4e238]:
+                    - cell [ref=f4e239]
+                    - cell "This company is not the same or similar to a risk relevant name" [ref=f4e240]
+            - listitem [ref=f4e241]:
+              - table [ref=f4e242]:
+                - rowgroup [ref=f4e246]:
+                  - row "Modelled data" [ref=f4e247]:
+                    - cell "Modelled data" [ref=f4e248]
+                    - cell [ref=f4e249]
+                  - row "Operating revenue $ 10.0" [ref=f4e250]:
+                    - cell "Operating revenue" [ref=f4e251]
+                    - cell "$ 10.0" [ref=f4e252]
+                  - row "Number of employees 0" [ref=f4e253]:
+                    - cell "Number of employees" [ref=f4e254]
+                    - cell "0" [ref=f4e255]
+                  - row "Total assets $ 164 m" [ref=f4e256]:
+                    - cell "Total assets" [ref=f4e257]
+                    - cell "$ 164 m" [ref=f4e258]
+            - listitem [ref=f4e259]:
+              - table [ref=f4e528]:
+                - rowgroup [ref=f4e531]:
+                  - row "Management" [ref=f4e532]:
+                    - cell "Management" [ref=f4e533]
+                  - row "Mr Steven Liang Chun Chen" [ref=f4e534]:
+                    - cell "Mr Steven Liang Chun Chen" [ref=f4e535]:
+                      - link "Mr Steven Liang Chun Chen" [ref=f4e536] [cursor=pointer]:
+                        - /url: "#"
+                  - row "Ms Suzanne Mary Duke" [ref=f4e537]:
+                    - cell "Ms Suzanne Mary Duke" [ref=f4e538]:
+                      - link "Ms Suzanne Mary Duke" [ref=f4e539] [cursor=pointer]:
+                        - /url: "#"
+                  - row "+ 5 more" [ref=f4e540]:
+                    - cell "+ 5 more" [ref=f4e541]
+              - link "More information" [ref=f4e542] [cursor=pointer]:
+                - /url: "#"
+                - text: More
+            - listitem [ref=f4e260]:
+              - table [ref=f4e261]:
+                - rowgroup [ref=f4e267]:
+                  - row "News stories since last year" [ref=f4e268]:
+                    - cell "News stories since last year" [ref=f4e269]
+                  - row "0 negative stories" [ref=f4e270]:
+                    - cell [ref=f4e271]
+                    - cell "0" [ref=f4e272]
+                    - cell [ref=f4e273]
+                    - cell "negative stories" [ref=f4e274]
+                  - row "1 stories in total" [ref=f4e275]:
+                    - cell "1" [ref=f4e276]
+                    - cell [ref=f4e277]
+                    - cell "stories in total" [ref=f4e278]
+              - link "More information about Negative news" [ref=f4e279] [cursor=pointer]:
+                - /url: "#"
+                - text: More
+          - table [ref=f4e280]:
+            - rowgroup [ref=f4e283]:
+              - row [ref=f4e284]:
+                - cell [ref=f4e285]
+          - list [ref=f4e286]:
+            - listitem [ref=f4e287]:
+              - table [ref=f4e288]:
+                - rowgroup [ref=f4e291]:
+                  - row [ref=f4e292]:
+                    - cell [ref=f4e293]:
+                      - generic [ref=f4e294]: Financial profile
+                      - button "Unconsolidated, Local registry filing" [ref=f4e296] [cursor=pointer]
+                      - table [ref=f4e298]:
+                        - rowgroup [ref=f4e310]:
+                          - row "30/06/2025 USD 30/06/2024 USD 31/12/2022 USD 31/12/2021 USD 31/12/2020 USD" [ref=f4e311]:
+                            - cell [ref=f4e312]
+                            - cell "30/06/2025 USD" [ref=f4e313]:
+                              - paragraph [ref=f4e314]:
+                                - text: 30/06/2025
+                                - text: USD
+                            - cell [ref=f4e315]
+                            - cell "30/06/2024 USD" [ref=f4e316]:
+                              - paragraph [ref=f4e317]:
+                                - text: 30/06/2024
+                                - text: USD
+                            - cell [ref=f4e318]
+                            - cell "31/12/2022 USD" [ref=f4e319]:
+                              - paragraph [ref=f4e320]:
+                                - text: 31/12/2022
+                                - text: USD
+                            - cell [ref=f4e321]
+                            - cell "31/12/2021 USD" [ref=f4e322]:
+                              - paragraph [ref=f4e323]:
+                                - text: 31/12/2021
+                                - text: USD
+                            - cell [ref=f4e324]
+                            - cell "31/12/2020 USD" [ref=f4e325]:
+                              - paragraph [ref=f4e326]:
+                                - text: 31/12/2020
+                                - text: USD
+                          - 'row "Exchange rate: EUR/USD 12 months Unqualified Local GAAP 1.17200 18 months Unqualified Local GAAP 1.07050 12 months Unqualified Local GAAP 1.06660 12 months Unqualified Local GAAP 1.13260 12 months Unqualified Local GAAP 1.22710" [ref=f4e327]':
+                            - 'cell "Exchange rate: EUR/USD" [ref=f4e328]':
+                              - generic [ref=f4e329]: "Exchange rate: EUR/USD"
+                            - cell "12 months Unqualified Local GAAP 1.17200" [ref=f4e330]:
+                              - paragraph [ref=f4e331]:
+                                - text: 12 months
+                                - text: Unqualified
+                                - text: Local GAAP
+                                - text: "1.17200"
+                            - cell [ref=f4e332]
+                            - cell "18 months Unqualified Local GAAP 1.07050" [ref=f4e333]:
+                              - paragraph [ref=f4e334]:
+                                - text: 18 months
+                                - text: Unqualified
+                                - text: Local GAAP
+                                - text: "1.07050"
+                            - cell [ref=f4e335]
+                            - cell "12 months Unqualified Local GAAP 1.06660" [ref=f4e336]:
+                              - paragraph [ref=f4e337]:
+                                - text: 12 months
+                                - text: Unqualified
+                                - text: Local GAAP
+                                - text: "1.06660"
+                            - cell [ref=f4e338]
+                            - cell "12 months Unqualified Local GAAP 1.13260" [ref=f4e339]:
+                              - paragraph [ref=f4e340]:
+                                - text: 12 months
+                                - text: Unqualified
+                                - text: Local GAAP
+                                - text: "1.13260"
+                            - cell [ref=f4e341]
+                            - cell "12 months Unqualified Local GAAP 1.22710" [ref=f4e342]:
+                              - paragraph [ref=f4e343]:
+                                - text: 12 months
+                                - text: Unqualified
+                                - text: Local GAAP
+                                - text: "1.22710"
+                          - row "P/L before tax 1,550,332 Evolution 2,161,253 Evolution 443,685 Evolution -69,460 Evolution -1,759,905" [ref=f4e344]:
+                            - cell "P/L before tax" [ref=f4e345]:
+                              - generic [ref=f4e346]: P/L before tax
+                            - cell "1,550,332" [ref=f4e347]
+                            - cell "Evolution" [ref=f4e348]:
+                              - img "Evolution" [ref=f4e349]
+                            - cell "2,161,253" [ref=f4e350]
+                            - cell "Evolution" [ref=f4e351]:
+                              - img "Evolution" [ref=f4e352]
+                            - cell "443,685" [ref=f4e353]
+                            - cell "Evolution" [ref=f4e354]:
+                              - img "Evolution" [ref=f4e355]
+                            - cell "-69,460" [ref=f4e356]
+                            - cell "Evolution" [ref=f4e357]:
+                              - img "Evolution" [ref=f4e358]
+                            - cell "-1,759,905" [ref=f4e359]
+                          - row "P/L for period [=Net income] 1,127,463 Evolution 250,481 Evolution 320,099 Evolution -79,442 Evolution -1,805,015" [ref=f4e360]:
+                            - cell "P/L for period [=Net income]" [ref=f4e361]:
+                              - generic [ref=f4e362]: P/L for period [=Net income]
+                            - cell "1,127,463" [ref=f4e363]
+                            - cell "Evolution" [ref=f4e364]:
+                              - img "Evolution" [ref=f4e365]
+                            - cell "250,481" [ref=f4e366]
+                            - cell "Evolution" [ref=f4e367]:
+                              - img "Evolution" [ref=f4e368]
+                            - cell "320,099" [ref=f4e369]
+                            - cell "Evolution" [ref=f4e370]:
+                              - img "Evolution" [ref=f4e371]
+                            - cell "-79,442" [ref=f4e372]
+                            - cell "Evolution" [ref=f4e373]:
+                              - img "Evolution" [ref=f4e374]
+                            - cell "-1,805,015" [ref=f4e375]
+                          - row "Total assets 163,451,250 Evolution 162,663,714 Evolution 161,983,526 Evolution 161,204,143 Evolution 164,412,584" [ref=f4e376]:
+                            - cell "Total assets" [ref=f4e377]:
+                              - generic [ref=f4e378]: Total assets
+                            - cell "163,451,250" [ref=f4e379]
+                            - cell "Evolution" [ref=f4e380]:
+                              - img "Evolution" [ref=f4e381]
+                            - cell "162,663,714" [ref=f4e382]
+                            - cell "Evolution" [ref=f4e383]:
+                              - img "Evolution" [ref=f4e384]
+                            - cell "161,983,526" [ref=f4e385]
+                            - cell "Evolution" [ref=f4e386]:
+                              - img "Evolution" [ref=f4e387]
+                            - cell "161,204,143" [ref=f4e388]
+                            - cell "Evolution" [ref=f4e389]:
+                              - img "Evolution" [ref=f4e390]
+                            - cell "164,412,584" [ref=f4e391]
+                          - row "Shareholders funds 162,834,320 Evolution 162,319,529 Evolution 161,735,244 Evolution 161,113,527 Evolution 162,488,061" [ref=f4e392]:
+                            - cell "Shareholders funds" [ref=f4e393]:
+                              - generic [ref=f4e394]: Shareholders funds
+                            - cell "162,834,320" [ref=f4e395]
+                            - cell "Evolution" [ref=f4e396]:
+                              - img "Evolution" [ref=f4e397]
+                            - cell "162,319,529" [ref=f4e398]
+                            - cell "Evolution" [ref=f4e399]:
+                              - img "Evolution" [ref=f4e400]
+                            - cell "161,735,244" [ref=f4e401]
+                            - cell "Evolution" [ref=f4e402]:
+                              - img "Evolution" [ref=f4e403]
+                            - cell "161,113,527" [ref=f4e404]
+                            - cell "Evolution" [ref=f4e405]:
+                              - img "Evolution" [ref=f4e406]
+                            - cell "162,488,061" [ref=f4e407]
+                          - row "Current ratio (x) 59.16 Evolution 98.13 n.s. n.s. 52.08" [ref=f4e408]:
+                            - cell "Current ratio (x)" [ref=f4e409]:
+                              - generic [ref=f4e410]: Current ratio (x)
+                            - cell "59.16" [ref=f4e411]
+                            - cell "Evolution" [ref=f4e412]:
+                              - img "Evolution" [ref=f4e413]
+                            - cell "98.13" [ref=f4e414]
+                            - cell [ref=f4e415]
+                            - cell "n.s." [ref=f4e416]
+                            - cell [ref=f4e417]
+                            - cell "n.s." [ref=f4e418]
+                            - cell [ref=f4e419]
+                            - cell "52.08" [ref=f4e420]
+                          - row "ROE using P/L before tax (%) 0.95 Evolution 0.89 Evolution 0.27 Evolution -0.04 Evolution -1.08" [ref=f4e421]:
+                            - cell "ROE using P/L before tax (%)" [ref=f4e422]:
+                              - generic [ref=f4e423]: ROE using P/L before tax (%)
+                            - cell "0.95" [ref=f4e424]
+                            - cell "Evolution" [ref=f4e425]:
+                              - img "Evolution" [ref=f4e426]
+                            - cell "0.89" [ref=f4e427]
+                            - cell "Evolution" [ref=f4e428]:
+                              - img "Evolution" [ref=f4e429]
+                            - cell "0.27" [ref=f4e430]
+                            - cell "Evolution" [ref=f4e431]:
+                              - img "Evolution" [ref=f4e432]
+                            - cell "-0.04" [ref=f4e433]
+                            - cell "Evolution" [ref=f4e434]:
+                              - img "Evolution" [ref=f4e435]
+                            - cell "-1.08" [ref=f4e436]
+                          - row "ROCE using P/L before tax (%) 0.95 Evolution 0.98 Evolution 0.28 Evolution -0.04 Evolution -1.08" [ref=f4e437]:
+                            - cell "ROCE using P/L before tax (%)" [ref=f4e438]:
+                              - generic [ref=f4e439]: ROCE using P/L before tax (%)
+                            - cell "0.95" [ref=f4e440]
+                            - cell "Evolution" [ref=f4e441]:
+                              - img "Evolution" [ref=f4e442]
+                            - cell "0.98" [ref=f4e443]
+                            - cell "Evolution" [ref=f4e444]:
+                              - img "Evolution" [ref=f4e445]
+                            - cell "0.28" [ref=f4e446]
+                            - cell "Evolution" [ref=f4e447]:
+                              - img "Evolution" [ref=f4e448]
+                            - cell "-0.04" [ref=f4e449]
+                            - cell "Evolution" [ref=f4e450]:
+                              - img "Evolution" [ref=f4e451]
+                            - cell "-1.08" [ref=f4e452]
+                          - row "Solvency ratio (Asset based) (%) 99.62 Evolution 99.79 Evolution 99.85 Evolution 99.94 Evolution 98.83" [ref=f4e453]:
+                            - cell "Solvency ratio (Asset based) (%)" [ref=f4e454]:
+                              - generic [ref=f4e455]: Solvency ratio (Asset based) (%)
+                            - cell "99.62" [ref=f4e456]
+                            - cell "Evolution" [ref=f4e457]:
+                              - img "Evolution" [ref=f4e458]
+                            - cell "99.79" [ref=f4e459]
+                            - cell "Evolution" [ref=f4e460]:
+                              - img "Evolution" [ref=f4e461]
+                            - cell "99.85" [ref=f4e462]
+                            - cell "Evolution" [ref=f4e463]:
+                              - img "Evolution" [ref=f4e464]
+                            - cell "99.94" [ref=f4e465]
+                            - cell "Evolution" [ref=f4e466]:
+                              - img "Evolution" [ref=f4e467]
+                            - cell "98.83" [ref=f4e468]
+                      - link "More" [ref=f4e470] [cursor=pointer]:
+                        - /url: "#"
+          - list [ref=f4e471]:
+            - listitem [ref=f4e472]:
+              - table [ref=f4e473]:
+                - rowgroup [ref=f4e476]:
+                  - row "Payment risk score summary" [ref=f4e477]:
+                    - cell "Payment risk score summary" [ref=f4e478]
+                  - row "Your subscription does not allow you to access this section" [ref=f4e479]:
+                    - cell "Your subscription does not allow you to access this section" [ref=f4e480]
+          - list [ref=f4e481]:
+            - listitem [ref=f4e482]:
+              - table [ref=f4e483]:
+                - rowgroup [ref=f4e486]:
+                  - row "Latest negative news" [ref=f4e487]:
+                    - cell "Latest negative news" [ref=f4e488]
+                  - row "25/05/2024 AQM LinkedIn Reviewing MCA Order After Fined For Flouting Beneficial Ownership Norms 23/05/2024 AQM LinkedIn reviewing order after RoC fines it for violating beneficial-owner rules [Mint (New Delhi)]" [ref=f4e489]:
+                    - cell "25/05/2024 AQM LinkedIn Reviewing MCA Order After Fined For Flouting Beneficial Ownership Norms 23/05/2024 AQM LinkedIn reviewing order after RoC fines it for violating beneficial-owner rules [Mint (New Delhi)]" [ref=f4e490]:
+                      - table [ref=f4e491]:
+                        - rowgroup [ref=f4e496]:
+                          - row "25/05/2024 AQM LinkedIn Reviewing MCA Order After Fined For Flouting Beneficial Ownership Norms" [ref=f4e497]:
+                            - cell "25/05/2024" [ref=f4e498]
+                            - cell "AQM" [ref=f4e499]
+                            - cell "LinkedIn Reviewing MCA Order After Fined For Flouting Beneficial Ownership Norms" [ref=f4e500]
+                          - row "23/05/2024 AQM LinkedIn reviewing order after RoC fines it for violating beneficial-owner rules [Mint (New Delhi)]" [ref=f4e501]:
+                            - cell "23/05/2024" [ref=f4e502]
+                            - cell "AQM" [ref=f4e503]
+                            - cell "LinkedIn reviewing order after RoC fines it for violating beneficial-owner rules [Mint (New Delhi)]" [ref=f4e504]
+              - link "More information about Latest negative news" [ref=f4e505] [cursor=pointer]:
+                - /url: "#"
+                - text: More
+    - generic [ref=f4e506]: © 2026 Moody’s Analytics, Inc. and/or their licensors and affiliates. All rights reserved.
+  - img

@@ -1,0 +1,4236 @@
+[
+ {
+  "return_id": 18598,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Zoning or development",
+  "public_policy_area": "Development and Zoning",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Lahart",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Charlie O'Connor",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 18599,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ciar\u00e1n \u00d3 h\u00d3b\u00e1in",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Martin Fraser",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Dermot Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 22287,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Cathal O'Regan",
+    "dpo_role": "Department of the Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 22288,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Gerry Kenny",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Dermot Donegan",
+    "dpo_role": "Head of Unit",
+    "public_body": "The Office of the Revenue Commissioners"
+   }
+  ]
+ },
+ {
+  "return_id": 25579,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Dan Mulhall",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Martin Shanahan",
+    "dpo_role": "CEO",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 25580,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mark Griffin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 29391,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Damien English",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Housing, Planning and Local Government"
+   },
+   {
+    "dpo_name": "David Walsh",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Housing, Planning and Local Government"
+   }
+  ]
+ },
+ {
+  "return_id": 29393,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Robert Watt",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 29398,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Barry Cowen",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 29400,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 29410,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frank Nevin",
+    "dpo_role": "Director of Services or Equivalent",
+    "public_body": "South Dublin County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 32094,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 14,
+  "period_start": "2018-05-01T00:00:00+00:00",
+  "period_end": "2018-08-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael Manley",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 32102,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 14,
+  "period_start": "2018-05-01T00:00:00+00:00",
+  "period_end": "2018-08-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Darragh O'Brien",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 32105,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 14,
+  "period_start": "2018-05-01T00:00:00+00:00",
+  "period_end": "2018-08-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 32213,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 14,
+  "period_start": "2018-05-01T00:00:00+00:00",
+  "period_end": "2018-08-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 35366,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Damien English",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Housing, Planning and Local Government"
+   }
+  ]
+ },
+ {
+  "return_id": 35369,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mark Griffin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 35377,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Lahart",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 35381,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 35808,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dan Mulhall",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 35372,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 46292,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 47067,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 47069,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 47070,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 47074,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eoghan Murphy",
+    "dpo_role": "Minister",
+    "public_body": "Department of Housing, Planning, Community and Local Government"
+   }
+  ]
+ },
+ {
+  "return_id": 47079,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 47169,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Michael Manley",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Patrick Cluskey",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 50251,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 17,
+  "period_start": "2019-05-01T00:00:00+00:00",
+  "period_end": "2019-08-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Pat Breen",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Brian Stanley",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 50645,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 17,
+  "period_start": "2019-05-01T00:00:00+00:00",
+  "period_end": "2019-08-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Danny McLoughlin",
+    "dpo_role": "Chief Executive Officer",
+    "public_body": "South Dublin County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 52816,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 17,
+  "period_start": "2019-05-01T00:00:00+00:00",
+  "period_end": "2019-08-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 53719,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 53722,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "David Cullinane",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 53723,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Maria Walsh",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 56054,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 58505,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Employment",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim Breslin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Health"
+   },
+   {
+    "dpo_name": "Martin Fraser",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Mark Griffin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 59966,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 61568,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ed Brophy",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 61580,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 61951,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 61953,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 64200,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 65609,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Climate Action, Communication Networks and Transport"
+   }
+  ]
+ },
+ {
+  "return_id": 65612,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 65613,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ed Brophy",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 65616,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   }
+  ]
+ },
+ {
+  "return_id": 65618,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ed Brophy",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Florance Carey",
+    "dpo_role": "Assistant Secretaries or Equivalent Grades",
+    "public_body": "The Office of the Revenue Commissioners"
+   }
+  ]
+ },
+ {
+  "return_id": 70766,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Heather Humphreys",
+    "dpo_role": "Minister",
+    "public_body": "Department of Social Protection"
+   }
+  ]
+ },
+ {
+  "return_id": 70770,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 70772,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Paul Kenny",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 70777,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 70779,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Colm Markey",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 70861,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 70862,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Trade",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Niall Cody",
+    "dpo_role": "Chairman",
+    "public_body": "The Office of the Revenue Commissioners"
+   }
+  ]
+ },
+ {
+  "return_id": 70863,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Dermot Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 70907,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Owen Keegan",
+    "dpo_role": "CEO",
+    "public_body": "Dublin City Council"
+   }
+  ]
+ },
+ {
+  "return_id": 70908,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "AnnMarie Farrelly",
+    "dpo_role": "Chief Executive Officer",
+    "public_body": "Fingal County Council"
+   },
+   {
+    "dpo_name": "Emer O'Gorman",
+    "dpo_role": "Director of Services or Equivalent",
+    "public_body": "Fingal County Council"
+   },
+   {
+    "dpo_name": "Matthew McAleese",
+    "dpo_role": "Director of Services or Equivalent",
+    "public_body": "Fingal County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 70909,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Danny McLoughlin",
+    "dpo_role": "Chief Executive Officer",
+    "public_body": "South Dublin County Council"
+   },
+   {
+    "dpo_name": "Frank Nevin",
+    "dpo_role": "Director of Services or Equivalent",
+    "public_body": "South Dublin County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 70910,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jackie Maguire",
+    "dpo_role": "Chief Executive Officer",
+    "public_body": "Meath County Council"
+   },
+   {
+    "dpo_name": "Des Foley",
+    "dpo_role": "Director of Services or Equivalent",
+    "public_body": "Meath County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 75625,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Se\u00e1n Crowe",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Ruair\u00ed \u00d3 Murch\u00fa",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 75652,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Brian Leddin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Alan Farrell",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 77699,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 78386,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Niall Collins",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   }
+  ]
+ },
+ {
+  "return_id": 78393,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mark Griffin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Matthew Collins",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 78394,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jennifer Whitmore",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 78419,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Robert Troy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 78420,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Robert Troy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 78433,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 78434,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 78567,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Robert Troy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 83180,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Clare Mungovan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 83250,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Zoning or development",
+  "public_policy_area": "Development and Zoning",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Matthew McAleese",
+    "dpo_role": "Director of Services or Equivalent",
+    "public_body": "Fingal County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 84951,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 87347,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Eva-Elizabeth Dowling",
+    "dpo_role": "Councillor",
+    "public_body": "Dun Laoghaire-Rathdown County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 87349,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paul Quinn",
+    "dpo_role": "Government Chief Procurement Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 87351,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 87353,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mark Griffin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Matthew Collins",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 89757,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 92247,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Emer Currie",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Clare Mungovan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 92249,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mark Griffin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 92256,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Ciar\u00e1n \u00d3 h\u00d3b\u00e1in",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "William Beausang",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   },
+   {
+    "dpo_name": "Andrew Munro",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 92259,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Paul Quinn",
+    "dpo_role": "Government Chief Procurement Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "David O'Sullivan",
+    "dpo_role": "Director",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 92261,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "David O'Sullivan",
+    "dpo_role": "Director",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Paul Quinn",
+    "dpo_role": "Government Chief Procurement Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 93050,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Environment",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Paul Kenny",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 93054,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Philip O\u2019Callaghan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 93055,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 93057,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 94176,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 94178,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 94180,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 94933,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 94936,
+  "lobbyist_id": 1903,
+  "lobbyist_name": "Amazon UK Services Ltd.",
+  "lobbyist_name_for_url": "amazon-uk-services-ltd",
+  "company_reg_no": "",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 95716,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 95717,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Chris Donoghue",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 98319,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 100016,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Darragh O'Brien",
+    "dpo_role": "Minister",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   }
+  ]
+ },
+ {
+  "return_id": 101311,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Pearse Doherty",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 101316,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 101334,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 101341,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 101344,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Chris MacManus",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 104008,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Transport",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Keith Walsh",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Transport"
+   }
+  ]
+ },
+ {
+  "return_id": 104011,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Maurice Quinlivan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Matt Shanahan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "David Stanton",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 104015,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Tr\u00edona Quill",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Conor Falvey",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   }
+  ]
+ },
+ {
+  "return_id": 104018,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 104021,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Environment",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Malcolm Noonan",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   },
+   {
+    "dpo_name": "Hannah Hamilton",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   }
+  ]
+ },
+ {
+  "return_id": 104025,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 104028,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ronnie Downes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 104032,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Rose Conway-Walsh",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 104301,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 104302,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paul Quinn",
+    "dpo_role": "Chief Executive Officer",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 109664,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "William Beausang",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Patrick Neary",
+    "dpo_role": "Assistant Secretaries or Equivalent Grades",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 109665,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 109666,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Newham",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 109667,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Oonagh Buckley",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Paul Bolger",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 109668,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Paul Kenny",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 109670,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 111014,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Trevor Gilligan",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 111019,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Colm Markey",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 111020,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Transport",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Brendan O\u2019Brien",
+    "dpo_role": "Director of Services or Equivalent",
+    "public_body": "Dublin City Council"
+   }
+  ]
+ },
+ {
+  "return_id": 111027,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 111032,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "William Beausang",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   },
+   {
+    "dpo_name": "Patrick Neary ",
+    "dpo_role": "Assistant Secretaries or Equivalent Grades",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 111033,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 111034,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ronnie Downes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 113699,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 113700,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 113701,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Oonagh Buckley",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 115623,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 115637,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Transport",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Martin Kenny",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 119233,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Pauline Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 122009,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 124232,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Laura Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 124238,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Darragh O'Brien",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Oonagh Buckley",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Paul Bolger",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Aine Doyle",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 124240,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Gary Tobin",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Paul Bolger",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 124241,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 126474,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Patrick O'Donovan ",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Theresa Newman",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Geraldine Byrne Nason",
+    "dpo_role": "Ambassador",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 126480,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Patrick O'Donovan ",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   },
+   {
+    "dpo_name": "Theresa Newman",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   }
+  ]
+ },
+ {
+  "return_id": 126483,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Geraldine Byrne Nason",
+    "dpo_role": "Ambassador",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 126486,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Evans",
+    "dpo_role": "Commissioner",
+    "public_body": "Coimisi\u00fan na Me\u00e1n"
+   }
+  ]
+ },
+ {
+  "return_id": 126490,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 129410,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Shane Moynihan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 129411,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "AnnMarie Farrelly",
+    "dpo_role": "Chief Executive Officer",
+    "public_body": "Fingal County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 129412,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Philip Nugent",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 129413,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Clendennen",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 130739,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Brian Keegan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Laura Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 130741,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Clare Mungovan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Pauric McPhillips ",
+    "dpo_role": "Special Advisor to the Tanaiste",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 134278,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Newham",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Brian Keegan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 134286,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 134333,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ronnie Downes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 134335,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Stephen Kinsella ",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 134667,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Laura Brien",
+    "dpo_role": "Chief Executive Officer",
+    "public_body": "Maritime Area Regulatory Authority"
+   }
+  ]
+ },
+ {
+  "return_id": 134668,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Elizabeth Hore",
+    "dpo_role": "Director of Services or Equivalent",
+    "public_body": "Wexford County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 134669,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 135418,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Geraldine Byrne Nason",
+    "dpo_role": "Ambassador",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Aingeal O\u2019Donoghue",
+    "dpo_role": "Permanent Representative of Ireland to the European Union",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 135576,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Maeve von Heynitz",
+    "dpo_role": "Director General",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 140565,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 140566,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Ward",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Thomas Byrne",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 140815,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "William Joseph Carey",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   },
+   {
+    "dpo_name": "Mark Ward",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 140822,
+  "lobbyist_id": 3210,
+  "lobbyist_name": "Amazon Ireland Support Services Limited",
+  "lobbyist_name_for_url": "amazon-ireland-support-services-limited",
+  "company_reg_no": "413291",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Geraldine Byrne Nason",
+    "dpo_role": "Ambassador",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 141577,
+  "lobbyist_id": 2312,
+  "lobbyist_name": "Amazon Web Services",
+  "lobbyist_name_for_url": "amazon-web-services",
+  "company_reg_no": "390566",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": " Darragh O'Brien",
+    "dpo_role": "Minister",
+    "public_body": "Department of Climate, Energy and the Environment"
+   },
+   {
+    "dpo_name": "Aine Doyle",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ }
+]

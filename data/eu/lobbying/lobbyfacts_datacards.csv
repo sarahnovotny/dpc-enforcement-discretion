@@ -1,0 +1,6 @@
+company_group,url,registrant_name,transparency_register_id,lobbying_costs_raw,financial_row,fte_lobbyists,amounts_found
+Alphabet,https://www.lobbyfacts.eu/datacard/google-ireland-limited-and-its-affiliates?rid=03181945560-59,Google Ireland Limited and its affiliates,03181945560-59,"5,500,000","['flint europe', '100,000€ - 199,999€']",75.0,
+Amazon,https://www.lobbyfacts.eu/datacard/amazon-europe-core-sarl?rid=366117914426-10,Amazon Europe Core SARL,366117914426-10,"9,000,000","['fgs global (belgium) bv', '0€ - 10,000€']",50.0,['365']
+Apple,https://www.lobbyfacts.eu/datacard/apple-inc?rid=588327811384-96,Apple Inc.,588327811384-96,"8,000,000","['rud pedersen public affairs brussels', '25,000€ - 49,999€']",75.0,
+Meta,https://www.lobbyfacts.eu/datacard/meta-platforms-ireland-limited-and-its-various-subsidiaries?rid=28666427835-74,Meta Platforms Ireland Limited and its various subsidiaries,28666427835-74,"10,000,000","['shearwater global', '300,000€ - 399,999€']",100.0,
+Microsoft,https://www.lobbyfacts.eu/datacard/microsoft-corporation?rid=0801162959-21,Microsoft Corporation,0801162959-21,"7,000,000","['covington & burling llp', '200,000€ - 299,999€']",50.0,

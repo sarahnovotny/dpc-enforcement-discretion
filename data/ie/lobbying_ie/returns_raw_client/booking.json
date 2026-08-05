@@ -1,0 +1,37 @@
+[
+ {
+  "return_id": 140285,
+  "lobbyist_id": 472,
+  "lobbyist_name": "Fennell Public Affairs Limited",
+  "lobbyist_name_for_url": "fennell-public-affairs-limited",
+  "company_reg_no": "561994",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Niall Cody",
+    "dpo_role": "Chairman",
+    "public_body": "The Office of the Revenue Commissioners"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Booking.com",
+    "cro": "",
+    "client_id": 10455
+   }
+  ]
+ }
+]

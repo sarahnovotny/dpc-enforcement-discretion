@@ -1,0 +1,1187 @@
+[
+ {
+  "return_id": 18529,
+  "lobbyist_id": 837,
+  "lobbyist_name": "Wilson Hartnell",
+  "lobbyist_name_for_url": "wilson-hartnell",
+  "company_reg_no": "38401",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Martin Fraser",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Dermot Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Ciar\u00e1n \u00d3 h\u00d3b\u00e1in",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon UK Services Ltd.",
+    "cro": "",
+    "client_id": 1349
+   }
+  ]
+ },
+ {
+  "return_id": 18590,
+  "lobbyist_id": 837,
+  "lobbyist_name": "Wilson Hartnell",
+  "lobbyist_name_for_url": "wilson-hartnell",
+  "company_reg_no": "38401",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Zoning or development",
+  "public_policy_area": "Development and Zoning",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Lahart",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Charlie O'Connor",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon UK Services Ltd.",
+    "cro": "",
+    "client_id": 1354
+   }
+  ]
+ },
+ {
+  "return_id": 93696,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Thomas Byrne",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 5069
+   }
+  ]
+ },
+ {
+  "return_id": 93741,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Environment",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Lynn Boylan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 5071
+   }
+  ]
+ },
+ {
+  "return_id": 96970,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Environment",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Lynn Boylan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 5596
+   }
+  ]
+ },
+ {
+  "return_id": 96971,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim Breslin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   },
+   {
+    "dpo_name": "Joe Hackett",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Katherine Licken",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 5599
+   }
+  ]
+ },
+ {
+  "return_id": 96972,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 5598
+   }
+  ]
+ },
+ {
+  "return_id": 96973,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Pearse Doherty",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 5597
+   }
+  ]
+ },
+ {
+  "return_id": 97703,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Catherine Martin",
+    "dpo_role": "Minister",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Katherine Licken",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Tr\u00edona Quill",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Alan Dillon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Ciaran Cannon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Peter Fitzpatrick",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Mattie McGrath",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Imelda Munster",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Johnny Mythen",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Christopher O'Sullivan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Carrigy",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Shane Cassells",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Annie Hoey",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Fintan Warfield",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 5595
+   }
+  ]
+ },
+ {
+  "return_id": 101516,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Maurice Quinlivan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Mick Barry",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Francis Noel Duffy",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Joe Flaherty",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "James O'Connor",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Louise O'Reilly",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Matt Shanahan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "David Stanton",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Garret Ahearn",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Ollie Crowe",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "R\u00f3is\u00edn Garvey",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Paul Gavan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Marie Sherlock",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Eoin \u00d3 Broin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Mark Ward",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Emer Higgins",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Gino Kenny",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Emma Murphy",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   },
+   {
+    "dpo_name": "Joanna Tuffy",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   },
+   {
+    "dpo_name": "Eoin \u00d3 Broin",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   },
+   {
+    "dpo_name": "Francis Timmons",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   },
+   {
+    "dpo_name": "Trevor Gilligan",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   },
+   {
+    "dpo_name": "Kenneth Egan",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   },
+   {
+    "dpo_name": "William Joseph Carey",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   },
+   {
+    "dpo_name": "Laura Donaghy",
+    "dpo_role": "Councillor",
+    "public_body": "South Dublin County Council"
+   },
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Philip Nugent",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Transport"
+   },
+   {
+    "dpo_name": "Caoimhin O'Ciaruain",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Transport"
+   },
+   {
+    "dpo_name": "Keith Walsh",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Transport"
+   },
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Newman",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Joe Carey",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Cathal Crowe",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Alan Dillon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Martin Kenny",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Michael Lowry",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Steven Matthews",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "James O'Connor",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Darren O'Rourke",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Duncan Smith",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Lynn Boylan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Gerard Craughwell",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Timmy Dooley",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Gerry Horkan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Brian Leddin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Christopher O'Sullivan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Cormac Devlin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Alan Farrell",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Martin Kenny",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Br\u00edd Smith",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jennifer Whitmore",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Lynn Boylan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Alice-Mary Higgins",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "John McGahon",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Pauline O'Reilly",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Sheenagh Rooney",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Children, Equality, Disability, Integration and Youth"
+   },
+   {
+    "dpo_name": "Kathleen Funchion",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Patrick Costello",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "John Brady",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Holly Cairns",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Michael Creed",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Alan Dillon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Brendan Griffin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jennifer Murnane O'Connor",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Se\u00e1n Sherlock",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Tom Clonan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Erin McGreehan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Ned O'Sullivan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Lynn Ruane",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Mary Seery Kearney",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Ronnie Downes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Paul Kenny",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 6110
+   }
+  ]
+ },
+ {
+  "return_id": 101519,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 6109
+   }
+  ]
+ },
+ {
+  "return_id": 101628,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Environment",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Lynn Boylan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 6111
+   }
+  ]
+ },
+ {
+  "return_id": 108647,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ciaran Cannon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 6989
+   }
+  ]
+ },
+ {
+  "return_id": 108651,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 6990
+   }
+  ]
+ },
+ {
+  "return_id": 108652,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 6991
+   }
+  ]
+ },
+ {
+  "return_id": 108654,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Transport",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Keith Walsh",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Transport"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 6992
+   }
+  ]
+ },
+ {
+  "return_id": 108655,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ronnie Downes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 6993
+   }
+  ]
+ },
+ {
+  "return_id": 108679,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Transport",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "David Stanton",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 6994
+   }
+  ]
+ },
+ {
+  "return_id": 111918,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Transport",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Brendan O\u2019Brien",
+    "dpo_role": "Director of Services or Equivalent",
+    "public_body": "Dublin City Council"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited",
+    "cro": "",
+    "client_id": 7130
+   }
+  ]
+ },
+ {
+  "return_id": 114139,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited ",
+    "cro": "",
+    "client_id": 7538
+   }
+  ]
+ },
+ {
+  "return_id": 117418,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Transport",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Transport"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited ",
+    "cro": "",
+    "client_id": 8149
+   }
+  ]
+ },
+ {
+  "return_id": 117419,
+  "lobbyist_id": 1699,
+  "lobbyist_name": "Hanover Media Strategy Limited",
+  "lobbyist_name_for_url": "hanover-media-strategy-limited",
+  "company_reg_no": "596029",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McNamara ",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Amazon Ireland Support Services Limited ",
+    "cro": "",
+    "client_id": 8150
+   }
+  ]
+ }
+]

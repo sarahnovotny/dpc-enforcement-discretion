@@ -1,0 +1,3717 @@
+[
+ {
+  "return_id": 1652,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 6,
+  "period_start": "2015-09-01T00:00:00+00:00",
+  "period_end": "2015-12-31T00:00:00+00:00",
+  "year": 2015,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Declan Kelleher",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Lorcan Fullam",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Mark Costigan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Children and Youth Affairs"
+   },
+   {
+    "dpo_name": "Lynn Boylan",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Nessa Childers",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Brian Hayes",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Matt Carthy",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Luke \"Ming\" Flanagan",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Marian Harkin",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Mairead McGuinness",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Brian Crowley",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Se\u00e1n Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Liadh Ni Riada",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 4863,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Enda Kenny",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Paul O'Brien",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 4866,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Lorcan Fullam",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 4867,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Martin Fraser",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 8496,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 11789,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael Noonan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Derek Moran",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Nicholas O'Brien",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 14132,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Conor Gouldsbury",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 16144,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 16145,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 16857,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 16858,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 16859,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Declan Kelleher",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Conor Gouldsbury",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 20447,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 20451,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Se\u00e1n Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 20452,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 20453,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 20454,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Tom Neville",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 24470,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Dan Mulhall",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Thomas Byrne",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Fiona O'Loughlin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Terry Leyden",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 28783,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Pat Breen",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Employment Affairs and Social Protection"
+   }
+  ]
+ },
+ {
+  "return_id": 28784,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Joe Hackett",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 28785,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Denis Naughten",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 33176,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 14,
+  "period_start": "2018-05-01T00:00:00+00:00",
+  "period_end": "2018-08-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 35113,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Joe Hackett",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 35114,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 37105,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Zoning or development",
+  "public_policy_area": "Development and Zoning",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Maria Murphy",
+    "dpo_role": "Councillor",
+    "public_body": "Meath County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 47762,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 47763,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 52500,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 17,
+  "period_start": "2019-05-01T00:00:00+00:00",
+  "period_end": "2019-08-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ben Ryan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 54589,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Zoning or development",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jackie Maguire",
+    "dpo_role": "Chief Executive Officer",
+    "public_body": "Meath County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 55477,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Se\u00e1n Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 55481,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Patricia Cronin",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 55485,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Clare Daly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 58210,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Transport",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Shane Ross",
+    "dpo_role": "Minister",
+    "public_body": "Department of Transport, Tourism and Sport"
+   }
+  ]
+ },
+ {
+  "return_id": 58228,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Patricia Cronin",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Ben Ryan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 63646,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 68510,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Helen McEntee",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice"
+   }
+  ]
+ },
+ {
+  "return_id": 68524,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Dermot Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Philip O\u2019Callaghan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 68539,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John McDonald",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Transport"
+   },
+   {
+    "dpo_name": "Tanya Warren",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   }
+  ]
+ },
+ {
+  "return_id": 68563,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Foreign Affairs ",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dan Mulhall",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 68566,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Emer Higgins",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 68581,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Community",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Des Foley",
+    "dpo_role": "Director of Services or Equivalent",
+    "public_body": "Meath County Council"
+   },
+   {
+    "dpo_name": "Ronan Moore",
+    "dpo_role": "Councillor",
+    "public_body": "Meath County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 72904,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Local Government",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Emer Higgins",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Mary Seery Kearney",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "John Cummins",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Paul McAuliffe",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Rebecca Moynihan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Steven Matthews",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Sean Fleming",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "James O'Connor",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Cormac Devlin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Mary Fitzpatrick",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Ollie Crowe",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 72905,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Fintan Warfield",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Patricia Murphy",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Juno McEnroe",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Tanya Warren",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Alan Dillon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Catherine Martin",
+    "dpo_role": "Minister",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Cormac Devlin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Erin McGreehan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Sean Fleming",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Mary Fitzpatrick",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "James O'Connor",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Paul McAuliffe",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Ollie Crowe",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Mary Seery Kearney",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "John Cummins",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Emer Higgins",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Mark Wall",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Jennifer Murnane O'Connor",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Imelda Munster",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Gary Gannon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 72906,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 76061,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Shane Smyth",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Annie Hoey",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 81454,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Shane Cassells",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Fintan Warfield",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 81461,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 81464,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 85618,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Emer Higgins",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Clare Mungovan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 85619,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Mary Seery Kearney",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Ned O'Sullivan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Paul McAuliffe",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Shane Cassells",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Sharon Keogan",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 89621,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   },
+   {
+    "dpo_name": "Deirdre Duffy",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   }
+  ]
+ },
+ {
+  "return_id": 89634,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 89641,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Helen McEntee",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Patrick Cluskey",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "John McDonald",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Lynn Ruane",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Vincent P Martin",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Martin Kenny",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Brendan Howlin",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jennifer Carroll MacNeill",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Pa Daly",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Patrick Costello",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Alan Farrell",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Michael McDowell",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Barry Ward",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Thomas Pringle",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Robbie Gallagher",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 89738,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Helen McEntee",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Patrick Cluskey",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Christopher O'Sullivan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 89751,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 89761,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Local Government",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John McDonald",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Lynn Ruane",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Matthew Lynch",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 94123,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 94124,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Shane Cassells",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 94126,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 98219,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Denis Naughten",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Gerard Craughwell",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Lisa Chambers",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Mary Fitzpatrick",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Niall Collins",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   },
+   {
+    "dpo_name": "Michael Healy-Rae",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "David Stanton",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Alan Dillon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Jim Breslin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 98228,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Housing",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Matthew Lynch",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Chris Donoghue",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Darragh O'Brien",
+    "dpo_role": "Minister",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   },
+   {
+    "dpo_name": "Fiona Quinn",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   },
+   {
+    "dpo_name": "Kevin Dillon",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   }
+  ]
+ },
+ {
+  "return_id": 98250,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Chris Donoghue",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 98264,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Chris Donoghue",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 98266,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Chris Donoghue",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Matthew Lynch",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Andrew Munro",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice"
+   }
+  ]
+ },
+ {
+  "return_id": 98267,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Pauline O'Reilly",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 102231,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Community",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara McGowan",
+    "dpo_role": "Director of Services or Equivalent",
+    "public_body": "Meath County Council"
+   }
+  ]
+ },
+ {
+  "return_id": 102899,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 102902,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mair\u00e9ad Farrell",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 107185,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 111380,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 111381,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Norma Foley",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education"
+   },
+   {
+    "dpo_name": "Michael Brennan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Education"
+   },
+   {
+    "dpo_name": "Aine Doyle",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Education"
+   }
+  ]
+ },
+ {
+  "return_id": 111382,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "James O'Connor",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 116549,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Deborah Sweeney",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 121860,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 121866,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Joanne Lonergan",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 121869,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Derville Rowland",
+    "dpo_role": "Deputy Governor",
+    "public_body": "Central Bank of Ireland"
+   }
+  ]
+ },
+ {
+  "return_id": 126176,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Robert Troy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Defence"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 126177,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Health",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Derek Tierney",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Health"
+   }
+  ]
+ },
+ {
+  "return_id": 126178,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Shane Cassells",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Brian Keegan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Sam Griffin",
+    "dpo_role": "Adviser to Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Geraldine Byrne Nason",
+    "dpo_role": "Ambassador",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Newham",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Laura Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Cynthia N\u00ed Mhurch\u00fa",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Barry Cowen ",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 126179,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "James Geoghegan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Brian Keegan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Laura Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Newham",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Sam Griffin",
+    "dpo_role": "Adviser to Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 126180,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Geraldine Byrne Nason",
+    "dpo_role": "Ambassador",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Newham",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Brian Keegan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Laura Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Sam Griffin",
+    "dpo_role": "Adviser to Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Cynthia N\u00ed Mhurch\u00fa",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Barry Cowen ",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "James Geoghegan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Conor Glynn",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 129977,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Nina Carberry",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Maria Walsh",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Sean Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Robert Troy",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Emer Higgins",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Alan Dillon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Thomas Byrne",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "John Clendennen",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Andrew Smith ",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 129978,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Nina Carberry",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Maria Walsh",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Sean Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Robert Troy",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Emer Higgins",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Alan Dillon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Thomas Byrne",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "John Clendennen",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Shane Moynihan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jenny McCormack",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Andrew Smith ",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 131744,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Nina Carberry",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Maria Walsh",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Sean Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Robert Troy",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Andrew Smith ",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 131745,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Children and Youth Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Nina Carberry",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Maria Walsh",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Sean Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Patrick O'Donovan",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Malcolm Byrne",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Ryan O'Meara",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 131746,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Andrew Munro",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Suzanne Coogan",
+    "dpo_role": "Press Adviser",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Adrian O'Higgins",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Thomas Byrne",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Daniel Griffin",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   }
+  ]
+ },
+ {
+  "return_id": 136448,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Patrick O'Donovan",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Theresa Newman",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   },
+   {
+    "dpo_name": "Tr\u00edona Quill",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Tourism, Culture, Arts, Gaeltacht, Sport and Media"
+   }
+  ]
+ },
+ {
+  "return_id": 136456,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Laura Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Brian Keegan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Ellen McGrath ",
+    "dpo_role": "Adviser to Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 136457,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Foreign Affairs ",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "James Geoghegan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 142407,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Brian Keegan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Conor Glynn",
+    "dpo_role": "Special Advisor to the Tanaiste",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Sinead Ryan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "C\u00e1it Moran",
+    "dpo_role": "Deputy Permanent Representative of Ireland to the European Union",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 142481,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Helen Blake",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Conor Glynn",
+    "dpo_role": "Special Advisor to the Tanaiste",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Sinead Ryan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Brian Keegan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Sean Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Nina Carberry",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 142490,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Conor Glynn",
+    "dpo_role": "Special Advisor to the Tanaiste",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Sinead Ryan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Clare Costello",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 142491,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": " Darragh O'Brien",
+    "dpo_role": "Minister",
+    "public_body": "Department of Climate, Energy and the Environment"
+   },
+   {
+    "dpo_name": "Aine Doyle",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Climate, Energy and the Environment"
+   }
+  ]
+ },
+ {
+  "return_id": 142573,
+  "lobbyist_id": 909,
+  "lobbyist_name": "Meta Platforms Ireland Ltd",
+  "lobbyist_name_for_url": "meta-platforms-ireland-ltd",
+  "company_reg_no": "462932",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Sean Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Nina Carberry",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ }
+]

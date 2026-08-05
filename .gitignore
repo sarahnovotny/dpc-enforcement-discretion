@@ -1,0 +1,72 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Claude Code local session state
+.claude/
+
+# Large re-fetchable data files (reproducible via collection scripts)
+# Note: paths updated 2026-05-03 for IE pivot restructure (data/ → data/eu/)
+data/eu/lobbying/integritywatch_meetings_all.csv
+data/eu/lobbying/integritywatch_bigtech_meetings.csv
+data/eu/lobbying/integritywatch_page.html
+data/eu/corporate_presence/exhibit21_raw/
+data/eu/enforcement/enforcement_tracker_raw.csv
+# EU Transparency Register Open Data Portal bulk XML exports (~100 MB each;
+# re-fetchable from https://transparency-register.europa.eu/odplastorganisationxml_en
+# per PROCESS_LOG entry 25)
+data/eu/lobbying/_raw_history/*.xml
+
+# Temporary dry-run / staging outputs
+data/eu/_staging/
+
+# Peer reviews, gap analyses, reviewer-independence-flagged scratch
+private_notes/
+
+# EDPB evidence-freeze archive 2026-07-27 (PDFs + manifest + full-set tarball;
+# kept on disk only per decision 2026-07-27 — see PROCESS_LOG / MemPalace;
+# re-derivable via the pull documented in the archive's MANIFEST.md except the
+# 3 undeliverable register files and the hand-retrieved copies)
+data/ie/edpb_archive_2026-07-27/
+
+# Legal landing-pages evidence-freeze archive 2026-07-29 (cited legal/official
+# pages + fiscal per-edition PDFs; same on-disk-only convention as above;
+# re-derivable via the fetch documented in the tracked manifest
+# ASDS_thesis/data/ie/legal_pages_archive_manifest_2026-07-29.md)
+data/ie/legal_pages_archive_2026-07-29/
+# 2026-08-03 GDPR consolidated text (tracked manifest:
+# ASDS_thesis/data/ie/legal_pages_archive_manifest_2026-08-03.md)
+data/ie/legal_pages_archive_2026-08-03/
+
+# Presentation build outputs (rebuild from scripts/build_pptx.py)
+presentations/*.pptx
+
+# Generated figures (NASCAR sample-grid; rebuild from scripts/build_nascar_figure.py)
+figures/nascar_logos.png
+figures/logos/
+
+# Local-only reference copies of published papers (third-party copyright;
+# never publishable — see references.md for the citation records)
+papers/
+
+# June-2026 submission PDFs (superseded by draft/thesis.md; kept local only)
+draft submission/
+
+# Superpowers session scratch (subagent task reports, merge staging)
+.superpowers/
+.superpowers/

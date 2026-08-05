@@ -1,0 +1,332 @@
+- generic [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - status [ref=e3]: 12 companies found
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Moody's" [ref=e6] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies
+        - img "Moody's" [ref=e7]
+      - generic [ref=e8]: Orbis Europe
+    - list [ref=e9]:
+      - button "YOUR ACCOUNT" [ref=e10] [cursor=pointer]:
+        - img [ref=e11]
+        - text: dyn324451-scg3t8s
+        - img [ref=e12]
+  - generic [ref=e15]:
+    - group [ref=e17]:
+      - link "Select companies database" [ref=e18] [cursor=pointer]: Companies
+      - link "Select contacts database" [ref=e19] [cursor=pointer]: Contacts
+      - link "You do not have access to news database" [ref=e20] [cursor=pointer]: News
+      - link "Research" [ref=e21] [cursor=pointer]
+      - link "M&A deals" [ref=e22] [cursor=pointer]
+      - link "You do not have access to tenders database" [ref=e23] [cursor=pointer]: Tenders
+      - link "Countries or regions" [ref=e24] [cursor=pointer]
+    - navigation "Main menu" [ref=e25]:
+      - button "Companies Display databases" [ref=e27] [cursor=pointer]:
+        - img "Companies" [ref=e28]
+        - img "Display databases" [ref=e29]
+      - link "Search" [ref=e30] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search
+        - img "Search" [ref=e31]
+      - link "Results" [ref=e32] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/List
+        - img "Results" [ref=e33]
+      - link "Report" [ref=e34] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Report
+        - img "Report" [ref=e35]
+      - link "Tools" [ref=e36] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Tools
+        - img "Tools" [ref=e37]
+      - link "Alerts" [ref=e38] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Alerts
+        - img "Alerts" [ref=e39]
+      - link "Exports" [ref=e40] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Exports
+        - img "Exports" [ref=e41]
+      - link "My Orbis" [ref=e42] [cursor=pointer]:
+        - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Settings
+        - img "My Orbis" [ref=e43]
+  - generic [ref=e44]:
+    - heading "Search menu and summary" [level=1] [ref=e45]
+    - generic [ref=e48]:
+      - search [ref=e49]:
+        - generic [ref=e51]: Find a company
+        - searchbox "Find a company" [active] [ref=e52]: linkedin
+        - button "Delete" [ref=e161] [cursor=pointer]
+      - generic [ref=e164]:
+        - list [ref=e168]:
+          - listitem [ref=e169] [cursor=pointer]:
+            - link "LINKEDIN TECHNOLOGY UK LIMITED. Select this company" [ref=e170]:
+              - img [ref=e172]
+              - generic [ref=e173]:
+                - generic [ref=e174]:
+                  - paragraph [ref=e175]: LINKEDIN TECHNOLOGY UK LIMITED
+                  - paragraph [ref=e176]: UNITED KINGDOM - The Ray 123 Farringdon Road, LONDON, EC1R 3DA
+                - generic [ref=e177]:
+                  - paragraph [ref=e179]: Media & Broadcasting
+                  - text: GB06441873
+                - paragraph [ref=e181]:
+                  - text: 221 m USD turnover (2024)
+                  - text: 484 employees
+          - listitem [ref=e183] [cursor=pointer]:
+            - link "LINKEDIN GERMANY GMBH. Select this company" [ref=e184]:
+              - img [ref=e186]
+              - generic [ref=e187]:
+                - generic [ref=e188]:
+                  - paragraph [ref=e189]: LINKEDIN GERMANY GMBH
+                  - paragraph [ref=e190]: GERMANY - August-Everding-Str. 24, MUNICH, 81671
+                - generic [ref=e191]:
+                  - paragraph [ref=e193]: Computer Software
+                  - text: DE8170916079
+                - paragraph [ref=e195]:
+                  - text: 78.4 m USD turnover (2024)
+                  - text: 232 employees
+          - listitem [ref=e197] [cursor=pointer]:
+            - link "LINKEDIN FRANCE SAS. Select this company" [ref=e198]:
+              - img [ref=e200]
+              - generic [ref=e201]:
+                - generic [ref=e202]:
+                  - paragraph [ref=e203]: LINKEDIN FRANCE SAS
+                  - paragraph [ref=e204]: FRANCE - 33 RUE DU 4 SEPTEMBRE, PARIS, 75002
+                - generic [ref=e205]:
+                  - paragraph [ref=e207]: Media & Broadcasting
+                  - text: FR519059281
+                - paragraph [ref=e209]: 67.6 m USD turnover (2024)
+          - listitem [ref=e211] [cursor=pointer]:
+            - link "LINKEDIN SWEDEN AB. Select this company" [ref=e212]:
+              - img [ref=e214]
+              - generic [ref=e215]:
+                - generic [ref=e216]:
+                  - paragraph [ref=e217]: LINKEDIN SWEDEN AB
+                  - paragraph [ref=e218]: SWEDEN - Birger Jarlsgatan 25, STOCKHOLM, 111 45
+                - generic [ref=e219]:
+                  - paragraph [ref=e221]: Business Services
+                  - text: SE5568464969
+                - paragraph [ref=e223]:
+                  - text: 26.9 m USD turnover (2024)
+                  - text: 66 employees
+          - listitem [ref=e225] [cursor=pointer]:
+            - link "LINKEDIN ITALY S.R.L.. Select this company" [ref=e226]:
+              - img [ref=e228]
+              - generic [ref=e229]:
+                - generic [ref=e230]:
+                  - paragraph [ref=e231]: LINKEDIN ITALY S.R.L.
+                  - paragraph [ref=e232]: ITALY - PZA SIGMUND FREUD 1, MILAN, 20154
+                - generic [ref=e233]:
+                  - paragraph [ref=e235]: Media & Broadcasting
+                  - text: IT11410911009
+                - paragraph [ref=e237]:
+                  - text: 14.9 m USD turnover (2024)
+                  - text: 47 employees
+          - listitem [ref=e239] [cursor=pointer]:
+            - link "LINKEDIN SPAIN SL. Select this company" [ref=e240]:
+              - img [ref=e242]
+              - generic [ref=e243]:
+                - generic [ref=e244]:
+                  - paragraph [ref=e245]: LINKEDIN SPAIN SL
+                  - paragraph [ref=e246]: SPAIN - PASEO CASTELLANA, 202 5, MADRID, 28046
+                - generic [ref=e247]:
+                  - paragraph [ref=e249]: Business Services
+                  - text: ESB86198611
+                - paragraph [ref=e251]:
+                  - text: 19.7 m USD turnover (2025)
+                  - text: 57 employees
+          - listitem [ref=e253] [cursor=pointer]:
+            - link "LINKEDIN NETHERLANDS B.V.. Select this company" [ref=e254]:
+              - img [ref=e256]
+              - generic [ref=e257]:
+                - generic [ref=e258]:
+                  - paragraph [ref=e259]: LINKEDIN NETHERLANDS B.V.
+                  - paragraph [ref=e260]: NETHERLANDS - Amstelplein 1, AMSTERDAM, 1096HA
+                - generic [ref=e261]:
+                  - paragraph [ref=e263]: Computer Software
+                  - text: NL34370729
+                - paragraph [ref=e265]: 102 employees
+          - listitem [ref=e267] [cursor=pointer]:
+            - link "LINKEDIN AUSTRIA GMBH. Select this company" [ref=e268]:
+              - img [ref=e270]
+              - generic [ref=e271]:
+                - generic [ref=e272]:
+                  - paragraph [ref=e273]: LINKEDIN AUSTRIA GMBH
+                  - paragraph [ref=e274]: AUSTRIA - Eggenberger Strasse 7, Graz, 8020
+                - generic [ref=e275]:
+                  - paragraph [ref=e277]: Business Services
+                  - text: AT9030190192
+                - paragraph [ref=e279]: 16.1 m USD turnover (2024)
+          - listitem [ref=e281] [cursor=pointer]:
+            - link "LINKEDIN TECHNOLOGY UNLIMITED COMPANY. Select this company" [ref=e282]:
+              - img [ref=e284]
+              - generic [ref=e285]:
+                - generic [ref=e286]:
+                  - paragraph [ref=e287]: LINKEDIN TECHNOLOGY UNLIMITED COMPANY
+                  - paragraph [ref=e288]: IRELAND - 70 Sir John Rogerson's Quay, DUBLIN, D02 R296
+                - generic [ref=e289]:
+                  - paragraph [ref=e291]: Business Services
+                  - text: IE477442
+          - listitem [ref=e294] [cursor=pointer]:
+            - link "LINKEDIN TECHNOLOGY UNLIMITED COMPANY. Select this company" [ref=e295]:
+              - img [ref=e297]
+              - generic [ref=e298]:
+                - generic [ref=e299]:
+                  - paragraph [ref=e300]: LINKEDIN TECHNOLOGY UNLIMITED COMPANY
+                  - paragraph [ref=e301]: IRELAND
+                - generic [ref=e302]:
+                  - paragraph [ref=e304]: Business Services
+                  - text: BR13442795000130
+                - paragraph [ref=e306]:
+                  - text: 3.64 m USD turnover (2025)
+                  - text: 3 employees
+          - listitem [ref=e308] [cursor=pointer]:
+            - link "LINKEDIN IRELAND UNLIMITED COMPANY. Select this company" [ref=e309]:
+              - img [ref=e311]
+              - generic [ref=e312]:
+                - generic [ref=e313]:
+                  - paragraph [ref=e314]: LINKEDIN IRELAND UNLIMITED COMPANY
+                  - paragraph [ref=e315]: IRELAND
+                - generic [ref=e316]:
+                  - paragraph [ref=e318]: Business Services
+                  - text: BR13442784000150
+                - paragraph [ref=e320]:
+                  - text: 3.64 m USD turnover (2025)
+                  - text: 3 employees
+          - listitem [ref=e322] [cursor=pointer]:
+            - link "MYMORTGAGES LIMITED. Select this company" [ref=e323]:
+              - img [ref=e325]
+              - generic [ref=e326]:
+                - generic [ref=e327]:
+                  - paragraph [ref=e328]: MYMORTGAGES LIMITED
+                  - paragraph [ref=e329]: also known as LINKEDIN MORTGAGES
+                  - paragraph [ref=e330]: IRELAND - 51 South Mall, CORK, T12 XFH6
+                - generic [ref=e331]:
+                  - paragraph [ref=e333]: Banking, Insurance & Financial Services
+                  - text: IE399622
+                - paragraph [ref=e335]:
+                  - text: 700 th USD turnover (2024)
+                  - text: 16 employees
+        - link "Select all search results" [ref=e338] [cursor=pointer]:
+          - /url: "#"
+    - generic [ref=e54]:
+      - heading "Create your search" [level=3] [ref=e57]
+      - region "Add or load search steps" [ref=e58]:
+        - generic [ref=e59]:
+          - tablist [ref=e60]:
+            - tab "Add a search step" [selected] [ref=e61] [cursor=pointer]:
+              - heading "Add a search step" [level=4] [ref=e62]
+              - paragraph [ref=e63]: Choose a search step from the list to add it to your search
+            - tab "Load a search" [ref=e64] [cursor=pointer]:
+              - heading "Load a search" [level=4] [ref=e65]
+              - paragraph [ref=e66]: Retrieve a search that you have saved
+            - tab "Load a company set" [ref=e67] [cursor=pointer]:
+              - heading "Load a company set" [level=4] [ref=e68]
+              - paragraph [ref=e69]: Retrieve a company set that you have saved
+            - listitem [ref=e70]
+          - tabpanel "Add a search step" [ref=e71]:
+            - generic [ref=e73]:
+              - searchbox "Find a search criterion" [ref=e75]
+              - button "Delete" [ref=e162] [cursor=pointer]
+            - navigation "Hierarchy of available searches." [ref=e77]:
+              - generic [ref=e78]:
+                - tree [ref=e81]:
+                  - treeitem "Favourites" [ref=e82] [cursor=pointer]:
+                    - generic [ref=e83]: Favourites
+                  - treeitem "Company" [ref=e84] [cursor=pointer]:
+                    - generic [ref=e85]: Company
+                  - treeitem "Identifiers" [ref=e86] [cursor=pointer]:
+                    - generic [ref=e87]: Identifiers
+                  - treeitem "Location" [ref=e88] [cursor=pointer]:
+                    - generic [ref=e89]: Location
+                  - treeitem "Activities and industry" [ref=e90] [cursor=pointer]:
+                    - generic [ref=e91]: Activities and industry
+                  - treeitem "Financials" [ref=e92] [cursor=pointer]:
+                    - generic [ref=e93]: Financials
+                  - treeitem "Directors, managers and advisors" [ref=e94] [cursor=pointer]:
+                    - generic [ref=e95]: Directors, managers and advisors
+                  - treeitem "Ownership" [ref=e96] [cursor=pointer]:
+                    - generic [ref=e97]: Ownership
+                  - treeitem "Stock data" [ref=e98] [cursor=pointer]:
+                    - generic [ref=e99]: Stock data
+                  - treeitem "Recent updates" [ref=e100] [cursor=pointer]:
+                    - generic [ref=e101]: Recent updates
+                  - treeitem "Notes and custom data" [ref=e102] [cursor=pointer]:
+                    - generic [ref=e103]: Notes and custom data
+                  - treeitem "Intellectual property" [ref=e104] [cursor=pointer]:
+                    - generic [ref=e105]: Intellectual property
+                - generic [ref=e109]:
+                  - grid [ref=e110]:
+                    - row "Add to favourite Company name" [ref=e111] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e112]
+                      - gridcell "Company name" [ref=e113]:
+                        - link "Company name" [ref=e114]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/CompanyName
+                    - row "Add to favourite Status" [ref=e115] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e116]
+                      - gridcell "Status" [ref=e117]:
+                        - link "Status" [ref=e118]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/Status
+                    - row "Add to favourite Standardized legal form" [ref=e119] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e120]
+                      - gridcell "Standardized legal form" [ref=e121]:
+                        - link "Standardized legal form" [ref=e122]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/StandardisedLegalForm
+                    - row "Add to favourite National legal form" [ref=e123] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e124]
+                      - gridcell "National legal form" [ref=e125]:
+                        - link "National legal form" [ref=e126]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/NationalLegalForm
+                    - row "Add to favourite Legal events" [ref=e127] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e128]
+                      - gridcell "Legal events" [ref=e129]:
+                        - link "Legal events" [ref=e130]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/LegalEvents
+                    - row "Add to favourite Number of employees" [ref=e131] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e132]
+                      - gridcell "Number of employees" [ref=e133]:
+                        - link "Number of employees" [ref=e134]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/NumberOfEmployees
+                    - row "Add to favourite Telephone and fax number" [ref=e135] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e136]
+                      - gridcell "Telephone and fax number" [ref=e137]:
+                        - link "Telephone and fax number" [ref=e138]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/Phone
+                    - row "Add to favourite Website, domain or e-mail" [ref=e139] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e140]
+                      - gridcell "Website, domain or e-mail" [ref=e141]:
+                        - link "Website, domain or e-mail" [ref=e142]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/WebsiteDomainEmail
+                    - row "Add to favourite Year of incorporation" [ref=e143] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e144]
+                      - gridcell "Year of incorporation" [ref=e145]:
+                        - link "Year of incorporation" [ref=e146]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/YearOfIncorporation
+                    - row "Add to favourite Size classification" [ref=e147] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e148]
+                      - gridcell "Size classification" [ref=e149]:
+                        - link "Size classification" [ref=e150]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/CompanyCategory
+                    - row "Add to favourite All companies with" [ref=e151] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e152]
+                      - gridcell "All companies with" [ref=e153]:
+                        - link "All companies with" [ref=e154]:
+                          - /url: /version-20260316-7-3/Orbis4Europe/1/Companies/Search/By/AllCompaniesWith
+                  - grid [ref=e155]:
+                    - row "Add to favourite Add search step" [ref=e156] [cursor=pointer]:
+                      - gridcell "Add to favourite":
+                        - switch "Add to favourite" [ref=e157]
+                      - gridcell "Add search step" [ref=e158]:
+                        - link "Add search step" [ref=e159]:
+                          - /url: "#"
+                          - text: All companies
+    - generic [ref=e160]: © 2026 Moody’s Analytics, Inc. and/or their licensors and affiliates. All rights reserved.
+  - img

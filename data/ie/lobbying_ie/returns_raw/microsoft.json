@@ -1,0 +1,3438 @@
+[
+ {
+  "return_id": 6030,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 6,
+  "period_start": "2015-09-01T00:00:00+00:00",
+  "period_end": "2015-12-31T00:00:00+00:00",
+  "year": 2015,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 6035,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Enda Kenny",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Tom Hanney",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Helen Dixon",
+    "dpo_role": "Data Protection Commissioner",
+    "public_body": "The Office of the Data Protection Commissioner"
+   },
+   {
+    "dpo_name": "Declan Kelleher",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 9127,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Mitchell O'Connor",
+    "dpo_role": "Minister",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Mary Mitchell O'Connor",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 9135,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Tom Hanney",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 12877,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Conor Gouldsbury",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Aidan O'Driscoll",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   },
+   {
+    "dpo_name": "Seosamh \u00d3 h\u00c1ghmaill",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Arts, Heritage and the Gaeltacht"
+   },
+   {
+    "dpo_name": "Mark Griffin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Communications, Energy and Natural Resources"
+   },
+   {
+    "dpo_name": "Maurice Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Defence"
+   },
+   {
+    "dpo_name": "Se\u00e1n \u00d3'Foghl\u00fa",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "John McCarthy",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Housing, Planning and Local Government"
+   },
+   {
+    "dpo_name": "Derek Moran",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Niall Burgess",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Jim Breslin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Health"
+   },
+   {
+    "dpo_name": "John Murphy",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Noel Waters",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Robert Watt",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Niamh O\u2019Donoghue",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Social Protection"
+   },
+   {
+    "dpo_name": "Martin Fraser",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 12881,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education and Skills"
+   }
+  ]
+ },
+ {
+  "return_id": 14103,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Helen Dixon",
+    "dpo_role": "Data Protection Commissioner",
+    "public_body": "The Office of the Data Protection Commissioner"
+   }
+  ]
+ },
+ {
+  "return_id": 15482,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Helen Dixon",
+    "dpo_role": "Data Protection Commissioner",
+    "public_body": "The Office of the Data Protection Commissioner"
+   }
+  ]
+ },
+ {
+  "return_id": 15483,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Enda Kenny",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 15484,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Enda Kenny",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 21425,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 21429,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Pat Breen",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Employment Affairs and Social Protection"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 21526,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Denis Naughten",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Dara Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Ross Elwood",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Muiris O\u2019Connor",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Health"
+   }
+  ]
+ },
+ {
+  "return_id": 24302,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Charles Flanagan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Helen Dixon",
+    "dpo_role": "Commissioner",
+    "public_body": "The Office of the Data Protection Commissioner"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "John Carroll",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Dan Mulhall",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 24346,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Declan Kelleher",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 24375,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Sarah O'Neill",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Education and Skills"
+   }
+  ]
+ },
+ {
+  "return_id": 24376,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Mitchell O\u2019Connor",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Roy Dooney",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Lynda McQuaid",
+    "dpo_role": "Press Adviser",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Deirdre McDonnell",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Education and Skills"
+   }
+  ]
+ },
+ {
+  "return_id": 25363,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Dan Mulhall",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 28378,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Josepha Madigan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Culture, Heritage and the Gaeltacht"
+   },
+   {
+    "dpo_name": "Mary Mitchell O\u2019Connor",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Education and Skills"
+   }
+  ]
+ },
+ {
+  "return_id": 28380,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education and Skills"
+   },
+   {
+    "dpo_name": "Josepha Madigan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Culture, Heritage and the Gaeltacht"
+   }
+  ]
+ },
+ {
+  "return_id": 29122,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Philip O\u2019Callaghan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 29209,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Niall Collins",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 31921,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 14,
+  "period_start": "2018-05-01T00:00:00+00:00",
+  "period_end": "2018-08-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Mairead McGuinness",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Shane Ross",
+    "dpo_role": "Minister",
+    "public_body": "Department of Transport, Tourism and Sport"
+   }
+  ]
+ },
+ {
+  "return_id": 31937,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 14,
+  "period_start": "2018-05-01T00:00:00+00:00",
+  "period_end": "2018-08-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Denis Naughten",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 37129,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Josepha Madigan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Culture, Heritage and the Gaeltacht"
+   }
+  ]
+ },
+ {
+  "return_id": 37132,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Mitchell O\u2019Connor",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Education and Skills"
+   }
+  ]
+ },
+ {
+  "return_id": 37135,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Niall Burgess",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 37140,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barrie Robinson",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 37142,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 49100,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Agriculture",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Se\u00e1n Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 49106,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Joe McHugh",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education and Skills"
+   }
+  ]
+ },
+ {
+  "return_id": 49118,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Matters involving public funds",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Patrick O'Donovan",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 49145,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Joe Hackett",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 52331,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 17,
+  "period_start": "2019-05-01T00:00:00+00:00",
+  "period_end": "2019-08-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Pat Breen",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 52335,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 17,
+  "period_start": "2019-05-01T00:00:00+00:00",
+  "period_end": "2019-08-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Legislation",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Charles Flanagan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   }
+  ]
+ },
+ {
+  "return_id": 52337,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 17,
+  "period_start": "2019-05-01T00:00:00+00:00",
+  "period_end": "2019-08-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Helen McEntee",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Mairead McGuinness",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Se\u00e1n Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 54414,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Grace O'Sullivan",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 54415,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Se\u00e1n Sherlock",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 54416,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Ed Brophy",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 59046,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Ed Brophy",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 59058,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Communications",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Daniel Rowan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Rural and Community Development"
+   },
+   {
+    "dpo_name": "William Parnell",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Rural and Community Development"
+   }
+  ]
+ },
+ {
+  "return_id": 59061,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Maeve Collins",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 63722,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Pauric McPhillips",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Social Protection"
+   }
+  ]
+ },
+ {
+  "return_id": 63743,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 63754,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 63792,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Joanne Lonergan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   }
+  ]
+ },
+ {
+  "return_id": 68043,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 68071,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 68074,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 68184,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Stephen Donnelly",
+    "dpo_role": "Minister",
+    "public_body": "Department of Health"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Norma Foley",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Hildegarde Naughton",
+    "dpo_role": "Super Junior Minister",
+    "public_body": "Department of Climate Action, Communication Networks and Transport"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Climate Action, Communication Networks and Transport"
+   },
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Robert Troy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 72387,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 72400,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Aingeal O'Donoghue",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 72406,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   }
+  ]
+ },
+ {
+  "return_id": 72416,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Robert Troy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Matthew Lynch",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 72588,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Heather Humphreys",
+    "dpo_role": "Minister",
+    "public_body": "Department of Social Protection"
+   }
+  ]
+ },
+ {
+  "return_id": 72694,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Foreign Affairs ",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Geraldine Byrne Nason",
+    "dpo_role": "Second Secretary General",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 72699,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 72703,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Laura McGonigle",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Foreign Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 72708,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Environment",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Martin Heydon",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   }
+  ]
+ },
+ {
+  "return_id": 76964,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Pauric McPhillips",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 76967,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 77010,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Paul Quinn",
+    "dpo_role": "Government Chief Procurement Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "David O'Sullivan",
+    "dpo_role": "Director",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 77050,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim Breslin",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   }
+  ]
+ },
+ {
+  "return_id": 80252,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Sarah O'Neill",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 80254,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 81233,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Emma Cunningham",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 84162,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Clare Mungovan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "David Hegarty",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 84166,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 84173,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 89359,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 89371,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Orlaigh Quinn",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "David Hegarty",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Newham",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Ronnie Downes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Pauline Mulligan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Harry Lester",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 89471,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "David Hegarty",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 92854,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Norma Foley",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education"
+   }
+  ]
+ },
+ {
+  "return_id": 92859,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Public Expenditure and Reform",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "David Moloney",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Kevin Barrett",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 92863,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 92866,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Matthew Lynch",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 97629,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Josepha Madigan",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Education"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 100703,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Norma Foley",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education"
+   },
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Dalton Tattan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Education"
+   },
+   {
+    "dpo_name": "William Beausang",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Further and Higher Education, Innovation and Science"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Holly Cairns",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Ivana Bacik",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "John McCarthy",
+    "dpo_role": "Chief Economist",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Aine Doyle",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Education"
+   },
+   {
+    "dpo_name": "Darren O'Rourke",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Martin Kenny",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Duncan Smith",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Mair\u00e9ad Farrell",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Annie Hoey",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Marie Sherlock",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Imelda Munster",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Gary Gannon",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Derek Tierney",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Health"
+   },
+   {
+    "dpo_name": "Stephen Donnelly",
+    "dpo_role": "Minister",
+    "public_body": "Department of Health"
+   },
+   {
+    "dpo_name": "Paul Quinn",
+    "dpo_role": "Chief Executive Officer",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Marianne Cassidy",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 100704,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Energy and Natural Resources",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 100705,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 102061,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 105755,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Louise O'Reilly",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 105763,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 105768,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Dara Calleary",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 105772,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 111466,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 111479,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 111481,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 111482,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 111485,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Paul Kenny",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 111487,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 115659,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paul Kenny",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 115661,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 120638,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 120647,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 120649,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Patrick Cluskey",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Justice"
+   }
+  ]
+ },
+ {
+  "return_id": 125804,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Niamh Smyth",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Shane Cassells",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 125807,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Callinan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 125809,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Laura Mannion",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Brian Keegan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 129989,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Brian Keegan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Newham",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 136702,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": " Darragh O'Brien",
+    "dpo_role": "Minister",
+    "public_body": "Department of Climate, Energy and the Environment"
+   },
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Jennifer Carroll MacNeill",
+    "dpo_role": "Minister",
+    "public_body": "Department of Health"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Thomas Byrne",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Foreign Affairs"
+   },
+   {
+    "dpo_name": "Emer Higgins",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Alan Ahearne",
+    "dpo_role": "Economic Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Stephen Kinsella ",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Aine Doyle",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Patrick Cluskey",
+    "dpo_role": "Adviser to Minister",
+    "public_body": "Department of Education"
+   },
+   {
+    "dpo_name": "Amii McKeever",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   },
+   {
+    "dpo_name": "Joanne Lonergan",
+    "dpo_role": "Programme Manager - T\u00e1naiste ",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Stephen Foley",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Health"
+   },
+   {
+    "dpo_name": "Brian Keegan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Paul Bolger",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Climate, Energy and the Environment"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Matt Collins",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Climate, Energy and the Environment"
+   }
+  ]
+ },
+ {
+  "return_id": 136714,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Sinead Ryan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 136726,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   }
+  ]
+ },
+ {
+  "return_id": 136747,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "James Lawless",
+    "dpo_role": "Minister",
+    "public_body": "Department of Further and Higher Education, Research, Innovation and Science"
+   }
+  ]
+ },
+ {
+  "return_id": 136754,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 136984,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jeremy Godfrey",
+    "dpo_role": "Executive Chairperson",
+    "public_body": "Coimisi\u00fan na Me\u00e1n"
+   },
+   {
+    "dpo_name": "Barry Lowry",
+    "dpo_role": "Chief Information Officer",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 137226,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jean Carberry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 137322,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 139662,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Adrian O'Higgins",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Justice"
+   }
+  ]
+ },
+ {
+  "return_id": 139664,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Timmy Dooley",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Climate, Energy and the Environment"
+   },
+   {
+    "dpo_name": "Frank Feighan",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure, National Development Plan Delivery and Reform"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 139665,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Aine Doyle",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Climate, Energy and the Environment"
+   }
+  ]
+ },
+ {
+  "return_id": 140067,
+  "lobbyist_id": 1459,
+  "lobbyist_name": "Microsoft Ireland Operations Ltd",
+  "lobbyist_name_for_url": "microsoft-ireland-operations-ltd",
+  "company_reg_no": "",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ }
+]

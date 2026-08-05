@@ -1,0 +1,2903 @@
+[
+ {
+  "return_id": 3762,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 6,
+  "period_start": "2015-09-01T00:00:00+00:00",
+  "period_end": "2015-12-31T00:00:00+00:00",
+  "year": 2015,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 6063,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education and Skills"
+   }
+  ]
+ },
+ {
+  "return_id": 6070,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 7,
+  "period_start": "2016-01-01T00:00:00+00:00",
+  "period_end": "2016-04-30T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael Noonan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 9504,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 8,
+  "period_start": "2016-05-01T00:00:00+00:00",
+  "period_end": "2016-08-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 13830,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mary Mitchell O'Connor",
+    "dpo_role": "Minister",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 13844,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael Noonan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 13858,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael Noonan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Ann Nolan",
+    "dpo_role": "Second Secretary General",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 13872,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eoghan Murphy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Richard Troy",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 17442,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 10,
+  "period_start": "2017-01-01T00:00:00+00:00",
+  "period_end": "2017-04-30T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mark O'Doherty",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Mary Butler",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Mary Mitchell O'Connor",
+    "dpo_role": "Minister",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Noel Rock",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Gerald Nash",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Roy Dooney",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Jobs, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 21599,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 11,
+  "period_start": "2017-05-01T00:00:00+00:00",
+  "period_end": "2017-08-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 25286,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 12,
+  "period_start": "2017-09-01T00:00:00+00:00",
+  "period_end": "2017-12-31T00:00:00+00:00",
+  "year": 2017,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 29274,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 13,
+  "period_start": "2018-01-01T00:00:00+00:00",
+  "period_end": "2018-04-30T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 31609,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 14,
+  "period_start": "2018-05-01T00:00:00+00:00",
+  "period_end": "2018-08-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Finance",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 36886,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 15,
+  "period_start": "2018-09-01T00:00:00+00:00",
+  "period_end": "2018-12-31T00:00:00+00:00",
+  "year": 2018,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 47609,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 16,
+  "period_start": "2019-01-01T00:00:00+00:00",
+  "period_end": "2019-04-30T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 51817,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 17,
+  "period_start": "2019-05-01T00:00:00+00:00",
+  "period_end": "2019-08-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 56148,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 18,
+  "period_start": "2019-09-01T00:00:00+00:00",
+  "period_end": "2019-12-31T00:00:00+00:00",
+  "year": 2019,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 59070,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Deirdre Clune",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 59090,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Pearse Doherty",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "R\u00f3is\u00edn Shorthall",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Catherine Murphy",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 59104,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Charles Flanagan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "David Stanton",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Martin Kenny",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Roderic O'Gorman",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 59114,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Heather Humphreys",
+    "dpo_role": "Minister",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Pauric McPhillips",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 59120,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Social Protection",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 59137,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael Creed",
+    "dpo_role": "Minister",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   },
+   {
+    "dpo_name": "\u00c1ine Kilroy",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   }
+  ]
+ },
+ {
+  "return_id": 59144,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Mairead McGuinness",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 59150,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Katherine Zappone",
+    "dpo_role": "Minister",
+    "public_body": "Department of Children and Youth Affairs"
+   }
+  ]
+ },
+ {
+  "return_id": 59155,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 59437,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 19,
+  "period_start": "2020-01-01T00:00:00+00:00",
+  "period_end": "2020-04-30T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 61529,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Climate Action, Communication Networks and Transport"
+   },
+   {
+    "dpo_name": "Ed Brophy",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "John Carroll",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Declan Hughes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Heather Humphreys",
+    "dpo_role": "Minister",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   },
+   {
+    "dpo_name": "Pauric McPhillips",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Business, Enterprise and Innovation"
+   }
+  ]
+ },
+ {
+  "return_id": 62843,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 20,
+  "period_start": "2020-05-01T00:00:00+00:00",
+  "period_end": "2020-08-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "John Carroll",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Ed Brophy",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Angela Flanagan",
+    "dpo_role": "Special Advisor",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 67200,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 21,
+  "period_start": "2020-09-01T00:00:00+00:00",
+  "period_end": "2020-12-31T00:00:00+00:00",
+  "year": 2020,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Helen McEntee",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice"
+   }
+  ]
+ },
+ {
+  "return_id": 72926,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 22,
+  "period_start": "2021-01-01T00:00:00+00:00",
+  "period_end": "2021-04-30T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "",
+  "public_policy_area": "",
+  "nil_return": true,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": []
+ },
+ {
+  "return_id": 76676,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 23,
+  "period_start": "2021-05-01T00:00:00+00:00",
+  "period_end": "2021-08-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 81182,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Grant Sweetnam",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 81186,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 24,
+  "period_start": "2021-09-01T00:00:00+00:00",
+  "period_end": "2021-12-31T00:00:00+00:00",
+  "year": 2021,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Agriculture",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Richard Bruton",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 85123,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Pearse Doherty",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 85127,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 85205,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 25,
+  "period_start": "2022-01-01T00:00:00+00:00",
+  "period_end": "2022-04-30T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Pearse Doherty",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure and Reform"
+   },
+   {
+    "dpo_name": "R\u00f3is\u00edn Shorthall",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Catherine Murphy",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Ged Nash",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 89230,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 89232,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Housing",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Darragh O'Brien",
+    "dpo_role": "Minister",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   }
+  ]
+ },
+ {
+  "return_id": 89233,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "An T\u00e1naiste",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 89234,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Colm Markey",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 89235,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 89236,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 92186,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 27,
+  "period_start": "2022-09-01T00:00:00+00:00",
+  "period_end": "2022-12-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Agriculture",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jack O'Donnell",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   },
+   {
+    "dpo_name": "Pippa Hackett",
+    "dpo_role": "Super Junior Minister",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   }
+  ]
+ },
+ {
+  "return_id": 98047,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Kevin Barrett",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Public Expenditure and Reform"
+   }
+  ]
+ },
+ {
+  "return_id": 98049,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Leo Varadkar",
+    "dpo_role": "Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 98053,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 98058,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Education and Training",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Norma Foley",
+    "dpo_role": "Minister",
+    "public_body": "Department of Education"
+   }
+  ]
+ },
+ {
+  "return_id": 98157,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Agriculture",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Brendan Gleeson",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   },
+   {
+    "dpo_name": "Sinead McPhilips",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   },
+   {
+    "dpo_name": "Bill Callanan",
+    "dpo_role": "Chief Inspector",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   }
+  ]
+ },
+ {
+  "return_id": 98161,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 28,
+  "period_start": "2023-01-01T00:00:00+00:00",
+  "period_end": "2023-04-30T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Michael J. McGrath",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 102851,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 102853,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Housing",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 102854,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Social Protection",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jennifer Carroll MacNeill",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 102858,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael J. McGrath",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 102864,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 102866,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 29,
+  "period_start": "2023-05-01T00:00:00+00:00",
+  "period_end": "2023-08-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 106619,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 106622,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Damien English",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Kevin Barrett",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 106626,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Agriculture",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Colm Markey",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Sean Kelly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 106631,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 30,
+  "period_start": "2023-09-01T00:00:00+00:00",
+  "period_end": "2023-12-31T00:00:00+00:00",
+  "year": 2023,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Denis Naughten",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Marc \u00d3 Cathasaigh",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "\u00c9amon \u00d3 Cu\u00edv",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 110328,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Coveney",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Pearse Doherty",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Brian Murphy",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Matthew Lynch",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Kevin Barrett",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 110329,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Agriculture",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Charlie McConalogue",
+    "dpo_role": "Minister",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   },
+   {
+    "dpo_name": "Colm Hayes",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   }
+  ]
+ },
+ {
+  "return_id": 110330,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Maria Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 110331,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 40,
+  "period_start": "2024-01-01T00:00:00+00:00",
+  "period_end": "2024-04-30T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Employment",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 115814,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Taxation",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Michael McGrath",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Darragh O'Brien",
+    "dpo_role": "Minister",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Clare Costello",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 115822,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Matthew Lynch",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "John Shaw",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 115825,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Housing",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Darragh O'Brien",
+    "dpo_role": "Minister",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   },
+   {
+    "dpo_name": "Caroline Timmons",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   }
+  ]
+ },
+ {
+  "return_id": 115829,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jim O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Richard Boyd Barrett",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Damien English",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Aidan Davitt",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 115833,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Agriculture",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Charlie McConalogue",
+    "dpo_role": "Minister",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   }
+  ]
+ },
+ {
+  "return_id": 115841,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Economic Development and Industry",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Burke",
+    "dpo_role": "Minister",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 115850,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Alan Dillon",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   }
+  ]
+ },
+ {
+  "return_id": 115860,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 41,
+  "period_start": "2024-05-01T00:00:00+00:00",
+  "period_end": "2024-08-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 121350,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Matthew Lynch",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Joanne Lonergan",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Deirdre Gillane",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Pearse Doherty",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Ivana Bacik",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Ged Nash",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Cian O'Callaghan",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 121363,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "T\u00e1naiste and Minister",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Public Expenditure, NDP Delivery and Reform"
+   },
+   {
+    "dpo_name": "Helen McEntee",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice"
+   },
+   {
+    "dpo_name": "Roderic O'Gorman",
+    "dpo_role": "Minister",
+    "public_body": "Department of Children, Equality, Disability, Integration and Youth"
+   },
+   {
+    "dpo_name": "Mary Lou McDonald",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Pearse Doherty",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Ivana Bacik",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Eamon Ryan",
+    "dpo_role": "Minister",
+    "public_body": "Department of Environment, Climate and Communications"
+   },
+   {
+    "dpo_name": "Holly Cairns",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ]
+ },
+ {
+  "return_id": 121368,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Fiona Campbell",
+    "dpo_role": "Adviser to Minister of State",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 121372,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Matthew Lynch",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ },
+ {
+  "return_id": 121380,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Maria Walsh",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Cynthia N\u00ed Mhurch\u00fa",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 121386,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Agriculture",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Jack Chambers",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Neale Richmond",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 121610,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 42,
+  "period_start": "2024-09-01T00:00:00+00:00",
+  "period_end": "2024-12-31T00:00:00+00:00",
+  "year": 2024,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 125521,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Housing",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "An Taoiseach",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "James Browne",
+    "dpo_role": "Minister",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   },
+   {
+    "dpo_name": "John McDonald",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Environment, Climate and Communications"
+   }
+  ]
+ },
+ {
+  "return_id": 125527,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Joanne Lonergan",
+    "dpo_role": "Programme Manager - T\u00e1naiste ",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Sarah Bardon",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Roderic O'Gorman",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Peter 'Chap' Cleere",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Simon Sloan",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Central Bank of Ireland"
+   },
+   {
+    "dpo_name": "Cathal Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "John Evans",
+    "dpo_role": "Commissioner",
+    "public_body": "Coimisi\u00fan na Me\u00e1n"
+   },
+   {
+    "dpo_name": "Ged Nash",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Regina Doherty",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 125531,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Billy Kelleher",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Cynthia N\u00ed Mhurch\u00fa",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Barry Andrews",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Aodh\u00e1n \u00d3 R\u00edord\u00e1in",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   },
+   {
+    "dpo_name": "Ciaran Mullooly",
+    "dpo_role": "MEP",
+    "public_body": "European Parliament"
+   }
+  ]
+ },
+ {
+  "return_id": 125533,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 43,
+  "period_start": "2025-01-01T00:00:00+00:00",
+  "period_end": "2025-04-30T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Employment",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Alan Dillon",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Enterprise, Trade and Employment"
+   }
+  ]
+ },
+ {
+  "return_id": 130665,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Des Carville",
+    "dpo_role": "Head of Unit",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Deborah Sweeney",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 130666,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Agriculture",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Martin Heydon",
+    "dpo_role": "Minister",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   },
+   {
+    "dpo_name": "Brian Purcell",
+    "dpo_role": "Adviser to Minister",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   },
+   {
+    "dpo_name": "Barry Cassidy",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Agriculture, Food and the Marine"
+   }
+  ]
+ },
+ {
+  "return_id": 130669,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 44,
+  "period_start": "2025-05-01T00:00:00+00:00",
+  "period_end": "2025-08-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Matters involving public funds",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 136326,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Fiona O'Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Deborah Sweeney",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 136368,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Robert Troy",
+    "dpo_role": "Minister of State",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 136374,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Housing",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Miche\u00e1l Martin",
+    "dpo_role": "Taoiseach",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Paschal Donohoe",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "James Browne",
+    "dpo_role": "Minister",
+    "public_body": "Department of Housing, Local Government and Heritage"
+   },
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 136381,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 45,
+  "period_start": "2025-09-01T00:00:00+00:00",
+  "period_end": "2025-12-31T00:00:00+00:00",
+  "year": 2025,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 142424,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ryan O'Meara",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   },
+   {
+    "dpo_name": "Eileen Lynch",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   },
+   {
+    "dpo_name": "Cathal Byrne",
+    "dpo_role": "Senator",
+    "public_body": "Seanad"
+   }
+  ]
+ },
+ {
+  "return_id": 142429,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   }
+  ]
+ },
+ {
+  "return_id": 142461,
+  "lobbyist_id": 1192,
+  "lobbyist_name": "Bank of Ireland Group plc",
+  "lobbyist_name_for_url": "bank-of-ireland-group-plc",
+  "company_reg_no": "593672",
+  "period_id": 46,
+  "period_start": "2026-01-01T00:00:00+00:00",
+  "period_end": "2026-04-30T00:00:00+00:00",
+  "year": 2026,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "Banking and Financial Institutions",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Simon Harris",
+    "dpo_role": "Minister",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "John Hogan",
+    "dpo_role": "Secretary General",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Oliver Gilvarry",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Clare Mungovan",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of the Taoiseach"
+   },
+   {
+    "dpo_name": "Niall O Connor",
+    "dpo_role": "Special Adviser",
+    "public_body": "Department of Finance"
+   },
+   {
+    "dpo_name": "Sarah Bardon",
+    "dpo_role": "Chief of Staff",
+    "public_body": "Department of the Taoiseach"
+   }
+  ]
+ }
+]

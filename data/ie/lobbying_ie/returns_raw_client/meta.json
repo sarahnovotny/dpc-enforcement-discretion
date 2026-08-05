@@ -1,0 +1,67 @@
+[
+ {
+  "return_id": 13739,
+  "lobbyist_id": 1799,
+  "lobbyist_name": "Mason Hayes & Curran LLP",
+  "lobbyist_name_for_url": "mason-hayes--curran-llp",
+  "company_reg_no": "",
+  "period_id": 9,
+  "period_start": "2016-09-01T00:00:00+00:00",
+  "period_end": "2016-12-31T00:00:00+00:00",
+  "year": 2016,
+  "subject_matter": "Legislation",
+  "public_policy_area": "Justice and Equality",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Peter Mullan",
+    "dpo_role": "Assistant Secretary",
+    "public_body": "Department of Justice and Equality"
+   },
+   {
+    "dpo_name": "Frances Fitzgerald",
+    "dpo_role": "Minister",
+    "public_body": "Department of Justice and Equality"
+   }
+  ],
+  "clients": [
+   {
+    "name": "FACEBOOK IRELAND LIMITED",
+    "cro": "462932",
+    "client_id": 1021
+   }
+  ]
+ },
+ {
+  "return_id": 89759,
+  "lobbyist_id": 3195,
+  "lobbyist_name": "Access Partnership",
+  "lobbyist_name_for_url": "access-partnership",
+  "company_reg_no": "",
+  "period_id": 26,
+  "period_start": "2022-05-01T00:00:00+00:00",
+  "period_end": "2022-08-31T00:00:00+00:00",
+  "year": 2022,
+  "subject_matter": "Public policy or programme",
+  "public_policy_area": "EU Affairs",
+  "nil_return": false,
+  "ceased_lobbying": false,
+  "is_published": true,
+  "dpos": [
+   {
+    "dpo_name": "Ossian Smyth",
+    "dpo_role": "TD",
+    "public_body": "D\u00e1il \u00c9ireann, the Oireachtas"
+   }
+  ],
+  "clients": [
+   {
+    "name": "Meta Platforms Ireland Ltd",
+    "cro": "",
+    "client_id": 4848
+   }
+  ]
+ }
+]

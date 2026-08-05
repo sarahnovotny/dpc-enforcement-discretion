@@ -1,0 +1,92 @@
+# DPC decisions census -- 28 concluded DPC decisions naming a target firm, 2018-01-01 -> 2025-12-31.
+# Peer review Major 7 (private_notes/peer_review_claude_2026-07-06.md); spec
+# docs/superpowers/specs/2026-07-06-review-major-fixes-design.md §2a; PROCESS_LOG entry 53+.
+#
+# Method: reconciliation of three independent enumerations -- the DPC decisions database
+# (dataprotection.ie/en/dpc-guidance/decisions, all pages, 2018-2025), the DPC's eight
+# annual reports (2018-2025, "decisions taken in [year]" tables), and the EDPB Article
+# 60/65 one-stop-shop register (IE-LSA entries) -- into one verified census keyed by
+# real-world concluded decision. Executed by web-capable subagent fan-out (one subagent
+# per source, a fourth doing reverse-verification of every candidate row against its
+# cited URL), controller-verified 2026-07-06, exactly like the entry-45 DV3 corpus.
+# Cross-source conflicts resolved against primary sources (dataprotection.ie decision
+# pages + the DPC's own consolidated Fines table, fetched live 2026-07-06) and
+# cross-checked against the repo's cited corpora (decision_oss_flags.csv,
+# dv3_inquiry_durations.csv) and the GDPR Enforcement Tracker.
+#
+# Governing unit (PROCESS_LOG entry 53): one row = one concluded DPC decision (a
+# statutory inquiry or complaint decision that reached a formal final decision).
+# Excluded categories (Art-60 amicable settlements; the Meta Nov-2023 Art-66
+# enforcement notice; Vodafone criminal ePrivacy prosecutions + the 2025
+# complaint-handling reprimand; draft-stage events; open/ongoing inquiries) and the
+# completeness limitations (register delivery truncation, pre-mid-2022 redacted-name
+# entries, month-only AR dates) are documented in CENSUS_README.md -- NOT in this file.
+#
+# G2 (fail-loud tracker reconciliation): every row with fine_eur > 0 maps to a tracker
+# ETid. ETid-1543 and ETid-2484 are each shared by exactly 2 rows -- the tracker recorded
+# one combined fine for two DPC decisions announced together (IN-18-5-5 Facebook +
+# IN-18-5-7 Instagram, EUR 390M; IN-18-10-1 Art-33 breach-notification + IN-18-11-1
+# Art-25 design/default, EUR 251M). This is the ONLY permitted ETid-sharing; see
+# DECISION_SPLITS in scripts/bigtech_dv.py (same splits, same rationale, same sources).
+# Any other ETid found on >1 row is a genuine double-count and hard-stops the validator.
+#
+# dv1_encoding (author + controller decision, dual-encoding, 2026-07-06): primary DV1 =
+# 'adverse' rows only (fine + reprimand + order + ban outcomes); dv1_all robustness =
+# all 28 rows including 'no_violation'. Fine rows are always 'adverse'. Of the 9 non-fine
+# rows, 5 are pure exonerations (outcome_type=no_violation) and 4 are adverse-but-fineless
+# (reprimand/order) -- both encoded per the rule below. See CENSUS_README.md's
+# "no_violation encoding" section.
+#
+# dpc_ref: DPC inquiry reference where printed; 'UNKNOWN' where no reference is printed on
+# the decision page/annual-report table (9 rows -- duplicated sentinel, NOT a real key;
+# the validator's duplicate-dpc_ref guard exempts 'UNKNOWN').
+# adopted_date: DPC decision-ADOPTED date (not announcement date), as resolved against
+# primary sources; ISO where day-precise. The Apple 'November 2023' no-violation row
+# carries a day-of-month that is NOT independently sourced (AR2023 prints month only) --
+# copied verbatim from the verified census; see CENSUS_README.md for the caveat.
+# in_tracker: Enforcement Tracker ETid; blank = no fine, correctly absent from the
+# fine-oriented tracker (expected for non-fine rows, not a G2 alarm).
+# cross_border_flag: 1 = Article-60 OSS cross-border; 0 = domestic. For the four non-fine
+# rows sourced from annual reports alone, inferred from the firm's IE
+# main-establishment/DPC-as-LSA posture (consistent with the repo's constant-1.0 ctl3
+# finding) except where an explicit Art-60 statement was verified (see CENSUS_README.md).
+# The two register-recovered rows (Meta 2023:701, Apple 2024:1140) print the Article-60
+# procedure in the decision text itself.
+#
+# Curated + verified 2026-07-06. Amended 2026-07-28 (PROCESS_LOG entry 60): Meta
+# EDPBI:IE:OSS:D:2023:701 register-recovered row added (dv1_all 27 -> 28); Apple 2024
+# no-violation date corrected 2024-02-29 -> 2024-02-28 per the decision letterhead
+# (AR2024 prints 29 February 2024, off by one; evidence in
+# data/ie/edpb_archive_manifest_2026-07-27.md + the archived decision PDFs/OCR).
+# Zero rows dropped for verifiability; every row carries a primary-DPC-source URL
+# (DPC pages/annual reports, or the DPC's own decision document as published in the
+# EDPB Article 60 register) + verbatim quote (source_url, source_quote).
+dpc_ref,controller,firm_id,adopted_date,outcome_type,fine_eur,in_tracker,cross_border_flag,source_url,source_quote,dv1_encoding
+IN-19-1-1,Twitter International Company,xcorp,2020-12-09,fine,450000,ETid-485,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"09/12/2020 | Twitter International Company | IN-19-1-1 | €450,000 | Collected",adverse
+IN-18-12-2,WhatsApp Ireland Ltd.,meta,2021-08-20,fine,225000000,ETid-820,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"20/08/2021 | WhatsApp Ireland Ltd | IN-18-12-2 | €225,000,000 | Pending Appeal",adverse
+IN-18-11-5,Meta Platforms Ireland Limited (formerly Facebook Ireland Limited),meta,2022-03-15,fine,17000000,ETid-1094,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"15/03/2022 | Meta (Facebook) | IN-18-11-5 | €17,000,000 | Collected",adverse
+IN-20-7-4,Meta Platforms Ireland Limited (Instagram),meta,2022-09-02,fine,405000000,ETid-1373,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"02/09/2022 | Meta (Instagram) | IN-20-7-4 | €405,000,000 | Pending Appeal",adverse
+IN-21-4-2,Meta Platforms Ireland Limited,meta,2022-11-25,fine,265000000,ETid-1502,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"25/11/2022 | Meta Dataset | IN-21-4-2 | €265,000,000 | Pending Appeal",adverse
+IN-18-5-5,Meta Platforms Ireland Limited (Facebook service),meta,2022-12-31,fine,210000000,ETid-1543,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"31/12/2022 | Meta Platforms Ireland Limited - encompassing two decisions for Facebook & Instagram services | IN-18-5-5 and IN-18-5-7 | €390,000,000 | Pending Appeal",adverse
+IN-18-5-7,Meta Platforms Ireland Limited (Instagram service),meta,2022-12-31,fine,180000000,ETid-1543,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"31/12/2022 | Meta Platforms Ireland Limited - encompassing two decisions for Facebook & Instagram services | IN-18-5-5 and IN-18-5-7 | €390,000,000 | Pending Appeal",adverse
+IN-18-5-6,WhatsApp Ireland Ltd.,meta,2023-01-12,fine,5500000,ETid-1578,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"12/01/2023 | WhatsApp Ireland Ltd. | IN-18-5-6 | €5,500,000 | Pending Appeal",adverse
+UNKNOWN,Meta Platforms Ireland Limited,meta,2023-03-29,no_violation,0,,1,https://www.edpb.europa.eu/system/files/2026-07/decision-no-701.pdf,"Date: 29 March 2023 | Data Controller: Meta Platforms Ireland Limited | the DPC is of the opinion that Meta did not infringe the GDPR by withholding from the Complainant the Withheld Data ... The DPC therefore dismisses this complaint, pursuant to Section 113(2)(a) of the Act and Article 57(1)(f) of the GDPR.",no_violation
+IN-20-8-1,Meta Platforms Ireland Limited,meta,2023-05-12,fine,1200000000,ETid-1844,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"12/05/2023 | Meta Platforms Ireland Limited (previously known as Facebook Ireland Limited) | IN-20-8-1 | €1,200,000,000 | Pending Appeal",adverse
+IN-19-4-1,Meta Platforms Ireland Limited,meta,2024-09-26,fine,91000000,ETid-2461,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"26/09/2024 | Meta Platforms Ireland Limited (MPIL) | (no ref printed) | €91,000,000 | Pending Appeal",adverse
+IN-18-10-1,Meta Platforms Ireland Limited,meta,2024-12-12,fine,11000000,ETid-2484,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"12/12/2024 and 17/12/2024 | Meta Platforms Ireland Limited | IN-18-10-1 and IN-18-11-1 | €251,000,000 | Pending Appeal",adverse
+IN-18-11-1,Meta Platforms Ireland Limited,meta,2024-12-12,fine,240000000,ETid-2484,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"12/12/2024 and 17/12/2024 | Meta Platforms Ireland Limited | IN-18-10-1 and IN-18-11-1 | €251,000,000 | Pending Appeal",adverse
+UNKNOWN,Meta Platforms Ireland Limited (MPIL),meta,2025-08-05,no_violation,0,,1,https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Annual-Report-2025-Digital-AW.pdf,Meta Platforms Ireland Limited (MPIL) | 5 August 2025 | N/A | No infringement found. MPIL was found to have sufficiently demonstrated its compliance under Article 15(4) of the GDPR.,no_violation
+UNKNOWN,Microsoft Ireland Operations Limited,microsoft,2023-11-15,reprimand,0,,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/inquiry-microsoft-ireland-operations-limited-november-2023,"On 15 November 2023 ... the Data Protection Commission (DPC) adopted a decision. ... As the processing under examination constituted 'cross border' processing, the DPC's decision was subject to ... Article 60 ... The DPC finds that Microsoft infringed Article 12(4) of the GDPR ...",adverse
+IN-18-08-3,LinkedIn Ireland Unlimited Company,microsoft,2024-10-22,fine,310000000,ETid-2469,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"22/10/2024 | LinkedIn | (no ref printed) | €310,000,000 | Pending Appeal",adverse
+UNKNOWN,Microsoft Ireland Operations Limited,microsoft,2025-02-20,no_violation,0,,1,https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Annual-Report-2025-Digital-AW.pdf,Microsoft Ireland Operations Limited | 20 February 2025 | N/A | No infringement found. Complaint dismissed in accordance with Section 113(2)(a) of the Data Protection Act 2018 ... and in accordance with Article 57(1)(f) of the GDPR.,no_violation
+UNKNOWN,Microsoft Ireland Operations Limited,microsoft,2025-09-01,order,0,,1,https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-Annual-Report-2025-Digital-AW.pdf,Microsoft Ireland Operations Limited | 1 September 2025 | N/A | Microsoft Ireland Operations Limited was ordered to bring its processing into compliance and was issued a reprimand in relation to Articles 12(4) and 5(1)(a) of the GDPR.,adverse
+UNKNOWN,Apple Distribution International Limited,apple,2023-11-15,no_violation,0,,1,https://www.dataprotection.ie/sites/default/files/uploads/2026-02/DPC%20EN_AR%202023_Final_ACO1.pdf,"Apple Distribution International Limited | November 2023 | N/A | No Infringements found of Articles 5, 6, 7 and 13.",no_violation
+UNKNOWN,Apple Distribution International Limited,apple,2024-02-28,no_violation,0,,1,https://www.edpb.europa.eu/system/files/2026-07/decision-no-1140.pdf,"Date: 28 February 2024 | Data Controller: Apple Distribution International Limited (Apple) | The DPC finds that Apple did not infringe Article 12 or Article 15 of the GDPR in its handling of the Complainant's access request.",no_violation
+UNKNOWN,Apple Distribution International Limited,apple,2024-03-07,reprimand,0,,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/inquiry-apple-distribution-international-limited,"On 7 March 2024 ... the DPC adopted a decision. ... In light of the infringements of Articles 13(1)(c) and 13(1)(d) ... the DPC issued a reprimand to Apple pursuant to Article 58(2)(b) ... and ... ordered Apple, pursuant to Article 58(2)(d) ... to review and revise ...",adverse
+IN-21-9-1,TikTok Technology Limited,bytedance,2023-09-01,fine,345000000,ETid-2032,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"01/09/2023 | TikTok Technology Limited (TTL) | (no ref printed) | €345,000,000 | Pending Appeal",adverse
+IN-21-9-2,TikTok Technology Limited,bytedance,2025-04-30,fine,530000000,ETid-2584,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/inquiry-tiktok-technology-limited,"DPC Reference: IN-21-9-2 | Decision Date: 30 April 2025 | On 30 April 2025, the ... DPC adopted a final decision ... In respect of TikTok's infringement of Article 46(1) GDPR, a fine of €485million. In respect of ... Article 13(1)(f) ... a fine of €45million.",adverse
+UNKNOWN,Twitter International Company,xcorp,2022-04-27,reprimand,0,,1,https://www.dataprotection.ie/en/dpc-guidance/decisions/decision-concerning-twitter-international-company,"the DPC issued a reprimand to Twitter, pursuant to Article 58(2)(b) of the GDPR. (Decision Date: 27 April 2022)",adverse
+IN-19-9-5,Bank of Ireland Group plc,boi,2022-03-14,fine,463000,ETid-1115,0,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"14/03/2022 | Bank of Ireland Group plc | IN-19-9-5 | €463,000 | Collected",adverse
+IN-20-7-2,Bank of Ireland 365,boi,2023-02-27,fine,750000,ETid-1696,0,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"27/02/2023 | Bank of Ireland 365 ('BOI') | IN-20-7-2 | €750,000 | Collected",adverse
+IN-21-2-4,Centric Health Ltd.,centric,2023-02-23,fine,460000,ETid-1666,0,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"23/02/2023 | Centric Health Ltd. ('Centric') | IN-21-2-4 | €460,000 | Collected",adverse
+IN-21-2-5,Virtue Integrated Elder Care Ltd,viec,2022-12-20,fine,100000,ETid-1564,0,https://www.dataprotection.ie/en/dpc-guidance/decisions/fines,"20/12/2022 | Virtue Integrated Elder Care Ltd | IN-21-2-5 | €100,000 | Collected",adverse
