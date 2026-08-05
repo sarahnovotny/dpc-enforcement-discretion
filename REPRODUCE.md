@@ -2,7 +2,7 @@
 
 How to regenerate every number in `draft/thesis.md` from the committed data.
 
-*Last updated: 2026-08-03.*
+*Last updated: 2026-08-05.*
 
 Everything named in this file exists on disk today, and every command runs. Nothing here
 is superseded, planned, or historical. The record of how the pipeline got to this state,
@@ -24,12 +24,19 @@ source .venv/bin/activate
 python scripts/run_three_spec_analysis.py    # ~97 s, regenerates the results grid
 python scripts/report_power_framing.py
 python scripts/ie_rw_multiplicity.py
-git status --short outputs/                  # expect: no changes
+git status --short outputs/                  # expect: no .md changes
 ```
 
-A clean `git status` on `outputs/` is the reproduction claim. The estimation layer is
-deterministic at seed 20260704 and regenerates byte-identical output from the committed
-panels.
+**Byte-identical `.md` output is the reproduction claim.** Every rendered table under
+`outputs/ie/` regenerates character for character, and every number the thesis cites is
+read from those tables. The estimation layer is deterministic at seed 20260704 and
+regenerates from the committed panels.
+
+Two CSVs, `three_spec_results.csv` and `three_spec_h2_companion.csv`, may additionally show
+as modified. That is expected on any environment other than the one the committed files
+were written from. It is confined to eleven random-effects GEE p-values, the largest
+relative difference is 1.6e-15, and it changes nothing that is reported. See
+[Reproducibility validation](#reproducibility-validation).
 
 To go further back, rebuild the panels from the committed source files (Part 2), or
 re-collect from the live sources (Parts 1 and 2, and read the snapshot contract first,
@@ -85,6 +92,12 @@ pip install -r requirements-lock.txt    # exact pins from the validated environm
 [`requirements-lock.txt`](requirements-lock.txt) is a `pip freeze` of the venv the
 validation register below was measured in. Frozen on macOS arm64; on another platform
 install from `requirements.txt` and check the versions that matter against the register.
+
+It is deliberately **not** a freeze of the environment the committed artifacts were written
+from. Those are two different environments, and 64 of the lockfile's 130 pins differ
+between them. Installing either reproduces every reported number. Only the
+artifact-generating environment also reproduces the two CSVs byte for byte. Both are listed
+under [Reproducibility validation](#reproducibility-validation).
 
 ---
 
@@ -270,6 +283,29 @@ the server's reported `Total` on every pull. The `--client-field` pass also runs
 recall audit over every pre-filter candidate, which is what caught a ByteDance name
 variant ("TikTok Technology Limited", CRO 635755) that exact-name matching had missed.
 
+**A third guard fired for real on 2026-08-05, and `pdd` was reclassified because of it.**
+Every firm recorded as a confirmed non-registrant is re-confirmed against the register on
+each pull. `pdd` stopped passing: its Irish entity **Whaleco Technology Limited**
+(LobbyistSearch Id 9242) appeared on the register between the 2026-07-03 pull and
+2026-08-05, and the main pass halted with `Non-filer pdd unexpectedly matched a registrant`.
+The guard was right, and it is unchanged.
+
+`pdd` now carries that registered name in `FIRM_ORG_NAMES` instead of an empty list, so it
+is pulled as **a registrant that has filed nothing**. No value moves. iv4 counts returns and
+iv5 counts senior contacts, both are zero, and `firm_year_ivs` emits a row for every panel
+year whether or not the firm filed, so `lobbying_bigtech.csv` and `lobbying_controls.csv`
+re-pull byte-identical. What changes is provenance: the manifest now records
+`org_names: ["Whaleco Technology Limited"]` rather than `confirmed_non_filer`, and
+`returns_raw/pdd.json` exists as an empty list. See PROCESS_LOG entry 73.
+
+Two further things a re-runner should expect. `collect_ecb_rates.py` calls
+`api.frankfurter.dev` with no retry, and that host is intermittently flaky: a 2026-08-05 run
+died on a transient HTTP 520 while the next two probes returned 200. Re-run it. And every
+file under `returns_raw/` gains a `clients` key on any re-pull. Those files were last written
+2026-07-02, before `slim_return` began emitting that field in the Mod-23 client-channel work,
+so they show as modified while their records are otherwise identical. That is a code-shape
+difference, not register drift.
+
 ### 2.4 Validate the census
 
 ```bash
@@ -395,6 +431,7 @@ the grid's smallest unadjusted p 0.0361 adjusting to **0.8164**, the confirmator
 ```bash
 python scripts/thesis_wordcount.py           # body 10,758 / abstract 322
 python scripts/validate_thesis_registry.py   # 162 rows / 177 fragments
+./scripts/build_thesis_pdf.sh                # A4 47 pp + 1 pp abstract; fails on dropped glyphs, >5pt overflow, or a 2-page abstract
 python -m pytest tests/ -q                   # 501 passed, ~290 s
 ```
 
@@ -438,7 +475,7 @@ date. `validate_thesis_registry.py` is the mechanical check that the two stay in
 | Appendix B Collection and verification | **Parts 1 and 2** | this file, the corpus READMEs |
 | Appendix C FOI request and refusal | not a pipeline step | `data/ie/dpc_foi/` (request PDF, refusal PDF, letter) |
 | Appendix D Robustness ladder R1–R24 | **Part 3** | `three_spec_robustness.md`, `three_spec_results.csv` |
-| Appendix E Decision-log excerpt | not a pipeline step | `PROCESS_LOG.md` entries 27 to 65 |
+| Appendix E Decision-log excerpt | not a pipeline step | `PROCESS_LOG.md` entries 27 to 71, the range the appendix itself names |
 
 ---
 
@@ -450,9 +487,9 @@ panels, re-run the suite, and file a PROCESS_LOG supersession entry for any chan
 
 | Source | Committed snapshot | Refresh with | Drift on re-pull |
 |---|---|---|---|
-| lobbying.ie register | `data/ie/lobbying_ie/` (`pull_date` 2026-07-03) | `collect_lobbying_ie.py` | **High.** Returns are filed continuously; iv4/iv5 will rise. Re-running overwrites the snapshot. |
+| lobbying.ie register | `data/ie/lobbying_ie/` (`pull_date` 2026-07-03) | `collect_lobbying_ie.py` | **High.** Returns are filed continuously; iv4/iv5 will rise. Re-running overwrites the snapshot. Measured 2026-08-05: **no drift yet** — all 628 returns across the eight filers identical to the snapshot, and the IV CSVs re-pull byte-identical. One register change, `pdd`/Whaleco, prompted a reclassification that moves provenance but no value (§2.3). |
 | Enforcement Tracker | `data/eu/enforcement/` (2026-04-19) | `collect_eu_enforcement_tracker.py` | **Medium.** As of 2026-08-03 the live register holds 3,202 rows against the snapshot's 3,082, and 2,917 EU-27 fines in window against 2,900. Ireland's own figures are unchanged (€4,038,205,900 across 36 actions), so a refresh moves the EU-27 denominator and Ireland's share (68.08% → 67.65%), not the Irish record. A re-pull that alters the ETid-1543 row trips the `DECISION_SPLITS` guard by design. |
-| CSO PxStat NA001 | `data/ie/cso/cso_macro.csv` | `collect_cso_macro.py` | **Medium.** National-accounts revisions move back-series GNI*/GDP, shifting iv2. 2025 fills in when published. |
+| CSO PxStat NA001 | `data/ie/cso/cso_macro.csv` | `collect_cso_macro.py` | **Medium.** National-accounts revisions move back-series GNI*/GDP, shifting iv2. 2025 fills in when published. Both halves confirmed 2026-08-05: a re-pull revises **every** year (largest 2020, GNI\* 198,283 → 194,308, −2.0%; 2024 +0.17%), and **2025 is now published** (333,971 / 602,441) where the snapshot is blank. Bounds a re-collected iv2 move at roughly 2%. |
 | Orbis | `data/ie/orbis/2026-07-02_bigtech_batch46/`, `2026-07-02_controls_eur/` | manual pull, Part 2.2 | **Medium.** Editions add and drop entities. LinkedIn `IE477441` vanished between the April and July 2026 editions. |
 | ECB / Frankfurter FX | `data/ie/manual/ecb_fx_yearend.csv` | `collect_ecb_rates.py` | **Low.** Historical year-end reference rates are stable. |
 | DPC annual reports | `data/ie/dpc_capacity/dpc_capacity.csv` | `collect_dpc_capacity.py` | **Low.** Fixed once each report is published. |
@@ -463,25 +500,55 @@ panels, re-run the suite, and file a PROCESS_LOG supersession entry for any chan
 
 ## Reproducibility validation
 
-**Validated end to end on 2026-08-03** from a fresh `git clone` and a virgin Python 3.12.13
-venv built from `requirements.txt` alone, on macOS. Both pipelines, offline from the
-committed snapshots.
+**Validated end to end on 2026-08-03, and re-verified on 2026-08-05**, both times from a
+fresh `git clone` and a virgin Python 3.12.13 venv built from `requirements.txt` alone, on
+macOS. Both pipelines, offline from the committed snapshots.
+
+The 2026-08-05 pass re-ran Parts 2, 3 and 4 against a clone at `75114c9`, then deliberately
+re-pulled the live sources last, so that a re-pull could not contaminate the offline
+comparisons. What it changed is recorded below and in PROCESS_LOG entry 73: the Quick
+start's success criterion, which did not hold as written, and the cause of the two-CSV
+drift, which is a package-version gap rather than the BLAS difference previously stated.
 
 | Pipeline | Last validated | Method | Result |
 |---|---|---|---|
 | EU-27 backdrop (Part 1) | 2026-08-03 | fresh clone + virgin venv, assemble and analyse | **panel byte-identical**; `preliminary_ols.md` differs in 2 control-variable standard errors (below) |
-| IE firm-year (Part 2) | 2026-08-03 | fresh clone + virgin venv, all assemblers | **byte-identical** across `bigtech_orbis_tidy`, `guo_size_th_eur`, `bigtech_panel`, `control_cohort_panel`, `combined_panel` |
-| Estimation (Part 3) | 2026-08-03 | fresh clone + virgin venv, full chain, 94 s | **every `.md` byte-identical**; CSVs differ only at float digit ~17 in GEE cells (below) |
-| Document checks (Part 4) | 2026-08-03 | fresh venv | **462 passed**; word count and registry exact. Now **501** — the validation run measured the suite before its own findings added 39 tests |
+| IE firm-year (Part 2) | 2026-08-03, re-verified 2026-08-05 | fresh clone + virgin venv, all assemblers | **byte-identical** across `bigtech_orbis_tidy`, `guo_size_th_eur`, `bigtech_panel`, `control_cohort_panel`, `combined_panel`; the 2026-08-05 pass added both adoption variants, the census validator, the control-cohort diff and the four offline loaders, all byte-identical |
+| Estimation (Part 3) | 2026-08-03, re-verified 2026-08-05 | fresh clone + virgin venv, full chain, 94 s and 116 s | **every `.md` byte-identical**; CSVs differ only at float digit ~17 in GEE cells (below) |
+| Document checks (Part 4) | 2026-08-03, re-verified 2026-08-05 | fresh venv | **462 passed**; word count and registry exact. Now **501**, re-verified green in a virgin venv — the 2026-08-03 run measured the suite before its own findings added 39 tests |
 
-Environment of the validation run: Python 3.12.13, statsmodels 0.14.6, scipy 1.18.0,
-numpy 2.4.6, pandas 3.0.5, wildboottest 0.3.2, python-calamine 0.8.2.
+**Two environments matter here, and they are not the same one.**
+
+*Artifact-generating environment.* The venv the committed files under `outputs/` were
+written from, which is the author's shared `python3.12-venv/`. Python 3.12.13,
+statsmodels 0.14.6, patsy 1.0.2, wildboottest 0.3.2, numpy 2.3.5, scipy 1.16.3,
+pandas 2.3.3, python-calamine 0.6.2.
+
+*Validation environment.* A virgin venv built from `requirements.txt` alone, and what
+`requirements-lock.txt` pins. Python 3.12.13, statsmodels 0.14.6, wildboottest 0.3.2,
+numpy 2.4.6, scipy 1.18.0, pandas 3.0.5, python-calamine 0.8.2.
+
+**Parts 3 and 4 re-verified 2026-08-05** on a fresh clone at `75114c9` in a virgin venv
+built from `requirements.txt`: every `.md` under `outputs/ie/` byte-identical, including all
+five the chain regenerates, Romano-Wolf headline
+0.5653 reproduced, **501 passed** in 4m41s, and the two CSVs differing exactly as recorded
+below. Running the artifact-generating interpreter against that same clone left
+`git status --short outputs/` empty, which is what identifies that environment as the
+source of the committed bytes. Each environment is internally deterministic: a second pass
+in the same venv reproduced the first byte for byte.
+
+**Part 2 re-verified the same day**, offline and byte-identical throughout, and the assembly
+layer showed no version sensitivity at all: unlike the estimation layer, it reproduced
+exactly in the newer environment. The live sources were then re-pulled deliberately, last,
+to measure drift against the snapshot contract. One caveat on that pass: the lobbying main
+pass halted at the non-filer guard (§2.3), so its **inputs** are verified unchanged while
+`lobbying_bigtech.csv` itself was not regenerated.
 
 **Every number the thesis cites reproduced exactly.** Two categories of drift appeared, and
 neither touches a cited value.
 
 - **`preliminary_ols.md`, 2 lines.** The R1 negative-binomial column's standard errors for `bigtech_eu_meetings_yr` (`6.1e+04` → `nan`) and `legal_tradition_c` (`0.58/0.49/0.57` → `0.7/0.68/1.1`, dropping one significance star). All coefficients are identical. The cause is pseudo-inverse tolerance on a near-singular design under a newer scipy/numpy, not a statsmodels change — statsmodels was the same version in both environments. The `6.1e+04` standard error is itself the signature of that near-singularity: the variable is absorbed by the year fixed effects. **The thesis cites neither variable.** Its three claims from this file — 189 country-years, none of seven specifications supporting suppression, and β ≈ +0.415 with interactions +0.343 and +0.263 — all reproduced character for character.
-- **`three_spec_results.csv` and `three_spec_h2_companion.csv`.** Differences at the seventeenth significant figure in PA-GEE p-values (`0.1359590262541024` vs `0.13595902625410217`), which is floating-point associativity under a different BLAS. The rendered `.md` files round these away and are byte-identical, which is why the reported grid is unaffected.
+- **`three_spec_results.csv` and `three_spec_h2_companion.csv`.** Eleven rows, six in the results grid and five in the companion, every one of them a random-effects PA-GEE cell. The moving columns are `p_wcb_webb` and `p_wcb_rademacher` in the grid, and `iv_p_wcb_webb`, `ctl2_p_wcb_webb` and `ctl2_p_wcb_rademacher` in the companion, which on a GEE row carry the analytic p rather than a bootstrap p. Coefficients and standard errors are identical everywhere. The largest relative difference is 1.6e-15 (`0.1359590262541024` vs `0.13595902625410217`). The cause is the numpy, scipy and pandas gap between the two environments above, not a platform or BLAS difference: both were measured on the same macOS arm64 machine, and each is internally deterministic. The rendered `.md` files round these away and are byte-identical, which is why the reported grid is unaffected.
 
 ## Known limitations of the reproduction path
 
@@ -502,6 +569,6 @@ neither touches a cited value.
 ## Provenance
 
 Design specs are dated under `docs/superpowers/specs/`. The decision trail is
-`PROCESS_LOG.md`, entries 27 to 65 for the IE design. Data provenance and licensing are in
+`PROCESS_LOG.md`, entries 27 to 73 for the IE design. Data provenance and licensing are in
 `DATA_SOURCES.md`. The pre-split reproducibility document, including the stages that
 describe work planned but built differently, is `REPRODUCE_HISTORY.md`.

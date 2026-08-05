@@ -1,0 +1,37 @@
+% LaTeX preamble for draft/thesis.md -> PDF (see scripts/build_thesis_pdf.sh).
+%
+% Three problems this file solves, each found by running the conversion and
+% reading the log rather than by guessing:
+%
+% 1. Missing glyphs. The document uses 17 distinct non-ASCII characters. Latin
+%    Modern has no beta, alpha or almost-equal, so a default xelatex run drops
+%    them SILENTLY -- pandoc emits a warning, the PDF just loses the character.
+%    Mapping them to math mode is font-independent, so this survives a change of
+%    mainfont.
+% 2. Wide tables. Appendix A's Table A.1 and Appendix E's Table E.1 overflow the
+%    text block at body size.
+% 3. Unbreakable runs. Long repository paths in \texttt and the reference list's
+%    URLs have no break points, so they run into the margin.
+%
+% Measured effect on draft/thesis.md: 7 overfull boxes, worst 144pt (~5cm off
+% the page), down to 2 at 0.67pt (~0.24mm, invisible).
+
+\usepackage{newunicodechar}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{β}{\ensuremath{\beta}}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{÷}{\ensuremath{\div}}
+\newunicodechar{±}{\ensuremath{\pm}}
+
+% Tables at footnote size. Table A.1 additionally carries explicit column
+% proportions in its markdown separator row (11/28/6/15/40), which pandoc reads
+% as relative widths; without those, footnotesize alone leaves it 55pt over.
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+
+% Breakable URLs (reference list) and breakable monospace (repository paths).
+\usepackage{xurl}
+\usepackage[htt]{hyphenat}

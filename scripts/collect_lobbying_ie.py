@@ -98,7 +98,15 @@ FIRM_ORG_NAMES: dict[str, list[str]] = {
     "pinterest": [],
     "snap":      [],
     "alibaba":   [],
-    "pdd":       [],
+    # Registered, but has filed nothing. "Whaleco Technology Limited"
+    # (LobbyistSearch Id 9242) appeared on the register between the 2026-07-03
+    # pull, which confirmed pdd absent under every variant, and 2026-08-05, and
+    # has zero returns. IV4 counts returns and IV5 counts senior contacts, so
+    # both stay observed zero for every panel year — firm_year_ivs emits a row
+    # per year regardless, so the values are unchanged by this reclassification.
+    # Kept in this position deliberately: pull_group iterates insertion order,
+    # so moving the key would reorder the emitted CSV rows for no gain.
+    "pdd":       ["Whaleco Technology Limited"],
 }
 
 # Extra name variants searched to CONFIRM a firm has no registration at all.
@@ -108,7 +116,10 @@ NON_FILER_QUERIES: dict[str, list[str]] = {
     "pinterest": ["Pinterest"],
     "snap":      ["Snap Inc", "Snapchat", "Snap Group"],
     "alibaba":   ["Alibaba", "AliExpress"],
-    "pdd":       ["Temu", "PDD", "Whaleco"],
+    # "pdd" sat here until 2026-08-05, when this guard fired on it for real:
+    # Whaleco Technology Limited had registered. It is now carried in
+    # FIRM_ORG_NAMES as a registrant with zero returns, so the guard no longer
+    # applies to it. The guard behaved correctly and is unchanged.
 }
 
 # ---------------------------------------------------------------------------
@@ -443,6 +454,10 @@ CLIENT_QUERY_TOKENS: dict[str, list[str]] = {
     "pinterest":   ["Pinterest"],
     "snap":        ["Snap", "Snapchat"],
     "alibaba":     ["Alibaba", "AliExpress"],
+    # Tokens deliberately kept broad after pdd's 2026-08-05 reclassification:
+    # candidate discovery still sweeps the commercial names, while the
+    # exact-match filter now uses the registered name from FIRM_ORG_NAMES.
+    # pdd's client channel is 0/8 firm-years, so nothing observed changes.
     "pdd":         ["Temu", "PDD", "Whaleco"],
     "boi":         ["Bank", "Governor"],
     "viec":        ["VIEC"],

@@ -1,7 +1,7 @@
 # Public snapshot manifest
 
 Built from the private archive by scripts/build_public_snapshot.py.
-Files copied: 278 · files excluded: 60
+Files copied: 280 · files excluded: 60
 
 ## Excluded (licence-restricted; see LICENSE tier 3 and DATA_SOURCES.md)
 

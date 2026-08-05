@@ -1,7 +1,7 @@
 # References — Draft 1 (Chapters A and B)
 
 > Bibliographic references for `draft/01_research_design.md` and
-> `draft/02_data_and_protocol.md`. Formatting mirrors `../references.md`.
+> `draft/02_data_and_protocol.md`. Formatting mirrors `../presentations/references.md`.
 > Open revisions to the citation set are tracked in the 2026-05-20 thesis
 > draft discussion session task list.
 
@@ -54,7 +54,7 @@ copied verbatim from that file's `## References`.
 > §6.2 public-versus-peer accountability revision). Each is named in the thesis
 > body in prose rather than by an (Author Year) marker, which is why the
 > compile-time invariant ("every entry is cited") now reads "every entry is
-> named or cited" — recorded here and in `../references.md`; the thesis file
+> named or cited" — recorded here and in `../presentations/references.md`; the thesis file
 > carries no comments (stripped 2026-08-02, review2 Task 5).
 > Every URL and identifier below was fetched live on 2026-08-02; nothing was
 > carried across from `DATA_SOURCES.md`, `REPRODUCE.md` or
@@ -93,7 +93,7 @@ copied verbatim from that file's `## References`.
 Task 4's verify-on-first-cite sweep (the batch brief is not retained in the repo).
 Not yet cited in any landed Ch A/B section — pre-verified so the full continuous-thesis
 build (Tasks 5–11) draws only from an already-checked identifier set. Full verification
-detail (method, ISBN/DOI, what was checked) is in `../references.md`; only the summary
+detail (method, ISBN/DOI, what was checked) is in `../presentations/references.md`; only the summary
 and thesis-relevance sentence are repeated here.
 
 - **Bamberger, K. A. & Mulligan, D. K. (2015).** *Privacy on the Ground: Driving Corporate Behavior in the United States and Europe.* MIT Press. DOI: [10.7551/mitpress/9905.001.0001](https://doi.org/10.7551/mitpress/9905.001.0001). — Closest US precedent for the IE/DPC question; agency-firm interaction in privacy enforcement.
@@ -114,7 +114,7 @@ and thesis-relevance sentence are repeated here.
 
 - **Irish Council for Civil Liberties (ICCL) (2021).** *Europe's enforcement paralysis: ICCL's 2021 report on the enforcement capacity of data protection authorities.* 13 Sept 2021. https://www.iccl.ie/news/2021-gdpr-report/ (PDF: https://www.iccl.ie/wp-content/uploads/2021/09/Europes-enforcement-paralysis-2021-ICCL-report-on-GDPR-enforcement.pdf). — Primary-source empirical critique of DPC/EU-DPA enforcement pace.
 
-- **Irish Council for Civil Liberties (ICCL) (2023).** *5 years: GDPR's crisis point — ICCL's 2023 GDPR report.* 15 May 2023. https://www.iccl.ie/digital-data/iccl-2023-gdpr-report/ (PDF: https://www.iccl.ie/wp-content/uploads/2023/05/5-years-GDPR-crisis.pdf). **Title corrected** from the previously recorded (non-existent) *"2 Years of GDPR: A Report from the Front Lines of GDPR Enforcement"* — see `../references.md` correction note. — Primary-source critique at the 5-year GDPR anniversary.
+- **Irish Council for Civil Liberties (ICCL) (2023).** *5 years: GDPR's crisis point — ICCL's 2023 GDPR report.* 15 May 2023. https://www.iccl.ie/digital-data/iccl-2023-gdpr-report/ (PDF: https://www.iccl.ie/wp-content/uploads/2023/05/5-years-GDPR-crisis.pdf). **Title corrected** from the previously recorded (non-existent) *"2 Years of GDPR: A Report from the Front Lines of GDPR Enforcement"* — see `../presentations/references.md` correction note. — Primary-source critique at the 5-year GDPR anniversary.
 
 - **Kwak, J. (2014).** "Cultural Capture and the Financial Crisis." In Carpenter, D. & Moss, D. A. (eds.), *Preventing Regulatory Capture*, ch. 4, pp. 71–98. Cambridge University Press. DOI: [10.1017/CBO9781139565875.008](https://doi.org/10.1017/CBO9781139565875.008). — Cultural-capture mechanism; relevant to the DPC's professional-network embeddedness with regulated firms.
 
@@ -178,9 +178,9 @@ and thesis-relevance sentence are repeated here.
 
 ## Cross-reference notes
 
-- **Hausman (1978)** now has its own full entry above (added 2026-07-08, Task 4 Step 2) — **supersedes** the prior treatment, which pointed only to `../references.md` (line 110) without a Draft-1 bullet. Ch A §4 pair-cites Hausman 1978 with Wooldridge 2010 ch. 10 in the Hausman-underpower footnote: Hausman 1978 derives the test asymptotically; Wooldridge supplies the finite-sample anchor.
-- Informal mentions in Ch B §6 of the **ICCL reports** and the **Schrems / noyb litigation record** are covered by entries in `../references.md` (Primary-source critical material section) and do not require new Draft 1 entries beyond the "additional" block added 2026-07-08. **Update 2026-07-27:** the discussion section has landed (`draft/thesis.md` §6), and the **Schrems pair** (Court of Justice of the European Union 2015, 2020), the **Commission's second application report** (European Commission 2024, COM(2024) 357 final), ***Ms X*** (Office of the Information Commissioner 2024) and **EDPB Urgent Binding Decision 01/2023** are now formal thesis citations (promoted 2026-07-27), with entries in the Works-cited list above and in `../references.md`; the ICCL reports are formal cites in the compiled thesis bibliography. Note the **ICCL (2023) title correction** (2026-07-08): the previously recorded *"2 Years of GDPR: A Report from the Front Lines of GDPR Enforcement"* does not exist as an ICCL publication; corrected to *"5 years: GDPR's crisis point"* in both `../references.md` and the "additional" block above.
-- **Promotion to `../references.md` completed 2026-07-27** for **Cinelli/Forney/Pearl 2024**, **Wooldridge 2010**, and **EDPB Binding Decisions 2/2022, 3/2022, 4/2022, 1/2023** (the 2026-07-08 flag is satisfied). **Mundlak 1978** was also on that flag but remains deliberately unpromoted: it is not cited in the continuous thesis (see the Used-in-section table) and stays a Draft-1-only entry. All other entries (including the "additional" block added 2026-07-08) are already in the master file.
+- **Hausman (1978)** now has its own full entry above (added 2026-07-08, Task 4 Step 2) — **supersedes** the prior treatment, which pointed only to `../presentations/references.md` (line 110) without a Draft-1 bullet. Ch A §4 pair-cites Hausman 1978 with Wooldridge 2010 ch. 10 in the Hausman-underpower footnote: Hausman 1978 derives the test asymptotically; Wooldridge supplies the finite-sample anchor.
+- Informal mentions in Ch B §6 of the **ICCL reports** and the **Schrems / noyb litigation record** are covered by entries in `../presentations/references.md` (Primary-source critical material section) and do not require new Draft 1 entries beyond the "additional" block added 2026-07-08. **Update 2026-07-27:** the discussion section has landed (`draft/thesis.md` §6), and the **Schrems pair** (Court of Justice of the European Union 2015, 2020), the **Commission's second application report** (European Commission 2024, COM(2024) 357 final), ***Ms X*** (Office of the Information Commissioner 2024) and **EDPB Urgent Binding Decision 01/2023** are now formal thesis citations (promoted 2026-07-27), with entries in the Works-cited list above and in `../presentations/references.md`; the ICCL reports are formal cites in the compiled thesis bibliography. Note the **ICCL (2023) title correction** (2026-07-08): the previously recorded *"2 Years of GDPR: A Report from the Front Lines of GDPR Enforcement"* does not exist as an ICCL publication; corrected to *"5 years: GDPR's crisis point"* in both `../presentations/references.md` and the "additional" block above.
+- **Promotion to `../presentations/references.md` completed 2026-07-27** for **Cinelli/Forney/Pearl 2024**, **Wooldridge 2010**, and **EDPB Binding Decisions 2/2022, 3/2022, 4/2022, 1/2023** (the 2026-07-08 flag is satisfied). **Mundlak 1978** was also on that flag but remains deliberately unpromoted: it is not cited in the continuous thesis (see the Used-in-section table) and stays a Draft-1-only entry. All other entries (including the "additional" block added 2026-07-08) are already in the master file.
 - **Cameron & Trivedi 2013** was removed from this list on 2026-05-22 (no longer cited in Draft 1 prose following the Hausman-cite swap to Wooldridge 2010) and is **restored 2026-07-08** (Task 4 Step 2) — the continuous full-thesis build (Tasks 5–11) is expected to cite it as the PPML / negative-binomial reference outside Ch A/B, so it is pre-verified and re-added ahead of that need rather than left to a second removal-then-readd cycle.
 - The 14 entries in the **"additional" block** (2026-07-08) are pre-verified per Task 4's brief but **not yet cited in any landed Ch A/B section** — deliberately excluded from the "Used in section" table above, which tracks only prose actually drafted. Task 5+ drafters should add table rows here as each entry is actually cited.
 
@@ -215,7 +215,7 @@ and thesis-relevance sentence are repeated here.
 > JFQA version) and **adopted at §6.3 for a different claim** — the association-channel
 > measurement limitation, which carries no sign expectation and so does not import
 > anything across jurisdiction, regulator type or statute. de Figueiredo & Richter
-> remains declined and unread. Full entry and gate check in `../references.md`.
+> remains declined and unread. Full entry and gate check in `../presentations/references.md`.
 > | 5 | Black 1997, *Rules and Regulators* | **DECLINED, unread** | — |
 > | 6 | MacKinnon, Nielsen & Webb 2023 | **DECLINED, unread** | — |
 > | 7 | EDPB Guidelines 04/2022 v2.1 | **DECLINED** after its gate check | Replaced by EDPB Binding Decision 1/2021 ¶412 in §4.3 |
@@ -300,7 +300,7 @@ three findings did not survive contact with the papers.
 >
 > **Resolution 2026-07-27:** Sarah read both and approved. Both are now full
 > thesis citations (§4.1 + §5.2) with entries in `draft/thesis.md` and
-> `../references.md`. The entries below are retained as the verification
+> `../presentations/references.md`. The entries below are retained as the verification
 > record (per the no-stamps-in-thesis rule, 2026-07-27).
 
 - **Santos Silva, J. M. C. & Tenreyro, S. (2006).** "The Log of Gravity." *The Review of Economics and Statistics*, 88(4): 641–658. DOI: [10.1162/rest.88.4.641](https://doi.org/10.1162/rest.88.4.641) — verified 2026-07-08 (Crossref): title, authors, journal, volume/issue/pages all match exactly. **Claim it would anchor:** the canonical PPML-under-zeros citation for the results chapter's estimator choice — DV1/DV2's PPML specification (`scripts/ie_three_spec.py`) is the Santos Silva & Tenreyro estimator, currently justified in the design docs only via Cameron & Trivedi 2013 (a general count-data textbook); this is the founding paper for using pseudo-Poisson maximum likelihood specifically to handle log-linear models with zero-valued (and heteroskedastic) outcomes, which is exactly DV1's zero-share structure (88.5% zero, PROCESS_LOG entry 56).

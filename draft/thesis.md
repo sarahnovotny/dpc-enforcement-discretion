@@ -1,7 +1,20 @@
 # Inside the One-Stop-Shop: Big Tech's Irish Footprint and DPC Enforcement Discretion
 
-MSc Applied Social Data Science, Trinity College Dublin.
-Student 25377750. Supervisor: Thomas Chadefaux.
+**Sarah Novotny**
+
+Student number 25377750
+
+Dissertation submitted in partial fulfilment of the requirements for the degree of
+MSc Applied Social Data Science
+
+School of Social Sciences and Philosophy, Trinity College Dublin
+
+Supervisor: Thomas Chadefaux
+
+August 2026
+
+\newpage
+
 
 
 ## Abstract
@@ -401,6 +414,8 @@ And last, whether the DPC's discretion bends to economic weight remains unproven
 - **Wooldridge, J. M. (2010).** *Econometric Analysis of Cross Section and Panel Data*, 2nd ed. MIT Press. ISBN 978-0-262-23258-6.
 - **Yu, F. & Yu, X. (2011).** "Corporate Lobbying and Fraud Detection." *Journal of Financial and Quantitative Analysis*, 46(6): 1865–1891. DOI: [10.1017/S0022109011000457](https://doi.org/10.1017/S0022109011000457).
 
+\newpage
+
 ## Declaration on the use of generative AI
 
 I have read Trinity College Dublin's *Statement on the Use of Generative AI* and understand my responsibilities under it.
@@ -411,6 +426,7 @@ Every passage drafted that way was substantially revised, fact-checked and edite
 
 AI tools also assisted with the analysis code that collects the data and estimates the models. I specified, reviewed and tested that code, and its development is documented in the replication repository.
 
+\newpage
 
 
 ## Appendix A — Variables and measurement
@@ -421,7 +437,7 @@ This appendix expands Table 4.1. Every figure is verified against the current pa
 **Table A.1 — Full variable definitions, units, sources, coverage.**
 
 | Variable | Definition | Unit | Source | Coverage / provenance |
-|---|---|---|---|---|
+|-----------|----------------------------|------|---------------|----------------------------------------|
 | DV1 enforcement count | Concluded DPC decisions per firm-year with an adverse outcome (fine, reprimand, order or ban) naming the firm as controller; `dv1_all` adds the five pure exonerations | count | Enforcement Tracker × DPC decisions census (`dpc_decisions_census.csv`) | 104/104; 92 firm-years zero (88.5%) |
 | DV2 fine value | Total final fines per firm-year; enters estimation in € millions (PPML slope invariant to scale) | € (est. in € m) | As DV1 (final fine per decision) | 104/104 |
 | DV3 inquiry duration | Days inquiry-commencement → decision (primary); complaint → decision overlay where disclosed | days | DPC decisions DB + EDPB registers, curated cited corpus (`dv3_inquiry_durations.csv`, 20 decisions) | 8 Big Tech firm-year cells (+3 cohort = 11); exploratory only |
@@ -537,7 +553,7 @@ The five specification slots are pooled Spec A, pooled Spec B, firm-FE Spec A, P
 ## Appendix E — Decision-log excerpt
 
 
-Load-bearing decisions, dated. The full trail is in `PROCESS_LOG.md` (entries 27–71).
+Load-bearing decisions, dated. The full trail is in `PROCESS_LOG.md` (entries 27–73).
 
 **Table E.1 — Load-bearing design decisions.**
 
