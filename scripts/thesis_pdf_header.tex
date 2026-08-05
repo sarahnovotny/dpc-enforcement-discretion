@@ -14,7 +14,13 @@
 %    URLs have no break points, so they run into the margin.
 %
 % Measured effect on draft/thesis.md: 7 overfull boxes, worst 144pt (~5cm off
-% the page), down to 2 at 0.67pt (~0.24mm, invisible).
+% the page), down to 2 at 0.67pt. Moving to A4 with a 35 mm gutter for Trinity's
+% paragraph 85 narrowed the text block again, and rooting the appendix file
+% paths from the repository root lengthened Table A.1's Source cells, which
+% tripped the gate at 11.9pt until that table's proportions were rebalanced to
+% 10/25/6/22/37. Now 4 boxes at 2.39pt (~0.8mm). Still inside the script's 5pt
+% gate, but with less headroom than on US Letter, so the next wide table or
+% longer path will trip it sooner.
 
 \usepackage{newunicodechar}
 \newunicodechar{≈}{\ensuremath{\approx}}
@@ -27,7 +33,7 @@
 \newunicodechar{±}{\ensuremath{\pm}}
 
 % Tables at footnote size. Table A.1 additionally carries explicit column
-% proportions in its markdown separator row (11/28/6/15/40), which pandoc reads
+% proportions in its markdown separator row (10/25/6/22/37), which pandoc reads
 % as relative widths; without those, footnotesize alone leaves it 55pt over.
 \usepackage{etoolbox}
 \AtBeginEnvironment{longtable}{\footnotesize}

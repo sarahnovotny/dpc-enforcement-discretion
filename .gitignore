@@ -66,8 +66,8 @@ papers/
 
 # June-2026 submission PDFs (superseded by draft/thesis.md; kept local only)
 draft submission/
-draft/thesis.pdf
-draft/thesis_abstract.pdf
+draft/Dissertation_Novotny_25377750.pdf
+draft/Dissertation_Abstract_Novotny_25377750.pdf
 
 # Superpowers session scratch (subagent task reports, merge staging)
 .superpowers/

@@ -3,8 +3,10 @@
 #
 #   ./scripts/build_thesis_pdf.sh [output.pdf]
 #
-# Default output: draft/thesis.pdf (git-ignored; the PDF is a derived artifact,
-# draft/thesis.md is the source of record).
+# Default outputs, both git-ignored, since the PDFs are derived artifacts and
+# draft/thesis.md is the source of record:
+#   draft/Dissertation_Novotny_25377750.pdf           the thesis
+#   draft/Dissertation_Abstract_Novotny_25377750.pdf  the separate abstract (para 95)
 #
 # Toolchain: pandoc + xelatex. xelatex rather than pdflatex because the document
 # carries 17 distinct non-ASCII characters and pdflatex cannot set them. The
@@ -17,16 +19,25 @@
 # looks fine in a viewer while a table runs 5cm off the page, and nothing tells
 # you unless you read the LaTeX log.
 #
-# NOT checked here: Trinity's submission formatting requirements (font, margins,
-# line spacing, title page, table of contents). Those are not recorded in this
-# repository. The settings below are defensible defaults, not a compliance claim.
+# Typescript settings implement paragraph 85 of Trinity's "Guidelines for the
+# Submission of Theses and Dissertations" (July 2025) -- see the comment at
+# PANDOC_ARGS. Paragraph 95's separate abstract is produced and gated below.
+#
+# NOT handled here: the coversheet, which carries the taught-programme
+# declaration under ASDS handbook section 3.1.3 and is a separate signed PDF; and
+# no table of contents is generated. Paragraphs 91 and 93 (research-degree
+# declaration, formal acknowledgements) were checked against the handbook and do
+# not apply to a taught-programme dissertation.
 
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SRC="$ROOT/draft/thesis.md"
 HEADER="$ROOT/scripts/thesis_pdf_header.tex"
-OUT="${1:-$ROOT/draft/thesis.pdf}"
+# Submission filenames follow the convention already used by the Draft-1
+# exports in "draft submission/": Dissertation_<descriptor>_Novotny_25377750.pdf.
+OUT="${1:-$ROOT/draft/Dissertation_Novotny_25377750.pdf}"
+ABSTRACT_BASENAME="Dissertation_Abstract_Novotny_25377750.pdf"
 OVERFULL_LIMIT_PT=5
 
 for tool in pandoc xelatex; do
@@ -125,7 +136,7 @@ fi
 # second file, so the two can never disagree. Single-spaced (permitted, and it
 # keeps this to one page); one page is enforced below.
 # ---------------------------------------------------------------------------
-ABS_OUT="${OUT%.pdf}_abstract.pdf"
+ABS_OUT="$(dirname "$OUT")/$ABSTRACT_BASENAME"
 ABS_MD="$WORK/abstract.md"
 
 python3 - "$SRC" "$ABS_MD" <<'PYEOF'

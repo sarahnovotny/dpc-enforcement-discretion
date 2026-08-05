@@ -432,15 +432,15 @@ AI tools also assisted with the analysis code that collects the data and estimat
 ## Appendix A — Variables and measurement
 
 
-This appendix expands Table 4.1. Every figure is verified against the current panel artifacts (`data/ie/processed/bigtech_panel.csv`, 104 firm-years; `combined_panel.csv`, 136 firm-years including the four-firm cohort).
+This appendix expands Table 4.1. Every figure is verified against the current panel artifacts (`data/ie/processed/bigtech_panel.csv`, 104 firm-years; `data/ie/processed/combined_panel.csv`, 136 firm-years including the four-firm cohort).
 
 **Table A.1 — Full variable definitions, units, sources, coverage.**
 
 | Variable | Definition | Unit | Source | Coverage / provenance |
-|-----------|----------------------------|------|---------------|----------------------------------------|
-| DV1 enforcement count | Concluded DPC decisions per firm-year with an adverse outcome (fine, reprimand, order or ban) naming the firm as controller; `dv1_all` adds the five pure exonerations | count | Enforcement Tracker × DPC decisions census (`dpc_decisions_census.csv`) | 104/104; 92 firm-years zero (88.5%) |
+|----------|-------------------------|------|----------------------|-------------------------------------|
+| DV1 enforcement count | Concluded DPC decisions per firm-year with an adverse outcome (fine, reprimand, order or ban) naming the firm as controller; `dv1_all` adds the five pure exonerations | count | Enforcement Tracker × DPC decisions census (`data/ie/dpc_decisions/dpc_decisions_census.csv`) | 104/104; 92 firm-years zero (88.5%) |
 | DV2 fine value | Total final fines per firm-year; enters estimation in € millions (PPML slope invariant to scale) | € (est. in € m) | As DV1 (final fine per decision) | 104/104 |
-| DV3 inquiry duration | Days inquiry-commencement → decision (primary); complaint → decision overlay where disclosed | days | DPC decisions DB + EDPB registers, curated cited corpus (`dv3_inquiry_durations.csv`, 20 decisions) | 8 Big Tech firm-year cells (+3 cohort = 11); exploratory only |
+| DV3 inquiry duration | Days inquiry-commencement → decision (primary); complaint → decision overlay where disclosed | days | DPC decisions DB + EDPB registers, curated cited corpus (`data/ie/dpc_decisions/dv3_inquiry_durations.csv`, 20 decisions) | 8 Big Tech firm-year cells (+3 cohort = 11); exploratory only |
 | DV4 conversion ratio | Enforcement count ÷ complaints received | ratio | — (no public per-controller denominator; FOI refused) | Descriptive only |
 | DV2_draft draft fine | DPC draft amount before EDPB adjustment | € | Published EDPB Article 65 binding decisions | 3 firm-years (Meta 2021–2023) on DV2's own decision-year basis; the 2023 cell aggregates four binding decisions adopted December 2022 to April 2023 (BD 3/2022, 4/2022, 5/2022, 1/2023); descriptive |
 | IV1 IE receipts | Turnover summed over IE-domiciled entities under one ultimate parent | € | CRO filings via Orbis (46-entity census) | 83/104; `iv1_ccy` + `iv_source` per cell |
@@ -480,7 +480,7 @@ Collection notes by source, and the rules that decide what enters the census; th
 - **Ctl2 capacity.** DPC budget and headcount for all eight years are read from the DPC's own annual reports (gross basis 2018–23, net-of-AiA 2024–25; REPRODUCE Part 2.1).
 - **CORE register-absence check.** Snap and Alibaba's zero Irish footprint is CORE-register-verified in-window, with a LinkedIn "alive-in-register" control passing (`data/ie/cro/core_absence_check_2026-07-06/`). This is what supports recording their IV1/IV2 as observed zeros rather than missing data.
 
-A replication repository accompanies this thesis, and the repository-relative paths cited throughout these appendices resolve within it.
+A replication repository accompanies this thesis, and the repository-relative paths cited throughout these appendices resolve within it. It is published at <https://github.com/sarahnovotny/dpc-enforcement-discretion> on submission.
 
 ## Appendix C — DPC FOI request and refusal
 
@@ -494,7 +494,7 @@ The DPC refused the request in full on **16 June 2026** (Our Ref FOI-2026-28; re
 ## Appendix D — Robustness ladder (R1–R24)
 
 
-The full coefficient grids (118 estimated cells) are in `outputs/ie/three_spec_robustness.md`; old→new deltas in `three_spec_change_log.md`; the primary grid and verdicts in `three_spec_primary.md` / `three_spec_results.csv`. This appendix gives one line per rung, not the grids.
+The full coefficient grids (118 estimated cells) are in `outputs/ie/three_spec_robustness.md`; old→new deltas in `outputs/ie/three_spec_change_log.md`; the primary grid and verdicts in `outputs/ie/three_spec_primary.md` / `outputs/ie/three_spec_results.csv`. This appendix gives one line per rung, not the grids.
 
 The 192 rows of the results grid decompose as follows, so a reader can audit any family size quoted in the body.
 

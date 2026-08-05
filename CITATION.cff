@@ -6,7 +6,7 @@ authors:
     given-names: Sarah
     orcid: "https://orcid.org/0009-0007-3178-4847"
 repository-code: "https://github.com/sarahnovotny/dpc-enforcement-discretion"
-# date-released: set on the day the repository is made public (see HANDOFF flip runbook)
+date-released: 2026-08-05
 preferred-citation:
   type: thesis
   title: "Inside the One-Stop-Shop: Big Tech's Irish Footprint and DPC Enforcement Discretion"
