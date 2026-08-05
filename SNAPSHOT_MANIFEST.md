@@ -1,10 +1,11 @@
 # Public snapshot manifest
 
 Built from the private archive by scripts/build_public_snapshot.py.
-Files copied: 280 · files excluded: 60
+Files copied: 279 · files excluded: 61
 
-## Excluded (licence-restricted; see LICENSE tier 3 and DATA_SOURCES.md)
+## Excluded (licence-restricted or author-excluded; see LICENSE tier 3 and DATA_SOURCES.md)
 
+- `CLAUDE.md` — internal AI-assisted-session orientation doc (author decision 2026-08-05); PROCESS_LOG is the public process record
 - `data/eu/lobbying/_raw_history/lobbyfacts_020464949374-38.html` — LobbyFacts raw HTML capture (no licence stated; underlying TR data retained in derived CSVs)
 - `data/eu/lobbying/_raw_history/lobbyfacts_03181945560-59.html` — LobbyFacts raw HTML capture (no licence stated; underlying TR data retained in derived CSVs)
 - `data/eu/lobbying/_raw_history/lobbyfacts_0801162959-21.html` — LobbyFacts raw HTML capture (no licence stated; underlying TR data retained in derived CSVs)

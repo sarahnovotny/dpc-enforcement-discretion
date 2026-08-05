@@ -35,6 +35,8 @@ THESIS_ROOT = Path(__file__).resolve().parent.parent
 # licence verdicts are in DATA_SOURCES.md and the 2026-08-02 audit
 # (PROCESS_LOG entry 62).
 EXCLUDE_PATTERNS: dict[str, str] = {
+    # --- Author-excluded (not a licence matter) ---
+    "CLAUDE.md": "internal AI-assisted-session orientation doc (author decision 2026-08-05); PROCESS_LOG is the public process record",
     # --- Orbis (Bureau van Dijk / Moody's): raw exports + entity-level tidies ---
     "data/eu/orbis/Export *": "Orbis raw export (subscription data)",
     "data/eu/orbis/bigtech_eu_subsidiaries.csv": "Orbis entity-level extract",
@@ -220,7 +222,7 @@ def main() -> int:
         f"Built from the private archive by scripts/build_public_snapshot.py.",
         f"Files copied: {len(copied)} · files excluded: {len(excluded)}",
         "",
-        "## Excluded (licence-restricted; see LICENSE tier 3 and DATA_SOURCES.md)",
+        "## Excluded (licence-restricted or author-excluded; see LICENSE tier 3 and DATA_SOURCES.md)",
         "",
     ]
     lines += [f"- `{rel}` — {reason}" for rel, reason in excluded]
